@@ -1,32 +1,32 @@
-# GitHub Copilot Integration
+# Integração com o GitHub Copilot
 
-The Agency works with GitHub Copilot out of the box. No conversion needed —
-agents use the existing `.md` + YAML frontmatter format.
+A Agency funciona com o GitHub Copilot sem nenhuma configuração extra. Nenhuma
+conversão é necessária — os agentes usam o formato existente de `.md` + frontmatter YAML.
 
-## Install
+## Instalação (Install)
 
 ```bash
-# Copy all agents to your GitHub Copilot agents directories
+# Copie todos os agentes para os seus diretórios de agentes do GitHub Copilot
 ./scripts/install.sh --tool copilot
 
-# Or manually copy a category
+# Ou copie manualmente uma categoria
 cp engineering/*.md ~/.github/agents/
 cp engineering/*.md ~/.copilot/agents/
 ```
 
-## Activate an Agent
+## Ativar um Agente (Activate an Agent)
 
-In any GitHub Copilot session, reference an agent by name:
-
-```
-Activate Frontend Developer and help me build a React component.
-```
+Em qualquer sessão do GitHub Copilot, referencie um agente pelo nome:
 
 ```
-Use the Reality Checker agent to verify this feature is production-ready.
+Ative o Frontend Developer e me ajude a construir um componente React.
 ```
 
-## Agent Directory
+```
+Use o agente Reality Checker para verificar se esta feature está pronta para produção.
+```
 
-Agents are organized into divisions. See the [main README](../../README.md) for
-the full current roster.
+## Diretório de Agentes (Agent Directory)
+
+Os agentes são organizados em divisões. Veja o [README principal](../../README.md) para
+o roster atual completo.

@@ -1,77 +1,77 @@
-# Codex Integration
+# Integração com o Codex
 
-Converts all Agency agents into Codex custom agent TOML files. Each source
-agent becomes one standalone `.toml` file containing the minimal Codex-required
-fields: `name`, `description`, and `developer_instructions`.
+Converte todos os agentes da Agency em arquivos TOML de agentes personalizados do
+Codex. Cada agente de origem vira um arquivo `.toml` independente contendo os campos
+mínimos exigidos pelo Codex: `name`, `description` e `developer_instructions`.
 
-## Installation
+## Instalação (Installation)
 
-### Prerequisites
+### Pré-requisitos
 
-- [Codex](https://developers.openai.com/codex/overview) installed
+- [Codex](https://developers.openai.com/codex/overview) instalado
 
-### Convert And Install
+### Converter e instalar
 
 ```bash
-# Generate integration files (required on fresh clone)
+# Gere os arquivos de integração (necessário em um clone novo)
 ./scripts/convert.sh --tool codex
 
-# Install agents
+# Instale os agentes
 ./scripts/install.sh --tool codex
 ```
 
-This copies generated agent files to `~/.codex/agents/`.
+Isto copia os arquivos de agente gerados para `~/.codex/agents/`.
 
-## Generated Format
+## Formato Gerado (Generated Format)
 
-Each generated file lives in:
+Cada arquivo gerado fica em:
 
 ```text
 integrations/codex/agents/<slug>.toml
 ```
 
-The mapping is intentionally minimal:
+O mapeamento é intencionalmente mínimo:
 
-- `name` is copied from the source frontmatter unchanged
-- `description` is copied from the source frontmatter unchanged
-- `developer_instructions` contains the full Markdown body unchanged
+- `name` é copiado do frontmatter de origem sem alteração
+- `description` é copiado do frontmatter de origem sem alteração
+- `developer_instructions` contém o corpo Markdown completo sem alteração
 
-Source-only metadata such as `color`, `emoji`, `vibe`, and other unsupported
-frontmatter fields are omitted.
+Metadados que existem só na origem, como `color`, `emoji`, `vibe` e outros campos
+de frontmatter não suportados, são omitidos.
 
-## Usage
+## Uso (Usage)
 
-After installation, reference the custom agent by name in Codex:
+Depois da instalação, referencie o agente personalizado pelo nome no Codex:
 
 ```text
-Use the Frontend Developer agent to review this component.
+Use o agente Frontend Developer para revisar este componente.
 ```
 
-Codex uses the `name` field inside the TOML file as the source of truth, so the
-generated filename slug is only for filesystem safety.
+O Codex usa o campo `name` dentro do arquivo TOML como fonte de verdade, então o slug
+do nome do arquivo gerado serve apenas para segurança no sistema de arquivos.
 
-## Regenerate
+## Regerar (Regenerate)
 
-After modifying source agents:
+Depois de modificar os agentes de origem:
 
 ```bash
 ./scripts/convert.sh --tool codex
 ./scripts/install.sh --tool codex
 ```
 
-## Troubleshooting
+## Solução de Problemas (Troubleshooting)
 
-### Codex integration not found
+### Integração com o Codex não encontrada
 
-Generate the Codex artifacts before installing:
+Gere os artefatos do Codex antes de instalar:
 
 ```bash
 ./scripts/convert.sh --tool codex
 ```
 
-### Codex not detected
+### Codex não detectado
 
-Make sure `codex` is in your PATH, or that `~/.codex/` already exists:
+Verifique se `codex` está no seu PATH ou se `~/.codex/` já existe:
 
 ```bash
 which codex

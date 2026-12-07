@@ -1,31 +1,31 @@
-# Claude Code Integration
+# Integração com o Claude Code
 
-The Agency was built for Claude Code. No conversion needed — agents work
-natively with the existing `.md` + YAML frontmatter format.
+A Agency foi construída para o Claude Code. Nenhuma conversão é necessária — os agentes
+funcionam nativamente com o formato existente de `.md` + frontmatter YAML.
 
-## Install
+## Instalação (Install)
 
 ```bash
-# Copy all agents to your Claude Code agents directory
+# Copie todos os agentes para o seu diretório de agentes do Claude Code
 ./scripts/install.sh --tool claude-code
 
-# Or manually copy a category
+# Ou copie manualmente uma categoria
 cp engineering/*.md ~/.claude/agents/
 ```
 
-## Activate an Agent
+## Ativar um Agente (Activate an Agent)
 
-In any Claude Code session, reference an agent by name:
-
-```
-Activate Frontend Developer and help me build a React component.
-```
+Em qualquer sessão do Claude Code, referencie um agente pelo nome:
 
 ```
-Use the Reality Checker agent to verify this feature is production-ready.
+Ative o Frontend Developer e me ajude a construir um componente React.
 ```
 
-## Agent Directory
+```
+Use o agente Reality Checker para verificar se esta feature está pronta para produção.
+```
 
-Agents are organized into divisions. See the [main README](../../README.md) for
-the full Agency roster.
+## Diretório de Agentes (Agent Directory)
+
+Os agentes são organizados em divisões. Veja o [README principal](../../README.md) para
+o roster completo da Agency.

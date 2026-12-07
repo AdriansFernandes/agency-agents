@@ -1,25 +1,25 @@
-# Windsurf Integration
+# Integração com o Windsurf
 
-The full Agency roster is consolidated into a single `.windsurfrules` file.
-Rules are **project-scoped** — install them from your project root.
+O roster completo da Agency é consolidado em um único arquivo `.windsurfrules`.
+As regras têm **escopo de projeto** — instale-as a partir da raiz do seu projeto.
 
-## Install
+## Instalação (Install)
 
 ```bash
-# Run from your project root
+# Rode a partir da raiz do seu projeto
 cd /your/project
 /path/to/agency-agents/scripts/install.sh --tool windsurf
 ```
 
-## Activate an Agent
+## Ativar um Agente (Activate an Agent)
 
-In Windsurf, reference an agent by name in your prompt:
+No Windsurf, referencie um agente pelo nome no seu prompt:
 
 ```
-Use the Frontend Developer agent to build this component.
+Use o agente Frontend Developer para construir este componente.
 ```
 
-## Regenerate
+## Regerar (Regenerate)
 
 ```bash
 ./scripts/convert.sh --tool windsurf

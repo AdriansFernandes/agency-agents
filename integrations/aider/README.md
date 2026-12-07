@@ -1,52 +1,52 @@
-# Aider Integration
+# Integração com o Aider
 
-`CONVENTIONS.md` is the roster index: every agent's name, what it is for, its
-division, and the path to its full instructions.
+`CONVENTIONS.md` é o índice do roster: o nome de cada agente, para que ele serve,
+sua divisão e o caminho para suas instruções completas.
 
-## Why an index and not the agents
+## Por que um índice e não os agentes (Why an index and not the agents)
 
-Aider keeps a conventions file in context for the whole session — that is the
-point of the file. The 279 agent bodies together are about 3.8 million
-characters, roughly a million tokens, so a conventions file holding all of them
-does not fit in any model and costs a fortune in the attempt.
+O Aider mantém no contexto um arquivo de convenções durante toda a sessão — esse é o
+propósito do arquivo. Os 279 corpos de agentes juntos somam cerca de 3,8 milhões de
+caracteres, aproximadamente um milhão de tokens, então um arquivo de convenções com
+todos eles não cabe em nenhum modelo e custa uma fortuna só na tentativa.
 
-The index is about 97,000 characters (~24k tokens). Load it read-only so aider
-marks it cacheable, and pull in a single agent's full instructions when you
-actually need them.
+O índice tem cerca de 97.000 caracteres (~24k tokens). Carregue-o como somente leitura
+para que o aider o marque como cacheável, e traga as instruções completas de um único
+agente quando você realmente precisar delas.
 
-## Install
+## Instalação (Install)
 
 ```bash
-# Run from your project root
+# Rode a partir da raiz do seu projeto
 cd /your/project
 /path/to/agency-agents/scripts/install.sh --tool aider
 ```
 
-## Use an agent
+## Usar um agente (Use an agent)
 
-Naming the agent is usually enough — its description is already in context:
+Nomear o agente normalmente já basta — a descrição dele já está no contexto:
 
 ```
-Use the Frontend Developer agent to refactor this component.
+Use o agente Frontend Developer para refatorar este componente.
 ```
 
-When you want the agent's full instructions, read its file into the session.
-The index gives you the path:
+Quando você quiser as instruções completas do agente, leia o arquivo dele na sessão.
+O índice te dá o caminho:
 
 ```
 /read-only /path/to/agency-agents/engineering/engineering-frontend-developer.md
 ```
 
-## Manual usage
+## Uso manual (Manual usage)
 
 ```bash
 aider --read CONVENTIONS.md
 ```
 
-`--read` marks the file read-only and lets aider cache it when prompt caching
-is enabled, so the index is not re-sent on every turn.
+`--read` marca o arquivo como somente leitura e permite que o aider o coloque em cache
+quando o prompt caching está habilitado, então o índice não é reenviado a cada turno.
 
-## Regenerate
+## Regerar (Regenerate)
 
 ```bash
 ./scripts/convert.sh --tool aider

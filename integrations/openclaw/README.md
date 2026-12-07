@@ -1,33 +1,33 @@
-# OpenClaw Integration
+# Integração com o OpenClaw
 
-OpenClaw agents are installed as workspaces containing `SOUL.md`, `AGENTS.md`,
-and `IDENTITY.md` files. The installer copies each workspace into
-`~/.openclaw/agency-agents/` and registers it when the `openclaw` CLI is
-available.
+Os agentes do OpenClaw são instalados como workspaces contendo os arquivos `SOUL.md`,
+`AGENTS.md` e `IDENTITY.md`. O instalador copia cada workspace para
+`~/.openclaw/agency-agents/` e o registra quando a CLI `openclaw` está
+disponível.
 
-Before installing, generate the OpenClaw workspaces:
+Antes de instalar, gere os workspaces do OpenClaw:
 
 ```bash
 ./scripts/convert.sh --tool openclaw
 ```
 
-## Install
+## Instalação (Install)
 
 ```bash
 ./scripts/install.sh --tool openclaw
 ```
 
-## Activate an Agent
+## Ativar um Agente (Activate an Agent)
 
-After installation, agents are available by `agentId` in OpenClaw sessions.
+Depois da instalação, os agentes ficam disponíveis por `agentId` nas sessões do OpenClaw.
 
-If the OpenClaw gateway is already running, restart it after installation:
+Se o gateway do OpenClaw já está rodando, reinicie-o após a instalação:
 
 ```bash
 openclaw gateway restart
 ```
 
-## Regenerate
+## Regerar (Regenerate)
 
 ```bash
 ./scripts/convert.sh --tool openclaw

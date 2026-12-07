@@ -1,29 +1,29 @@
-# ZCode Integration
+# Integração com o ZCode
 
-[ZCode](https://z.ai) is Z.ai's GLM-based coding agent harness. Each agency
-agent is rendered as a standalone Markdown agent file with `name` and
-`description` frontmatter, which ZCode discovers from its agents directory.
+[ZCode](https://z.ai) é o harness de agente de código baseado em GLM da Z.ai. Cada agente
+da agency é renderizado como um arquivo Markdown de agente independente com frontmatter
+`name` e `description`, que o ZCode descobre no seu diretório de agentes.
 
-The generated files come from `scripts/convert.sh --tool zcode`, which writes
-one Markdown file per agency agent into `integrations/zcode/agents/`. Those
-generated files are not committed (see `.gitignore`); regenerate them locally.
+Os arquivos gerados vêm de `scripts/convert.sh --tool zcode`, que escreve
+um arquivo Markdown por agente da agency em `integrations/zcode/agents/`. Esses
+arquivos gerados não são versionados (veja `.gitignore`); regenere-os localmente.
 
-## Generate
+## Gerar (Generate)
 
-From the repository root:
+A partir da raiz do repositório:
 
 ```bash
 ./scripts/convert.sh --tool zcode
 ```
 
-## Install
+## Instalação (Install)
 
-Run the installer from your target directory:
+Rode o instalador a partir do seu diretório de destino:
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool zcode
 ```
 
-Agents install to `~/.zcode/agents/<slug>.md` (user scope) — the directory
-ZCode reads subagents from. Use `--division` / `--agent` to install a subset,
-or set `ZCODE_AGENTS_DIR` to override the destination.
+Os agentes são instalados em `~/.zcode/agents/<slug>.md` (escopo de usuário) — o diretório
+de onde o ZCode lê subagentes. Use `--division` / `--agent` para instalar um subconjunto,
+ou defina `ZCODE_AGENTS_DIR` para sobrescrever o destino.

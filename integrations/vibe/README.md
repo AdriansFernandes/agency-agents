@@ -1,115 +1,115 @@
-# Mistral Vibe Integration
+# Integração com o Mistral Vibe
 
-Mistral Vibe uses two files per agent:
-- A TOML configuration file (`~/.vibe/agents/<slug>.toml`)
-- A Markdown prompt file (`~/.vibe/prompts/<slug>.md`)
+O Mistral Vibe usa dois arquivos por agente:
+- Um arquivo de configuração TOML (`~/.vibe/agents/<slug>.toml`)
+- Um arquivo de prompt Markdown (`~/.vibe/prompts/<slug>.md`)
 
-The generated files come from `scripts/convert.sh --tool vibe`, which writes
-one TOML agent configuration and one Markdown prompt file per agency agent
-into `integrations/vibe/agents/` and `integrations/vibe/prompts/` respectively.
+Os arquivos gerados vêm de `scripts/convert.sh --tool vibe`, que escreve
+uma configuração de agente TOML e um arquivo de prompt Markdown por agente da agency
+em `integrations/vibe/agents/` e `integrations/vibe/prompts/`, respectivamente.
 
-## Generate
+## Gerar (Generate)
 
-From the repository root:
+A partir da raiz do repositório:
 
 ```bash
 ./scripts/convert.sh --tool vibe
 ```
 
-## Install
+## Instalação (Install)
 
-Run the installer from your target directory:
+Rode o instalador a partir do seu diretório de destino:
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool vibe
 ```
 
-This copies the generated files into:
+Isto copia os arquivos gerados para:
 
 ```text
 ~/.vibe/agents/<slug>.toml
 ~/.vibe/prompts/<slug>.md
 ```
 
-You can override the destination using the `VIBE_HOME` environment variable:
+Você pode sobrescrever o destino usando a variável de ambiente `VIBE_HOME`:
 
 ```bash
 VIBE_HOME=~/.config/vibe ./scripts/install.sh --tool vibe
 ```
 
-## Generated Format
+## Formato Gerado (Generated Format)
 
-Each generated agent pair lives in:
+Cada par de agente gerado fica em:
 
 ```text
 integrations/vibe/agents/<slug>.toml
 integrations/vibe/prompts/<slug>.md
 ```
 
-### Agent TOML File
+### Arquivo TOML do Agente
 
-The minimal Vibe agent configuration:
+A configuração mínima de agente do Vibe:
 
 ```toml
 agent_type = "agent"
 system_prompt_id = "<slug>"
 ```
 
-Users can specify `active_model` in their agent TOML files or rely on their
-Vibe configuration default model.
+Os usuários podem especificar `active_model` nos seus arquivos TOML de agente ou confiar no
+modelo default da configuração do Vibe.
 
-### Prompt Markdown File
+### Arquivo Markdown de Prompt
 
-The prompt file contains:
-- A title header with the agent name
-- The agent description
-- The full Markdown body from the source agent
+O arquivo de prompt contém:
+- Um cabeçalho de título com o nome do agente
+- A descrição do agente
+- O corpo Markdown completo do agente de origem
 
-## Usage
+## Uso (Usage)
 
-After installation, reference agents in Mistral Vibe by their system prompt ID
-(which matches the filename slug).
+Depois da instalação, referencie os agentes no Mistral Vibe pelo ID do prompt de sistema
+(que corresponde ao slug do nome do arquivo).
 
-Example:
+Exemplo:
 ```text
-Use the Code Reviewer agent to analyze this pull request.
+Use o agente Code Reviewer para analisar este pull request.
 ```
 
-## Filtering
+## Filtragem (Filtering)
 
-Install only specific divisions or agents:
+Instale apenas divisões ou agentes específicos:
 
 ```bash
-# Install only the engineering division
+# Instale apenas a divisão de engenharia
 ./scripts/install.sh --tool vibe --division engineering
 
-# Install only the code-reviewer agent
+# Instale apenas o agente code-reviewer
 ./scripts/install.sh --tool vibe --agent code-reviewer
 ```
 
-## Regenerate
+## Regerar (Regenerate)
 
-After modifying source agents:
+Depois de modificar os agentes de origem:
 
 ```bash
 ./scripts/convert.sh --tool vibe
 ./scripts/install.sh --tool vibe
 ```
 
-## Troubleshooting
+## Solução de Problemas (Troubleshooting)
 
-### Mistral Vibe not detected
+### Mistral Vibe não detectado
 
-Make sure `vibe` is in your PATH, or that `~/.vibe/` already exists:
+Verifique se `vibe` está no seu PATH ou se `~/.vibe/` já existe:
 
 ```bash
 which vibe
 vibe --version
 ```
 
-### Integration files not generated
+### Arquivos de integração não gerados
 
-Generate the Vibe artifacts before installing:
+Gere os artefatos do Vibe antes de instalar:
 
 ```bash
 ./scripts/convert.sh --tool vibe

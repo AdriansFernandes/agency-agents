@@ -1,78 +1,78 @@
-# DeepSeek Harness Integration
+# Integração com o DeepSeek Harness
 
-Installs the full Agency roster as DeepSeek Harness (DSH) skills. Each agent
-is prefixed with `agency-` to avoid conflicts with built-in skills.
+Instala o roster completo da Agency como skills do DeepSeek Harness (DSH). Cada agente
+recebe o prefixo `agency-` para evitar conflitos com skills nativas.
 
-## Install
+## Instalação (Install)
 
 ```bash
 ./scripts/install.sh --tool dsh
 ```
 
-This copies files from `integrations/dsh/` to `${DSH_HOME:-$HOME/.dsh}/skills/`
-(user-wide). Set `DSH_HOME` if your Harness config lives elsewhere. For
-project-scoped skills, run the installer with `DSH_SKILLS_DIR=.dsh/skills`
-from your project root — this specific override takes precedence over
-`DSH_HOME`, and DSH reads `<project>/.dsh/skills/` automatically.
+Isto copia os arquivos de `integrations/dsh/` para `${DSH_HOME:-$HOME/.dsh}/skills/`
+(escopo de usuário). Defina `DSH_HOME` se a configuração do seu Harness fica em outro
+lugar. Para skills com escopo de projeto, rode o instalador com `DSH_SKILLS_DIR=.dsh/skills`
+a partir da raiz do seu projeto — esse override específico tem precedência sobre
+`DSH_HOME`, e o DSH lê `<project>/.dsh/skills/` automaticamente.
 
-> DSH discovers skills live (watched roots): new, renamed, or deleted skills
-> reach the next catalog without a restart. No config file to edit.
+> O DSH descobre skills ao vivo (raízes observadas): skills novas, renomeadas ou
+> removidas chegam ao próximo catálogo sem reiniciar. Nenhum arquivo de config a editar.
 
-## Activate a Skill
+## Ativar uma Skill (Activate a Skill)
 
-In DSH, skills are user- and model-invocable by default. Activate an agent
-by its slash command or by name in conversation:
+No DSH, as skills são invocáveis pelo usuário e pelo modelo por padrão. Ative um agente
+pelo comando de barra ou pelo nome na conversa:
 
 ```
 /agency-frontend-developer review this React component
 ```
 
-or:
+ou:
 
 ```
-Use the agency-frontend-developer skill to review this component.
+Use a skill agency-frontend-developer para revisar este componente.
 ```
 
-Available slugs follow the pattern `agency-<agent-name>`, e.g.:
+Os slugs disponíveis seguem o padrão `agency-<agent-name>`, por exemplo:
 - `agency-frontend-developer`
 - `agency-backend-architect`
 - `agency-reality-checker`
 - `agency-growth-hacker`
 
-## Regenerate
+## Regerar (Regenerate)
 
-After modifying agents, regenerate the skill files:
+Depois de modificar agentes, regenere os arquivos de skill:
 
 ```bash
 ./scripts/convert.sh --tool dsh
 ```
 
-## File Format
+## Formato do Arquivo (File Format)
 
-Each skill is a `SKILL.md` file with the standard Agent-Skills frontmatter
-(required `name` and `description`, strict kebab-case name) and the agent
-persona as the body:
+Cada skill é um arquivo `SKILL.md` com o frontmatter padrão do Agent-Skills
+(`name` e `description` obrigatórios, nome estrito em kebab-case) e a persona do
+agente como corpo:
 
 ```markdown
 ---
 name: 'agency-frontend-developer'
-description: 'Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization'
+description: 'Desenvolvedor frontend especialista em tecnologias web modernas, frameworks React/Vue/Angular, implementação de UI e otimização de performance'
 ---
-...agent body...
+...corpo do agente...
 ```
 
-This is byte-identical to the Antigravity and Osaurus skill output
-(`skill-md` format), so the Agency Agents app renders it natively.
+Isto é idêntico byte a byte à saída de skill do Antigravity e do Osaurus
+(formato `skill-md`), então o app Agency Agents o renderiza nativamente.
 
-## Skill Roots Scanned by DSH
+## Raízes de Skill Varridas pelo DSH (Skill Roots Scanned by DSH)
 
-| Priority | Source | Path |
+| Prioridade | Origem | Caminho |
 |---|---|---|
-| 100 | project | `<project>/.dsh/skills` |
-| 200 | project | `<project>/.agents/skills` |
-| 300 | custom | `customSkillDirs` config |
-| 400 | user | `${DSH_HOME:-$HOME/.dsh}/skills` (default install) |
-| 500 | user | `~/.agents/skills` |
+| 100 | projeto | `<project>/.dsh/skills` |
+| 200 | projeto | `<project>/.agents/skills` |
+| 300 | custom | configuração `customSkillDirs` |
+| 400 | usuário | `${DSH_HOME:-$HOME/.dsh}/skills` (instalação padrão) |
+| 500 | usuário | `~/.agents/skills` |
 
-Project skills (rank 100/200) shadow user skills (rank 400/500) of the same
-name, so a project install overrides the user-wide one for that project.
+Skills de projeto (rank 100/200) sombreiam skills de usuário (rank 400/500) de mesmo
+nome, então uma instalação de projeto sobrepõe a de escopo de usuário naquele projeto.

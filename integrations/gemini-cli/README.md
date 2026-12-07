@@ -1,33 +1,33 @@
-# Gemini CLI Integration
+# Integração com o Gemini CLI
 
-Packages all Agency agents as Gemini CLI subagents. These agents
-install to `~/.gemini/agents/`.
+Empacota todos os agentes da Agency como subagentes do Gemini CLI. Esses agentes
+são instalados em `~/.gemini/agents/`.
 
-## Install
+## Instalação (Install)
 
 ```bash
-# Generate the Gemini CLI agent files first
+# Gere primeiro os arquivos de agente do Gemini CLI
 ./scripts/convert.sh --tool gemini-cli
 
-# Then install them to ~/.gemini/agents/
+# Depois instale-os em ~/.gemini/agents/
 ./scripts/install.sh --tool gemini-cli
 ```
 
-## Use an Agent
+## Usar um Agente (Use an Agent)
 
-In Gemini CLI, reference an agent by name in your prompt:
+No Gemini CLI, referencie um agente pelo nome no seu prompt:
 
 ```
-Use the frontend-developer agent to help me build this UI.
+Use o agente frontend-developer para me ajudar a construir esta UI.
 ```
 
-Or invoke the agent directly if your version of Gemini CLI supports it:
+Ou invoque o agente diretamente, se a sua versão do Gemini CLI suportar:
 
 ```bash
 gemini --agent frontend-developer "How should I structure this React component?"
 ```
 
-## Structure
+## Estrutura (Structure)
 
 ```
 ~/.gemini/agents/
@@ -37,7 +37,7 @@ gemini --agent frontend-developer "How should I structure this React component?"
   ...
 ```
 
-## Regenerate
+## Regerar (Regenerate)
 
 ```bash
 ./scripts/convert.sh --tool gemini-cli

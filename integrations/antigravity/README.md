@@ -1,48 +1,48 @@
-# Antigravity Integration
+# Integração com o Antigravity
 
-Installs the full Agency roster as Antigravity skills. Each agent is prefixed
-with `agency-` to avoid conflicts with existing skills.
+Instala o roster completo da Agency como skills do Antigravity. Cada agente recebe o
+prefixo `agency-` para evitar conflitos com skills já existentes.
 
-## Install
+## Instalação (Install)
 
 ```bash
 ./scripts/install.sh --tool antigravity
 ```
 
-This copies files from `integrations/antigravity/` to
-`~/.gemini/config/skills/` (global). For project-scoped skills, Antigravity
-also reads `<project>/.agents/skills/`.
+Isto copia os arquivos de `integrations/antigravity/` para
+`~/.gemini/config/skills/` (global). Para skills com escopo de projeto, o Antigravity
+também lê `<project>/.agents/skills/`.
 
-## Activate a Skill
+## Ativar uma Skill (Activate a Skill)
 
-In Antigravity, activate an agent by its slug:
+No Antigravity, ative um agente pelo slug dele:
 
 ```
-Use the agency-frontend-developer skill to review this component.
+Use a skill agency-frontend-developer para revisar este componente.
 ```
 
-Available slugs follow the pattern `agency-<agent-name>`, e.g.:
+Os slugs disponíveis seguem o padrão `agency-<agent-name>`, por exemplo:
 - `agency-frontend-developer`
 - `agency-backend-architect`
 - `agency-reality-checker`
 - `agency-growth-hacker`
 
-## Regenerate
+## Regerar (Regenerate)
 
-After modifying agents, regenerate the skill files:
+Depois de modificar agentes, regenere os arquivos de skill:
 
 ```bash
 ./scripts/convert.sh --tool antigravity
 ```
 
-## File Format
+## Formato do Arquivo (File Format)
 
-Each skill is a `SKILL.md` file with Antigravity-compatible frontmatter:
+Cada skill é um arquivo `SKILL.md` com frontmatter compatível com o Antigravity:
 
 ```yaml
 ---
 name: agency-frontend-developer
-description: Expert frontend developer specializing in...
+description: Desenvolvedor frontend especialista em...
 risk: low
 source: community
 date_added: '2026-03-08'

@@ -1,56 +1,56 @@
-# Qwen Code Integration
+# Integração com o Qwen Code
 
-Qwen Code uses project-scoped `.md` SubAgent files in `.qwen/agents/`.
+O Qwen Code usa arquivos SubAgent `.md` com escopo de projeto em `.qwen/agents/`.
 
-The generated files come from `scripts/convert.sh --tool qwen`, which writes one
-SubAgent Markdown file per agency agent into `integrations/qwen/agents/`.
+Os arquivos gerados vêm de `scripts/convert.sh --tool qwen`, que escreve um
+arquivo Markdown de SubAgent por agente da agency em `integrations/qwen/agents/`.
 
-## Requirements
+## Requisitos (Requirements)
 
-Qwen Code **0.25.1 or later**. Earlier releases treat every `${name}` in a
-SubAgent's prompt as a value to fill and refuse to launch the agent when they
-have none ("Missing context values for the following keys: …"). Several agents
-show `${name}` in their code examples, so on those releases they can't be
-launched. From 0.25.1, Qwen leaves any `${name}` it doesn't fill as written
+Qwen Code **0.25.1 ou posterior**. Versões anteriores tratam cada `${name}` no
+prompt de um SubAgent como um valor a preencher e se recusam a iniciar o agente quando
+não há valor ("Missing context values for the following keys: …"). Vários agentes
+mostram `${name}` nos exemplos de código, então nessas versões eles não podem ser
+iniciados. A partir da 0.25.1, o Qwen mantém qualquer `${name}` que não preenche como escrito
 ([#1081](https://github.com/msitarzewski/agency-agents/issues/1081)).
 
-Qwen does fill three names: `${task_prompt}`, `${hook_context}` and
-`${external_inputs_override}`. `scripts/lint-agents.sh` rejects them in agent
-bodies, so no agent text is replaced at launch.
+O Qwen preenche três nomes: `${task_prompt}`, `${hook_context}` e
+`${external_inputs_override}`. O `scripts/lint-agents.sh` os rejeita nos corpos dos
+agentes, então nenhum texto de agente é substituído no lançamento.
 
-## Generate
+## Gerar (Generate)
 
-From the repository root:
+A partir da raiz do repositório:
 
 ```bash
 ./scripts/convert.sh --tool qwen
 ```
 
-## Install
+## Instalação (Install)
 
-Run the installer from your target project root:
+Rode o instalador a partir da raiz do seu projeto de destino:
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool qwen
 ```
 
-This copies the generated SubAgent files into:
+Isto copia os arquivos de SubAgent gerados para:
 
 ```text
 .qwen/agents/
 ```
 
-## Refresh in Qwen Code
+## Atualizar no Qwen Code (Refresh in Qwen Code)
 
-After installation:
+Depois da instalação:
 
-- run `/agents manage` in Qwen Code to refresh the agent list, or
-- restart the current Qwen Code session
+- rode `/agents manage` no Qwen Code para atualizar a lista de agentes, ou
+- reinicie a sessão atual do Qwen Code
 
-## Notes
+## Notas (Notes)
 
-- Qwen Code is project-scoped, not home-scoped
-- The generated Qwen files use minimal frontmatter: `name`, `description`, and
-  optional `tools`
-- If you update agents in this repo, regenerate the Qwen output before
-  reinstalling
+- O Qwen Code tem escopo de projeto, não de home
+- Os arquivos Qwen gerados usam frontmatter mínimo: `name`, `description` e
+  `tools` opcional
+- Se você atualizar agentes neste repositório, regenere a saída do Qwen antes de
+  reinstalar
