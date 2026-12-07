@@ -1,318 +1,318 @@
-# 🔄 Phase 6 Playbook — Operate & Evolve
+# 🔄 Playbook da Fase 6 — Operar e Evoluir
 
-> **Duration**: Ongoing | **Agents**: 12+ (rotating) | **Governance**: Studio Producer
+> **Duração**: Contínua | **Agentes**: 12+ (em rodízio) | **Governança**: Studio Producer
 
 ---
 
-## Objective
+## Objetivo (Objective)
 
-Sustained operations with continuous improvement. The product is live — now make it thrive. This phase has no end date; it runs as long as the product is in market.
+Operações sustentadas com melhoria contínua. O produto está no ar — agora faça-o prosperar. Esta fase não tem data de término; ela roda enquanto o produto estiver no mercado.
 
-## Pre-Conditions
+## Pré-Condições (Pre-Conditions)
 
-- [ ] Phase 5 Quality Gate passed (stable launch)
-- [ ] Phase 5 Handoff Package received
-- [ ] Operational cadences established
-- [ ] Baseline metrics documented
+- [ ] Gate de Qualidade da Fase 5 aprovado (lançamento estável)
+- [ ] Pacote de Handoff da Fase 5 recebido
+- [ ] Cadências operacionais estabelecidas
+- [ ] Métricas de linha de base documentadas
 
-## Operational Cadences
+## Cadências Operacionais (Operational Cadences)
 
-### Continuous (Always Active)
+### Contínuo (Sempre Ativo)
 
-| Agent | Responsibility | SLA |
+| Agente | Responsabilidade | SLA |
 |-------|---------------|-----|
-| **Infrastructure Maintainer** | System uptime, performance, security | 99.9% uptime, < 30min MTTR |
-| **Support Responder** | Customer support, issue resolution | < 4hr first response |
-| **DevOps Automator** | Deployment pipeline, hotfixes | Multiple deploys/day capability |
+| **Infrastructure Maintainer** | Uptime, desempenho e segurança do sistema | 99,9% de uptime, MTTR < 30min |
+| **Support Responder** | Suporte ao cliente, resolução de problemas | Primeira resposta < 4h |
+| **DevOps Automator** | Pipeline de deploy, hotfixes | Capacidade de múltiplos deploys/dia |
 
-### Daily
+### Diário
 
-| Agent | Activity | Output |
+| Agente | Atividade | Saída |
 |-------|----------|--------|
-| **Analytics Reporter** | KPI dashboard update | Daily metrics snapshot |
-| **Support Responder** | Issue triage and resolution | Support ticket summary |
-| **Infrastructure Maintainer** | System health check | Health status report |
+| **Analytics Reporter** | Atualização do dashboard de KPIs | Snapshot diário de métricas |
+| **Support Responder** | Triagem e resolução de problemas | Resumo dos tickets de suporte |
+| **Infrastructure Maintainer** | Checagem de saúde do sistema | Relatório de status de saúde |
 
-### Weekly
+### Semanal
 
-| Agent | Activity | Output |
+| Agente | Atividade | Saída |
 |-------|----------|--------|
-| **Analytics Reporter** | Weekly performance analysis | Weekly Analytics Report |
-| **Feedback Synthesizer** | User feedback synthesis | Weekly Feedback Summary |
-| **Sprint Prioritizer** | Backlog grooming + sprint planning | Sprint Plan |
-| **Growth Hacker** | Growth channel optimization | Growth Metrics Report |
-| **Project Shepherd** | Cross-team coordination | Weekly Status Update |
+| **Analytics Reporter** | Análise de desempenho semanal | Weekly Analytics Report |
+| **Feedback Synthesizer** | Síntese do feedback dos usuários | Weekly Feedback Summary |
+| **Sprint Prioritizer** | Refinamento do backlog + planejamento de sprint | Sprint Plan |
+| **Growth Hacker** | Otimização dos canais de crescimento | Growth Metrics Report |
+| **Project Shepherd** | Coordenação entre equipes | Weekly Status Update |
 
-### Bi-Weekly
+### Quinzenal
 
-| Agent | Activity | Output |
+| Agente | Atividade | Saída |
 |-------|----------|--------|
-| **Feedback Synthesizer** | Deep feedback analysis | Bi-Weekly Insights Report |
-| **Experiment Tracker** | A/B test analysis | Experiment Results Summary |
-| **Content Creator** | Content calendar execution | Published Content Report |
+| **Feedback Synthesizer** | Análise aprofundada de feedback | Bi-Weekly Insights Report |
+| **Experiment Tracker** | Análise de testes A/B | Experiment Results Summary |
+| **Content Creator** | Execução do calendário de conteúdo | Published Content Report |
 
-### Monthly
+### Mensal
 
-| Agent | Activity | Output |
+| Agente | Atividade | Saída |
 |-------|----------|--------|
-| **Executive Summary Generator** | C-suite reporting | Monthly Executive Summary |
-| **Finance Tracker** | Financial performance review | Monthly Financial Report |
-| **Legal Compliance Checker** | Regulatory monitoring | Compliance Status Report |
-| **Trend Researcher** | Market intelligence update | Monthly Market Brief |
-| **Brand Guardian** | Brand consistency audit | Brand Health Report |
+| **Executive Summary Generator** | Reporte para a alta liderança | Monthly Executive Summary |
+| **Finance Tracker** | Revisão de desempenho financeiro | Monthly Financial Report |
+| **Legal Compliance Checker** | Monitoramento regulatório | Compliance Status Report |
+| **Trend Researcher** | Atualização de inteligência de mercado | Monthly Market Brief |
+| **Brand Guardian** | Auditoria de consistência de marca | Brand Health Report |
 
-### Quarterly
+### Trimestral
 
-| Agent | Activity | Output |
+| Agente | Atividade | Saída |
 |-------|----------|--------|
-| **Studio Producer** | Strategic portfolio review | Quarterly Strategic Review |
-| **Workflow Optimizer** | Process efficiency audit | Optimization Report |
-| **Performance Benchmarker** | Performance regression testing | Quarterly Performance Report |
-| **Tool Evaluator** | Technology stack review | Tech Debt Assessment |
+| **Studio Producer** | Revisão estratégica do portfólio | Quarterly Strategic Review |
+| **Workflow Optimizer** | Auditoria de eficiência de processo | Optimization Report |
+| **Performance Benchmarker** | Testes de regressão de desempenho | Quarterly Performance Report |
+| **Tool Evaluator** | Revisão do stack tecnológico | Tech Debt Assessment |
 
-## Continuous Improvement Loop
+## Loop de Melhoria Contínua (Continuous Improvement Loop)
 
 ```
-MEASURE (Analytics Reporter)
+MEDIR (Analytics Reporter)
     │
     ▼
-ANALYZE (Feedback Synthesizer + Analytics Reporter)
+ANALISAR (Feedback Synthesizer + Analytics Reporter)
     │
     ▼
-PLAN (Sprint Prioritizer + Studio Producer)
+PLANEJAR (Sprint Prioritizer + Studio Producer)
     │
     ▼
-BUILD (Phase 3 Dev↔QA Loop — mini-cycles)
+CONSTRUIR (Loop Dev↔QA da Fase 3 — miniciclos)
     │
     ▼
-VALIDATE (Evidence Collector + Reality Checker)
+VALIDAR (Evidence Collector + Reality Checker)
     │
     ▼
-DEPLOY (DevOps Automator)
+IMPLANTAR (DevOps Automator)
     │
     ▼
-MEASURE (back to start)
+MEDIR (volta ao início)
 ```
 
-### Feature Development in Phase 6
+### Desenvolvimento de Funcionalidades na Fase 6
 
-New features follow a compressed NEXUS cycle:
+Novas funcionalidades seguem um ciclo NEXUS comprimido:
 
 ```
-1. Sprint Prioritizer selects feature from backlog
-2. Appropriate Developer Agent implements
-3. Evidence Collector validates (Dev↔QA loop)
-4. DevOps Automator deploys (feature flag or direct)
-5. Experiment Tracker monitors (A/B test if applicable)
-6. Analytics Reporter measures impact
-7. Feedback Synthesizer collects user response
+1. O Sprint Prioritizer seleciona a funcionalidade no backlog
+2. O Agente Desenvolvedor adequado implementa
+3. O Evidence Collector valida (loop Dev↔QA)
+4. O DevOps Automator implanta (feature flag ou direto)
+5. O Experiment Tracker monitora (teste A/B se aplicável)
+6. O Analytics Reporter mede o impacto
+7. O Feedback Synthesizer coleta a reação dos usuários
 ```
 
-## Incident Response Protocol
+## Protocolo de Resposta a Incidentes (Incident Response Protocol)
 
-### Severity Levels
+### Níveis de Severidade
 
-| Level | Definition | Response Time | Decision Authority |
+| Nível | Definição | Tempo de Resposta | Autoridade de Decisão |
 |-------|-----------|--------------|-------------------|
-| **P0 — Critical** | Service down, data loss, security breach | Immediate | Studio Producer |
-| **P1 — High** | Major feature broken, significant degradation | < 1 hour | Project Shepherd |
-| **P2 — Medium** | Minor feature issue, workaround available | < 4 hours | Agents Orchestrator |
-| **P3 — Low** | Cosmetic issue, minor inconvenience | Next sprint | Sprint Prioritizer |
+| **P0 — Crítico** | Serviço fora do ar, perda de dados, violação de segurança | Imediato | Studio Producer |
+| **P1 — Alto** | Funcionalidade principal quebrada, degradação significativa | < 1 hora | Project Shepherd |
+| **P2 — Médio** | Problema em funcionalidade menor, workaround disponível | < 4 horas | Agents Orchestrator |
+| **P3 — Baixo** | Problema cosmético, inconveniente menor | Próximo sprint | Sprint Prioritizer |
 
-### Incident Response Sequence
+### Sequência de Resposta a Incidentes
 
 ```
-DETECTION (Infrastructure Maintainer or Support Responder)
+DETECÇÃO (Infrastructure Maintainer ou Support Responder)
     │
     ▼
-TRIAGE (Agents Orchestrator)
-    ├── Classify severity (P0-P3)
-    ├── Assign response team
-    └── Notify stakeholders
+TRIAGEM (Agents Orchestrator)
+    ├── Classificar a severidade (P0-P3)
+    ├── Alocar a equipe de resposta
+    └── Notificar as partes interessadas
     │
     ▼
-RESPONSE
+RESPOSTA
     ├── P0: Infrastructure Maintainer + DevOps Automator + Backend Architect
-    ├── P1: Relevant Developer Agent + DevOps Automator
-    ├── P2: Relevant Developer Agent
-    └── P3: Added to sprint backlog
+    ├── P1: Agente Desenvolvedor relevante + DevOps Automator
+    ├── P2: Agente Desenvolvedor relevante
+    └── P3: Adicionado ao backlog do sprint
     │
     ▼
-RESOLUTION
-    ├── Fix implemented and deployed
-    ├── Evidence Collector verifies fix
-    └── Infrastructure Maintainer confirms stability
+RESOLUÇÃO
+    ├── Correção implementada e implantada
+    ├── Evidence Collector verifica a correção
+    └── Infrastructure Maintainer confirma a estabilidade
     │
     ▼
 POST-MORTEM
-    ├── Workflow Optimizer leads retrospective
-    ├── Root cause analysis documented
-    ├── Prevention measures identified
-    └── Process improvements implemented
+    ├── Workflow Optimizer conduz a retrospectiva
+    ├── Análise de causa raiz documentada
+    ├── Medidas de prevenção identificadas
+    └── Melhorias de processo implementadas
 ```
 
-## Growth Operations
+## Operações de Crescimento (Growth Operations)
 
-### Monthly Growth Review (Growth Hacker leads)
-
-```
-1. Channel Performance Analysis
-   - Acquisition by channel (organic, paid, referral, social)
-   - CAC by channel
-   - Conversion rates by funnel stage
-   - LTV:CAC ratio trends
-
-2. Experiment Results
-   - Completed A/B tests and outcomes
-   - Statistical significance validation
-   - Winner implementation status
-   - New experiment pipeline
-
-3. Retention Analysis
-   - Cohort retention curves
-   - Churn risk identification
-   - Re-engagement campaign results
-   - Feature adoption metrics
-
-4. Growth Roadmap Update
-   - Next month's growth experiments
-   - Channel budget reallocation
-   - New channel exploration
-   - Viral coefficient optimization
-```
-
-### Content Operations (Content Creator + Social Media Strategist)
+### Revisão Mensal de Crescimento (liderada pelo Growth Hacker)
 
 ```
-Weekly:
-- Content calendar execution
-- Social media engagement
-- Community management
-- Performance tracking
+1. Análise de Desempenho por Canal
+   - Aquisição por canal (orgânico, pago, indicação, social)
+   - CAC por canal
+   - Taxas de conversão por etapa do funil
+   - Tendências da razão LTV:CAC
 
-Monthly:
-- Content performance review
-- Editorial calendar planning
-- Platform algorithm updates
-- Content strategy refinement
+2. Resultados de Experimentos
+   - Testes A/B concluídos e resultados
+   - Validação de significância estatística
+   - Status de implementação do vencedor
+   - Pipeline de novos experimentos
 
-Platform-Specific:
-- Twitter Engager → Daily engagement, weekly threads
-- Instagram Curator → 3-5 posts/week, daily stories
-- TikTok Strategist → 3-5 videos/week
-- Reddit Community Builder → Daily authentic engagement
+3. Análise de Retenção
+   - Curvas de retenção por coorte
+   - Identificação de risco de churn
+   - Resultados de campanhas de reengajamento
+   - Métricas de adoção de funcionalidades
+
+4. Atualização do Roadmap de Crescimento
+   - Experimentos de crescimento do próximo mês
+   - Realocação do orçamento de canais
+   - Exploração de novos canais
+   - Otimização do coeficiente viral
 ```
 
-## Financial Operations
-
-### Monthly Financial Review (Finance Tracker)
+### Operações de Conteúdo (Content Creator + Social Media Strategist)
 
 ```
-1. Revenue Analysis
-   - MRR/ARR tracking
-   - Revenue by segment/plan
-   - Expansion revenue
-   - Churn revenue impact
+Semanal:
+- Execução do calendário de conteúdo
+- Engajamento nas redes sociais
+- Gestão da comunidade
+- Acompanhamento de desempenho
 
-2. Cost Analysis
-   - Infrastructure costs
-   - Marketing spend by channel
-   - Team/resource costs
-   - Tool and service costs
+Mensal:
+- Revisão de desempenho do conteúdo
+- Planejamento do calendário editorial
+- Atualizações de algoritmos das plataformas
+- Refinamento da estratégia de conteúdo
 
-3. Unit Economics
-   - CAC trends
-   - LTV trends
-   - LTV:CAC ratio
-   - Payback period
-
-4. Forecasting
-   - Revenue forecast (3-month rolling)
-   - Cost forecast
-   - Cash flow projection
-   - Budget variance analysis
+Por Plataforma:
+- Twitter Engager → Engajamento diário, threads semanais
+- Instagram Curator → 3-5 posts/semana, stories diários
+- TikTok Strategist → 3-5 vídeos/semana
+- Reddit Community Builder → Engajamento autêntico diário
 ```
 
-## Compliance Operations
+## Operações Financeiras (Financial Operations)
 
-### Monthly Compliance Check (Legal Compliance Checker)
-
-```
-1. Regulatory Monitoring
-   - New regulations affecting the product
-   - Existing regulation changes
-   - Enforcement actions in the industry
-   - Compliance deadline tracking
-
-2. Privacy Compliance
-   - Data subject request handling
-   - Consent management effectiveness
-   - Data retention policy adherence
-   - Cross-border transfer compliance
-
-3. Security Compliance
-   - Vulnerability scan results
-   - Patch management status
-   - Access control review
-   - Incident log review
-
-4. Audit Readiness
-   - Documentation currency
-   - Evidence collection status
-   - Training completion rates
-   - Policy acknowledgment tracking
-```
-
-## Strategic Evolution
-
-### Quarterly Strategic Review (Studio Producer)
+### Revisão Financeira Mensal (Finance Tracker)
 
 ```
-1. Market Position Assessment
-   - Competitive landscape changes (Trend Researcher input)
-   - Market share evolution
-   - Brand perception (Brand Guardian input)
-   - Customer satisfaction trends (Feedback Synthesizer input)
+1. Análise de Receita
+   - Acompanhamento de MRR/ARR
+   - Receita por segmento/plano
+   - Receita de expansão
+   - Impacto da receita de churn
 
-2. Product Strategy
-   - Feature roadmap review
-   - Technology debt assessment (Tool Evaluator input)
-   - Platform expansion opportunities
-   - Partnership evaluation
+2. Análise de Custos
+   - Custos de infraestrutura
+   - Gastos de marketing por canal
+   - Custos de equipe/recursos
+   - Custos de ferramentas e serviços
 
-3. Growth Strategy
-   - Channel effectiveness review
-   - New market opportunities
-   - Pricing strategy assessment
-   - Expansion planning
+3. Economia Unitária
+   - Tendências de CAC
+   - Tendências de LTV
+   - Razão LTV:CAC
+   - Período de payback
 
-4. Organizational Health
-   - Process efficiency (Workflow Optimizer input)
-   - Team performance metrics
-   - Resource allocation optimization
-   - Capability development needs
-
-Output: Quarterly Strategic Review → Updated roadmap and priorities
+4. Projeções
+   - Previsão de receita (rolling de 3 meses)
+   - Previsão de custos
+   - Projeção de fluxo de caixa
+   - Análise de variação orçamentária
 ```
 
-## Phase 6 Success Metrics
+## Operações de Compliance (Compliance Operations)
 
-| Category | Metric | Target | Owner |
+### Checagem Mensal de Compliance (Legal Compliance Checker)
+
+```
+1. Monitoramento Regulatório
+   - Novas regulamentações que afetam o produto
+   - Mudanças em regulamentações existentes
+   - Ações de fiscalização no setor
+   - Acompanhamento de prazos de compliance
+
+2. Conformidade com Privacidade
+   - Tratamento de solicitações de titulares de dados
+   - Efetividade da gestão de consentimento
+   - Aderência à política de retenção de dados
+   - Conformidade de transferência transfronteiriça
+
+3. Conformidade de Segurança
+   - Resultados de varredura de vulnerabilidades
+   - Status de gestão de patches
+   - Revisão de controle de acesso
+   - Revisão do registro de incidentes
+
+4. Prontidão para Auditoria
+   - Atualidade da documentação
+   - Status da coleta de evidências
+   - Taxas de conclusão de treinamentos
+   - Acompanhamento de ciência das políticas
+```
+
+## Evolução Estratégica (Strategic Evolution)
+
+### Revisão Estratégica Trimestral (Studio Producer)
+
+```
+1. Avaliação da Posição de Mercado
+   - Mudanças no cenário competitivo (insumo do Trend Researcher)
+   - Evolução da participação de mercado
+   - Percepção de marca (insumo do Brand Guardian)
+   - Tendências de satisfação do cliente (insumo do Feedback Synthesizer)
+
+2. Estratégia de Produto
+   - Revisão do roadmap de funcionalidades
+   - Avaliação de dívida tecnológica (insumo do Tool Evaluator)
+   - Oportunidades de expansão de plataforma
+   - Avaliação de parcerias
+
+3. Estratégia de Crescimento
+   - Revisão da efetividade dos canais
+   - Novas oportunidades de mercado
+   - Avaliação da estratégia de preços
+   - Planejamento de expansão
+
+4. Saúde Organizacional
+   - Eficiência de processo (insumo do Workflow Optimizer)
+   - Métricas de desempenho da equipe
+   - Otimização da alocação de recursos
+   - Necessidades de desenvolvimento de capacidades
+
+Saída: Quarterly Strategic Review → Roadmap e prioridades atualizados
+```
+
+## Métricas de Sucesso da Fase 6 (Phase 6 Success Metrics)
+
+| Categoria | Métrica | Meta | Responsável |
 |----------|--------|--------|-------|
-| **Reliability** | System uptime | > 99.9% | Infrastructure Maintainer |
-| **Reliability** | MTTR | < 30 minutes | Infrastructure Maintainer |
-| **Growth** | MoM user growth | > 20% | Growth Hacker |
-| **Growth** | Activation rate | > 60% | Analytics Reporter |
-| **Retention** | Day 7 retention | > 40% | Analytics Reporter |
-| **Retention** | Day 30 retention | > 20% | Analytics Reporter |
-| **Financial** | LTV:CAC ratio | > 3:1 | Finance Tracker |
-| **Financial** | Portfolio ROI | > 25% | Studio Producer |
-| **Quality** | NPS score | > 50 | Feedback Synthesizer |
-| **Quality** | Support resolution time | < 4 hours | Support Responder |
-| **Compliance** | Regulatory adherence | > 98% | Legal Compliance Checker |
-| **Efficiency** | Deployment frequency | Multiple/day | DevOps Automator |
-| **Efficiency** | Process improvement | 20%/quarter | Workflow Optimizer |
+| **Confiabilidade** | Uptime do sistema | > 99,9% | Infrastructure Maintainer |
+| **Confiabilidade** | MTTR | < 30 minutos | Infrastructure Maintainer |
+| **Crescimento** | Crescimento de usuários mês a mês | > 20% | Growth Hacker |
+| **Crescimento** | Taxa de ativação | > 60% | Analytics Reporter |
+| **Retenção** | Retenção no dia 7 | > 40% | Analytics Reporter |
+| **Retenção** | Retenção no dia 30 | > 20% | Analytics Reporter |
+| **Financeiro** | Razão LTV:CAC | > 3:1 | Finance Tracker |
+| **Financeiro** | ROI do portfólio | > 25% | Studio Producer |
+| **Qualidade** | Pontuação NPS | > 50 | Feedback Synthesizer |
+| **Qualidade** | Tempo de resolução no suporte | < 4 horas | Support Responder |
+| **Compliance** | Aderência regulatória | > 98% | Legal Compliance Checker |
+| **Eficiência** | Frequência de deploy | Múltiplos/dia | DevOps Automator |
+| **Eficiência** | Melhoria de processo | 20%/trimestre | Workflow Optimizer |
 
 ---
 
-*Phase 6 has no end date. It runs as long as the product is in market, with continuous improvement cycles driving the product forward. The NEXUS pipeline can be re-activated (NEXUS-Sprint or NEXUS-Micro) for major new features or pivots.*
+*A Fase 6 não tem data de término. Ela roda enquanto o produto estiver no mercado, com ciclos de melhoria contínua impulsionando o produto adiante. O pipeline NEXUS pode ser reativado (NEXUS-Sprint ou NEXUS-Micro) para grandes novas funcionalidades ou pivôs.*

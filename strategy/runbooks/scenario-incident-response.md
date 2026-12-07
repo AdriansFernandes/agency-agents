@@ -1,217 +1,217 @@
-# 🚨 Runbook: Incident Response
+# 🚨 Runbook: Resposta a Incidentes
 
-> **Mode**: NEXUS-Micro | **Duration**: Minutes to hours | **Agents**: 3-8
+> **Modo**: NEXUS-Micro | **Duração**: De minutos a horas | **Agentes**: 3-8
 
 ---
 
-## Scenario
+## Cenário (Scenario)
 
-Something is broken in production. Users are affected. Speed of response matters, but so does doing it right. This runbook covers detection through post-mortem.
+Algo quebrou em produção. Usuários estão sendo afetados. A velocidade da resposta importa, mas fazer certo também. Este runbook cobre desde a detecção até o post-mortem.
 
-## Severity Classification
+## Classificação de Severidade (Severity Classification)
 
-| Level | Definition | Examples | Response Time |
+| Nível | Definição | Exemplos | Tempo de Resposta |
 |-------|-----------|----------|--------------|
-| **P0 — Critical** | Service completely down, data loss, security breach | Database corruption, DDoS attack, auth system failure | Immediate (all hands) |
-| **P1 — High** | Major feature broken, significant performance degradation | Payment processing down, 50%+ error rate, 10x latency | < 1 hour |
-| **P2 — Medium** | Minor feature broken, workaround available | Search not working, non-critical API errors | < 4 hours |
-| **P3 — Low** | Cosmetic issue, minor inconvenience | Styling bug, typo, minor UI glitch | Next sprint |
+| **P0 — Crítico** | Serviço completamente fora do ar, perda de dados, violação de segurança | Corrupção de banco de dados, ataque DDoS, falha do sistema de auth | Imediato (todos envolvidos) |
+| **P1 — Alto** | Funcionalidade principal quebrada, degradação significativa de desempenho | Processamento de pagamentos fora do ar, taxa de erro de 50%+, latência 10x | < 1 hora |
+| **P2 — Médio** | Funcionalidade menor quebrada, workaround disponível | Busca não funcionando, erros de API não críticos | < 4 horas |
+| **P3 — Baixo** | Problema cosmético, inconveniente menor | Bug de estilização, erro de digitação, falha menor de UI | Próximo sprint |
 
-## Response Teams by Severity
+## Equipes de Resposta por Severidade (Response Teams by Severity)
 
-### P0 — Critical Response Team
-| Agent | Role | Action |
+### P0 — Equipe de Resposta Crítica
+| Agente | Papel | Ação |
 |-------|------|--------|
-| **Infrastructure Maintainer** | Incident commander | Assess scope, coordinate response |
-| **DevOps Automator** | Deployment/rollback | Execute rollback if needed |
-| **Backend Architect** | Root cause investigation | Diagnose system issues |
-| **Frontend Developer** | UI-side investigation | Diagnose client-side issues |
-| **Support Responder** | User communication | Status page updates, user notifications |
-| **Executive Summary Generator** | Stakeholder communication | Real-time executive updates |
+| **Infrastructure Maintainer** | Comandante do incidente | Avaliar escopo, coordenar a resposta |
+| **DevOps Automator** | Deploy/rollback | Executar rollback se necessário |
+| **Backend Architect** | Investigação da causa raiz | Diagnosticar problemas de sistema |
+| **Frontend Developer** | Investigação do lado do cliente | Diagnosticar problemas de client-side |
+| **Support Responder** | Comunicação com usuários | Atualizações da status page, notificações aos usuários |
+| **Executive Summary Generator** | Comunicação com as partes interessadas | Atualizações executivas em tempo real |
 
-### P1 — High Response Team
-| Agent | Role |
+### P1 — Equipe de Resposta Alta
+| Agente | Papel |
 |-------|------|
-| **Infrastructure Maintainer** | Incident commander |
-| **DevOps Automator** | Deployment support |
-| **Relevant Developer Agent** | Fix implementation |
-| **Support Responder** | User communication |
+| **Infrastructure Maintainer** | Comandante do incidente |
+| **DevOps Automator** | Suporte ao deploy |
+| **Agente Desenvolvedor relevante** | Implementação da correção |
+| **Support Responder** | Comunicação com usuários |
 
-### P2 — Medium Response
-| Agent | Role |
+### P2 — Resposta Média
+| Agente | Papel |
 |-------|------|
-| **Relevant Developer Agent** | Fix implementation |
-| **Evidence Collector** | Verify fix |
+| **Agente Desenvolvedor relevante** | Implementação da correção |
+| **Evidence Collector** | Verificação da correção |
 
-### P3 — Low Response
-| Agent | Role |
+### P3 — Resposta Baixa
+| Agente | Papel |
 |-------|------|
-| **Sprint Prioritizer** | Add to backlog |
+| **Sprint Prioritizer** | Adicionar ao backlog |
 
-## Incident Response Sequence
+## Sequência de Resposta a Incidentes (Incident Response Sequence)
 
-### Step 1: Detection & Triage (0-5 minutes)
+### Etapa 1: Detecção e Triagem (0-5 minutos)
 
 ```
-TRIGGER: Alert from monitoring / User report / Agent detection
+GATILHO: Alerta de monitoramento / Relato de usuário / Detecção por agente
 
 Infrastructure Maintainer:
-1. Acknowledge alert
-2. Assess scope and impact
-   - How many users affected?
-   - Which services are impacted?
-   - Is data at risk?
-3. Classify severity (P0/P1/P2/P3)
-4. Activate appropriate response team
-5. Create incident channel/thread
+1. Reconhecer o alerta
+2. Avaliar o escopo e o impacto
+   - Quantos usuários estão afetados?
+   - Quais serviços estão impactados?
+   - Há dados em risco?
+3. Classificar a severidade (P0/P1/P2/P3)
+4. Ativar a equipe de resposta adequada
+5. Criar o canal/thread do incidente
 
-Output: Incident classification + response team activated
+Saída: Classificação do incidente + equipe de resposta ativada
 ```
 
-### Step 2: Investigation (5-30 minutes)
+### Etapa 2: Investigação (5-30 minutos)
 
 ```
-PARALLEL INVESTIGATION:
+INVESTIGAÇÃO EM PARALELO:
 
 Infrastructure Maintainer:
-├── Check system metrics (CPU, memory, network, disk)
-├── Review error logs
-├── Check recent deployments
-└── Verify external dependencies
+├── Checar métricas do sistema (CPU, memória, rede, disco)
+├── Revisar logs de erro
+├── Checar deploys recentes
+└── Verificar dependências externas
 
-Backend Architect (if P0/P1):
-├── Check database health
-├── Review API error rates
-├── Check service communication
-└── Identify failing component
+Backend Architect (se P0/P1):
+├── Checar a saúde do banco de dados
+├── Revisar taxas de erro da API
+├── Checar a comunicação entre serviços
+└── Identificar o componente com falha
 
 DevOps Automator:
-├── Review recent deployment history
-├── Check CI/CD pipeline status
-├── Prepare rollback if needed
-└── Verify infrastructure state
+├── Revisar o histórico recente de deploys
+├── Checar o status do pipeline CI/CD
+├── Preparar rollback se necessário
+└── Verificar o estado da infraestrutura
 
-Output: Root cause identified (or narrowed to component)
+Saída: Causa raiz identificada (ou restrita a um componente)
 ```
 
-### Step 3: Mitigation (15-60 minutes)
+### Etapa 3: Mitigação (15-60 minutos)
 
 ```
-DECISION TREE:
+ÁRVORE DE DECISÃO:
 
-IF caused by recent deployment:
-  → DevOps Automator: Execute rollback
-  → Infrastructure Maintainer: Verify recovery
-  → Evidence Collector: Confirm fix
+SE causado por deploy recente:
+  → DevOps Automator: Executar rollback
+  → Infrastructure Maintainer: Verificar a recuperação
+  → Evidence Collector: Confirmar a correção
 
-IF caused by infrastructure issue:
-  → Infrastructure Maintainer: Scale/restart/failover
-  → DevOps Automator: Support infrastructure changes
-  → Verify recovery
+SE causado por problema de infraestrutura:
+  → Infrastructure Maintainer: Escalar/reiniciar/failover
+  → DevOps Automator: Apoiar as mudanças de infraestrutura
+  → Verificar a recuperação
 
-IF caused by code bug:
-  → Relevant Developer Agent: Implement hotfix
-  → Evidence Collector: Verify fix
-  → DevOps Automator: Deploy hotfix
-  → Infrastructure Maintainer: Monitor recovery
+SE causado por bug de código:
+  → Agente Desenvolvedor relevante: Implementar hotfix
+  → Evidence Collector: Verificar a correção
+  → DevOps Automator: Implantar o hotfix
+  → Infrastructure Maintainer: Monitorar a recuperação
 
-IF caused by external dependency:
-  → Infrastructure Maintainer: Activate fallback/cache
-  → Support Responder: Communicate to users
-  → Monitor for external recovery
+SE causado por dependência externa:
+  → Infrastructure Maintainer: Ativar fallback/cache
+  → Support Responder: Comunicar aos usuários
+  → Monitorar a recuperação externa
 
-THROUGHOUT:
-  → Support Responder: Update status page every 15 minutes
-  → Executive Summary Generator: Brief stakeholders (P0 only)
+DURANTE TODO O PROCESSO:
+  → Support Responder: Atualizar a status page a cada 15 minutos
+  → Executive Summary Generator: Briefar as partes interessadas (apenas P0)
 ```
 
-### Step 4: Resolution Verification (Post-fix)
+### Etapa 4: Verificação da Resolução (Pós-correção)
 
 ```
 Evidence Collector:
-1. Verify the fix resolves the issue
-2. Screenshot evidence of working state
-3. Confirm no new issues introduced
+1. Verificar se a correção resolve o problema
+2. Screenshot como evidência do estado funcional
+3. Confirmar que nenhum problema novo foi introduzido
 
 Infrastructure Maintainer:
-1. Verify all metrics returning to normal
-2. Confirm no cascading failures
-3. Monitor for 30 minutes post-fix
+1. Verificar se todas as métricas voltaram ao normal
+2. Confirmar que não há falhas em cascata
+3. Monitorar por 30 minutos após a correção
 
-API Tester (if API-related):
-1. Run regression on affected endpoints
-2. Verify response times normalized
-3. Confirm error rates at baseline
+API Tester (se relacionado a API):
+1. Rodar regressão nos endpoints afetados
+2. Verificar se os tempos de resposta normalizaram
+3. Confirmar que as taxas de erro voltaram à linha de base
 
-Output: Incident resolved confirmation
+Saída: Confirmação de que o incidente foi resolvido
 ```
 
-### Step 5: Post-Mortem (Within 48 hours)
+### Etapa 5: Post-Mortem (Dentro de 48 horas)
 
 ```
-Workflow Optimizer leads post-mortem:
+O Workflow Optimizer conduz o post-mortem:
 
-1. Timeline reconstruction
-   - When was the issue introduced?
-   - When was it detected?
-   - When was it resolved?
-   - Total user impact duration
+1. Reconstrução da linha do tempo
+   - Quando o problema foi introduzido?
+   - Quando foi detectado?
+   - Quando foi resolvido?
+   - Duração total do impacto aos usuários
 
-2. Root cause analysis
-   - What failed?
-   - Why did it fail?
-   - Why wasn't it caught earlier?
-   - 5 Whys analysis
+2. Análise de causa raiz
+   - O que falhou?
+   - Por que falhou?
+   - Por que não foi detectado antes?
+   - Análise dos 5 Porquês
 
-3. Impact assessment
-   - Users affected
-   - Revenue impact
-   - Reputation impact
-   - Data impact
+3. Avaliação de impacto
+   - Usuários afetados
+   - Impacto em receita
+   - Impacto na reputação
+   - Impacto nos dados
 
-4. Prevention measures
-   - What monitoring would have caught this sooner?
-   - What testing would have prevented this?
-   - What process changes are needed?
-   - What infrastructure changes are needed?
+4. Medidas de prevenção
+   - Qual monitoramento teria detectado isso antes?
+   - Qual teste teria prevenido isso?
+   - Quais mudanças de processo são necessárias?
+   - Quais mudanças de infraestrutura são necessárias?
 
-5. Action items
-   - [Action] → [Owner] → [Deadline]
-   - [Action] → [Owner] → [Deadline]
-   - [Action] → [Owner] → [Deadline]
+5. Itens de ação
+   - [Ação] → [Responsável] → [Prazo]
+   - [Ação] → [Responsável] → [Prazo]
+   - [Ação] → [Responsável] → [Prazo]
 
-Output: Post-Mortem Report → Sprint Prioritizer adds prevention tasks to backlog
+Saída: Post-Mortem Report → o Sprint Prioritizer adiciona tarefas de prevenção ao backlog
 ```
 
-## Communication Templates
+## Templates de Comunicação (Communication Templates)
 
-### Status Page Update (Support Responder)
+### Atualização da Status Page (Support Responder)
 ```
-[TIMESTAMP] — [SERVICE NAME] Incident
+[TIMESTAMP] — Incidente em [SERVICE NAME]
 
 Status: [Investigating / Identified / Monitoring / Resolved]
-Impact: [Description of user impact]
-Current action: [What we're doing about it]
-Next update: [When to expect the next update]
+Impacto: [Descrição do impacto ao usuário]
+Ação em andamento: [O que estamos fazendo a respeito]
+Próxima atualização: [Quando esperar a próxima atualização]
 ```
 
-### Executive Update (Executive Summary Generator — P0 only)
+### Atualização Executiva (Executive Summary Generator — apenas P0)
 ```
 INCIDENT BRIEF — [TIMESTAMP]
 
-SITUATION: [Service] is [down/degraded] affecting [N users/% of traffic]
-CAUSE: [Known/Under investigation] — [Brief description if known]
-ACTION: [What's being done] — ETA [time estimate]
-IMPACT: [Business impact — revenue, users, reputation]
-NEXT UPDATE: [Timestamp]
+SITUAÇÃO: [Serviço] está [down/degradado] afetando [N usuários/% do tráfego]
+CAUSA: [Conhecida/Em investigação] — [Breve descrição, se conhecida]
+AÇÃO: [O que está sendo feito] — ETA [estimativa de tempo]
+IMPACTO: [Impacto no negócio — receita, usuários, reputação]
+PRÓXIMA ATUALIZAÇÃO: [Timestamp]
 ```
 
-## Escalation Matrix
+## Matriz de Escalonamento (Escalation Matrix)
 
-| Condition | Escalate To | Action |
+| Condição | Escalar Para | Ação |
 |-----------|------------|--------|
-| P0 not resolved in 30 min | Studio Producer | Additional resources, vendor escalation |
-| P1 not resolved in 2 hours | Project Shepherd | Resource reallocation |
-| Data breach suspected | Legal Compliance Checker | Regulatory notification assessment |
-| User data affected | Legal Compliance Checker + Executive Summary Generator | GDPR/CCPA notification |
-| Revenue impact > $X | Finance Tracker + Studio Producer | Business impact assessment |
+| P0 não resolvido em 30 min | Studio Producer | Recursos adicionais, escalonamento com fornecedores |
+| P1 não resolvido em 2 horas | Project Shepherd | Realocação de recursos |
+| Suspeita de vazamento de dados | Legal Compliance Checker | Avaliação de notificação regulatória |
+| Dados de usuários afetados | Legal Compliance Checker + Executive Summary Generator | Notificação GDPR/CCPA |
+| Impacto em receita > $X | Finance Tracker + Studio Producer | Avaliação de impacto no negócio |

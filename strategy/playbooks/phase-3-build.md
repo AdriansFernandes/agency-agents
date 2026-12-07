@@ -1,286 +1,286 @@
-# 🔨 Phase 3 Playbook — Build & Iterate
+# 🔨 Playbook da Fase 3 — Construção e Iteração
 
-> **Duration**: 2-12 weeks (varies by scope) | **Agents**: 15-30+ | **Gate Keeper**: Agents Orchestrator
+> **Duração**: 2-12 semanas (varia conforme o escopo) | **Agentes**: 15-30+ | **Responsável pelo Gate**: Agents Orchestrator
 
 ---
 
-## Objective
+## Objetivo (Objective)
 
-Implement all features through continuous Dev↔QA loops. Every task is validated before the next begins. This is where the bulk of the work happens — and where NEXUS's orchestration delivers the most value.
+Implemente todas as funcionalidades por meio de loops contínuos Dev↔QA. Cada tarefa é validada antes de a próxima começar. É aqui que o grosso do trabalho acontece — e onde a orquestração do NEXUS entrega o maior valor.
 
-## Pre-Conditions
+## Pré-Condições (Pre-Conditions)
 
-- [ ] Phase 2 Quality Gate passed (foundation verified)
-- [ ] Sprint Prioritizer backlog available with RICE scores
-- [ ] CI/CD pipeline operational
-- [ ] Design system and component library ready
-- [ ] API scaffold with auth system ready
+- [ ] Gate de Qualidade da Fase 2 aprovado (fundação verificada)
+- [ ] Backlog do Sprint Prioritizer disponível com pontuações RICE
+- [ ] Pipeline CI/CD operacional
+- [ ] Design system e biblioteca de componentes prontos
+- [ ] Scaffold de API com sistema de auth pronto
 
-## The Dev↔QA Loop — Core Mechanic
+## O Loop Dev↔QA — Mecânica Central (The Dev↔QA Loop — Core Mechanic)
 
-The Agents Orchestrator manages every task through this cycle:
+O Agents Orchestrator gerencia cada tarefa por meio deste ciclo:
 
 ```
-FOR EACH task IN sprint_backlog (ordered by RICE score):
+PARA CADA tarefa NO sprint_backlog (ordenadas por pontuação RICE):
 
-  1. ASSIGN task to appropriate Developer Agent (see assignment matrix)
-  2. Developer IMPLEMENTS task
-  3. Evidence Collector TESTS task
-     - Visual screenshots (desktop, tablet, mobile)
-     - Functional verification against acceptance criteria
-     - Brand consistency check
-  4. IF verdict == PASS:
-       Mark task complete
-       Move to next task
-     ELIF verdict == FAIL AND attempts < 3:
-       Send QA feedback to Developer
-       Developer FIXES specific issues
-       Return to step 3
-     ELIF attempts >= 3:
-       ESCALATE to Agents Orchestrator
-       Orchestrator decides: reassign, decompose, defer, or accept
-  5. UPDATE pipeline status report
+  1. ATRIBUIR a tarefa ao Agente Desenvolvedor adequado (ver matriz de atribuição)
+  2. O Desenvolvedor IMPLEMENTA a tarefa
+  3. O Evidence Collector TESTA a tarefa
+     - Screenshots visuais (desktop, tablet, mobile)
+     - Verificação funcional contra os critérios de aceite
+     - Checagem de consistência de marca
+  4. SE veredito == PASS:
+       Marcar tarefa como concluída
+       Avançar para a próxima tarefa
+     SENÃO SE veredito == FAIL E tentativas < 3:
+       Enviar feedback de QA ao Desenvolvedor
+       O Desenvolvedor CORRIGE os problemas específicos
+       Voltar ao passo 3
+     SENÃO SE tentativas >= 3:
+       ESCALAR para o Agents Orchestrator
+       O Orchestrator decide: reatribuir, decompor, adiar ou aceitar
+  5. ATUALIZAR o relatório de status do pipeline
 ```
 
-## Agent Assignment Matrix
+## Matriz de Atribuição de Agentes (Agent Assignment Matrix)
 
-### Primary Developer Assignment
+### Atribuição Primária de Desenvolvedores
 
-| Task Category | Primary Agent | Backup Agent | QA Agent |
+| Categoria de Tarefa | Agente Primário | Agente Reserva | Agente de QA |
 |--------------|--------------|-------------|----------|
-| **React/Vue/Angular UI** | Frontend Developer | Rapid Prototyper | Evidence Collector |
-| **REST/GraphQL API** | Backend Architect | Senior Developer | API Tester |
-| **Database operations** | Backend Architect | — | API Tester |
+| **UI React/Vue/Angular** | Frontend Developer | Rapid Prototyper | Evidence Collector |
+| **API REST/GraphQL** | Backend Architect | Senior Developer | API Tester |
+| **Operações de banco de dados** | Backend Architect | — | API Tester |
 | **Mobile (iOS/Android)** | Mobile App Builder | — | Evidence Collector |
-| **ML model/pipeline** | AI Engineer | — | Test Results Analyzer |
-| **CI/CD/Infrastructure** | DevOps Automator | Infrastructure Maintainer | Performance Benchmarker |
-| **Premium/complex feature** | Senior Developer | Backend Architect | Evidence Collector |
-| **Quick prototype/POC** | Rapid Prototyper | Frontend Developer | Evidence Collector |
-| **WebXR/immersive** | XR Immersive Developer | — | Evidence Collector |
+| **Modelo/pipeline de ML** | AI Engineer | — | Test Results Analyzer |
+| **CI/CD/Infraestrutura** | DevOps Automator | Infrastructure Maintainer | Performance Benchmarker |
+| **Funcionalidade premium/complexa** | Senior Developer | Backend Architect | Evidence Collector |
+| **Protótipo rápido/POC** | Rapid Prototyper | Frontend Developer | Evidence Collector |
+| **WebXR/imersivo** | XR Immersive Developer | — | Evidence Collector |
 | **visionOS** | visionOS Spatial Engineer | macOS Spatial/Metal Engineer | Evidence Collector |
-| **Cockpit controls** | XR Cockpit Interaction Specialist | XR Interface Architect | Evidence Collector |
-| **CLI/terminal tools** | Terminal Integration Specialist | — | API Tester |
-| **Code intelligence** | LSP/Index Engineer | — | Test Results Analyzer |
-| **Performance optimization** | Performance Benchmarker | Infrastructure Maintainer | Performance Benchmarker |
+| **Controles de cockpit** | XR Cockpit Interaction Specialist | XR Interface Architect | Evidence Collector |
+| **Ferramentas CLI/terminal** | Terminal Integration Specialist | — | API Tester |
+| **Inteligência de código** | LSP/Index Engineer | — | Test Results Analyzer |
+| **Otimização de desempenho** | Performance Benchmarker | Infrastructure Maintainer | Performance Benchmarker |
 
-### Specialist Support (activated as needed)
+### Suporte Especializado (ativado conforme a necessidade)
 
-| Specialist | When to Activate | Trigger |
+| Especialista | Quando Ativar | Gatilho |
 |-----------|-----------------|---------|
-| UI Designer | Component needs visual refinement | Developer requests design guidance |
-| Whimsy Injector | Feature needs delight/personality | UX review identifies opportunity |
-| Visual Storyteller | Visual narrative content needed | Content requires visual assets |
-| Brand Guardian | Brand consistency concern | QA finds brand deviation |
-| XR Interface Architect | Spatial interaction design needed | XR feature requires UX guidance |
-| Analytics Reporter | Deep data analysis needed | Feature requires analytics integration |
+| UI Designer | O componente precisa de refinamento visual | O desenvolvedor pede orientação de design |
+| Whimsy Injector | A funcionalidade precisa de encanto/personalidade | A revisão de UX identifica uma oportunidade |
+| Visual Storyteller | É necessário conteúdo de narrativa visual | O conteúdo exige ativos visuais |
+| Brand Guardian | Há preocupação com consistência de marca | O QA encontra desvio de marca |
+| XR Interface Architect | É necessário design de interação espacial | A funcionalidade XR exige orientação de UX |
+| Analytics Reporter | É necessária análise profunda de dados | A funcionalidade exige integração de analytics |
 
-## Parallel Build Tracks
+## Trilhas de Construção em Paralelo (Parallel Build Tracks)
 
-For NEXUS-Full deployments, four tracks run simultaneously:
+Para implantações NEXUS-Full, quatro trilhas rodam simultaneamente:
 
-### Track A: Core Product Development
+### Trilha A: Desenvolvimento do Produto Principal
 ```
-Managed by: Agents Orchestrator (Dev↔QA loop)
-Agents: Frontend Developer, Backend Architect, AI Engineer,
+Gerenciada por: Agents Orchestrator (loop Dev↔QA)
+Agentes: Frontend Developer, Backend Architect, AI Engineer,
         Mobile App Builder, Senior Developer
 QA: Evidence Collector, API Tester, Test Results Analyzer
 
-Sprint cadence: 2-week sprints
-Daily: Task implementation + QA validation
-End of sprint: Sprint review + retrospective
+Cadência de sprints: sprints de 2 semanas
+Diariamente: implementação de tarefas + validação de QA
+Fim do sprint: revisão do sprint + retrospectiva
 ```
 
-### Track B: Growth & Marketing Preparation
+### Trilha B: Crescimento e Preparação de Marketing
 ```
-Managed by: Project Shepherd
-Agents: Growth Hacker, Content Creator, Social Media Strategist,
+Gerenciada por: Project Shepherd
+Agentes: Growth Hacker, Content Creator, Social Media Strategist,
         App Store Optimizer
 
-Sprint cadence: Aligned with Track A milestones
-Activities:
-- Growth Hacker → Design viral loops and referral mechanics
-- Content Creator → Build launch content pipeline
-- Social Media Strategist → Plan cross-platform campaign
-- App Store Optimizer → Prepare store listing (if mobile)
+Cadência de sprints: alinhada aos marcos da Trilha A
+Atividades:
+- Growth Hacker → Desenhar loops virais e mecânicas de indicação
+- Content Creator → Construir o pipeline de conteúdo de lançamento
+- Social Media Strategist → Planejar campanha multiplataforma
+- App Store Optimizer → Preparar a ficha da loja (se mobile)
 ```
 
-### Track C: Quality & Operations
+### Trilha C: Qualidade e Operações
 ```
-Managed by: Agents Orchestrator
-Agents: Evidence Collector, API Tester, Performance Benchmarker,
+Gerenciada por: Agents Orchestrator
+Agentes: Evidence Collector, API Tester, Performance Benchmarker,
         Workflow Optimizer, Experiment Tracker
 
-Continuous activities:
-- Evidence Collector → Screenshot QA for every task
-- API Tester → Endpoint validation for every API task
-- Performance Benchmarker → Periodic load testing
-- Workflow Optimizer → Process improvement identification
-- Experiment Tracker → A/B test setup for validated features
+Atividades contínuas:
+- Evidence Collector → QA por screenshot em cada tarefa
+- API Tester → Validação de endpoints em cada tarefa de API
+- Performance Benchmarker → Testes de carga periódicos
+- Workflow Optimizer → Identificação de melhorias de processo
+- Experiment Tracker → Preparação de testes A/B para funcionalidades validadas
 ```
 
-### Track D: Brand & Experience Polish
+### Trilha D: Polimento de Marca e Experiência
 ```
-Managed by: Brand Guardian
-Agents: UI Designer, Brand Guardian, Visual Storyteller,
+Gerenciada por: Brand Guardian
+Agentes: UI Designer, Brand Guardian, Visual Storyteller,
         Whimsy Injector
 
-Triggered activities:
-- UI Designer → Component refinement when QA identifies visual issues
-- Brand Guardian → Periodic brand consistency audit
-- Visual Storyteller → Visual narrative assets as features complete
-- Whimsy Injector → Micro-interactions and delight moments
+Atividades sob demanda:
+- UI Designer → Refinamento de componentes quando o QA identifica problemas visuais
+- Brand Guardian → Auditoria periódica de consistência de marca
+- Visual Storyteller → Ativos de narrativa visual conforme as funcionalidades ficam prontas
+- Whimsy Injector → Microinterações e momentos de encanto
 ```
 
-## Sprint Execution Template
+## Template de Execução de Sprint (Sprint Execution Template)
 
-### Sprint Planning (Day 1)
-
-```
-Sprint Prioritizer activates:
-1. Review backlog with updated RICE scores
-2. Select tasks for sprint based on team velocity
-3. Assign tasks to developer agents
-4. Identify dependencies and ordering
-5. Set sprint goal and success criteria
-
-Output: Sprint Plan with task assignments
-```
-
-### Daily Execution (Day 2 to Day N-1)
+### Planejamento do Sprint (Dia 1)
 
 ```
-Agents Orchestrator manages:
-1. Current task status check
-2. Dev↔QA loop execution
-3. Blocker identification and resolution
-4. Progress tracking and reporting
+O Sprint Prioritizer ativa:
+1. Revisar o backlog com pontuações RICE atualizadas
+2. Selecionar tarefas para o sprint com base na velocidade da equipe
+3. Atribuir tarefas aos agentes desenvolvedores
+4. Identificar dependências e ordenação
+5. Definir a meta do sprint e os critérios de sucesso
 
-Status report format:
-- Tasks completed today: [list]
-- Tasks in QA: [list]
-- Tasks in development: [list]
-- Blocked tasks: [list with reason]
-- QA pass rate: [X/Y]
+Saída: Sprint Plan com atribuições de tarefas
 ```
 
-### Sprint Review (Day N)
+### Execução Diária (Dia 2 até Dia N-1)
 
 ```
-Project Shepherd facilitates:
-1. Demo completed features
-2. Review QA evidence for each task
-3. Collect stakeholder feedback
-4. Update backlog based on learnings
+O Agents Orchestrator gerencia:
+1. Checagem do status das tarefas atuais
+2. Execução do loop Dev↔QA
+3. Identificação e resolução de bloqueios
+4. Acompanhamento e reporte de progresso
 
-Participants: All active agents + stakeholders
-Output: Sprint Review Summary
+Formato do relatório de status:
+- Tarefas concluídas hoje: [lista]
+- Tarefas em QA: [lista]
+- Tarefas em desenvolvimento: [lista]
+- Tarefas bloqueadas: [lista com motivo]
+- Taxa de aprovação em QA: [X/Y]
 ```
 
-### Sprint Retrospective
+### Revisão do Sprint (Dia N)
 
 ```
-Workflow Optimizer facilitates:
-1. What went well?
-2. What could improve?
-3. What will we change next sprint?
-4. Process efficiency metrics
+O Project Shepherd facilita:
+1. Demonstração das funcionalidades concluídas
+2. Revisão das evidências de QA de cada tarefa
+3. Coleta de feedback das partes interessadas
+4. Atualização do backlog com base nos aprendizados
 
-Output: Retrospective Action Items
+Participantes: todos os agentes ativos + partes interessadas
+Saída: Sprint Review Summary
 ```
 
-## Orchestrator Decision Logic
-
-### Task Failure Handling
+### Retrospectiva do Sprint
 
 ```
-WHEN task fails QA:
-  IF attempt == 1:
-    → Send specific QA feedback to developer
-    → Developer fixes ONLY the identified issues
-    → Re-submit for QA
+O Workflow Optimizer facilita:
+1. O que deu certo?
+2. O que pode melhorar?
+3. O que vamos mudar no próximo sprint?
+4. Métricas de eficiência do processo
+
+Saída: Retrospective Action Items
+```
+
+## Lógica de Decisão do Orchestrator (Orchestrator Decision Logic)
+
+### Tratamento de Falha de Tarefa
+
+```
+QUANDO a tarefa falha no QA:
+  SE tentativa == 1:
+    → Enviar feedback específico de QA ao desenvolvedor
+    → O desenvolvedor corrige APENAS os problemas identificados
+    → Reenviar para QA
     
-  IF attempt == 2:
-    → Send accumulated QA feedback
-    → Consider: Is the developer agent the right fit?
-    → Developer fixes with additional context
-    → Re-submit for QA
+  SE tentativa == 2:
+    → Enviar o feedback de QA acumulado
+    → Considerar: o agente desenvolvedor é o mais adequado?
+    → O desenvolvedor corrige com contexto adicional
+    → Reenviar para QA
     
-  IF attempt == 3:
-    → ESCALATE
-    → Options:
-      a) Reassign to different developer agent
-      b) Decompose task into smaller sub-tasks
-      c) Revise approach/architecture
-      d) Accept with known limitations (document)
-      e) Defer to future sprint
-    → Document decision and rationale
+  SE tentativa == 3:
+    → ESCALAR
+    → Opções:
+      a) Reatribuir para outro agente desenvolvedor
+      b) Decompor a tarefa em subtarefas menores
+      c) Revisar a abordagem/arquitetura
+      d) Aceitar com limitações conhecidas (documentar)
+      e) Adiar para um sprint futuro
+    → Documentar a decisão e a justificativa
 ```
 
-### Parallel Task Management
+### Gestão de Tarefas em Paralelo
 
 ```
-WHEN multiple tasks have no dependencies:
-  → Assign to different developer agents simultaneously
-  → Each runs independent Dev↔QA loop
-  → Orchestrator tracks all loops concurrently
-  → Merge completed tasks in dependency order
+QUANDO várias tarefas não têm dependências:
+  → Atribuir a agentes desenvolvedores diferentes simultaneamente
+  → Cada uma roda um loop Dev↔QA independente
+  → O Orchestrator acompanha todos os loops ao mesmo tempo
+  → Integrar as tarefas concluídas na ordem de dependência
 
-WHEN task has dependencies:
-  → Wait for dependency to pass QA
-  → Then assign dependent task
-  → Include dependency context in handoff
+QUANDO a tarefa tem dependências:
+  → Aguardar a dependência passar no QA
+  → Depois atribuir a tarefa dependente
+  → Incluir o contexto da dependência no handoff
 ```
 
-## Quality Gate Checklist
+## Checklist do Gate de Qualidade (Quality Gate Checklist)
 
-| # | Criterion | Evidence Source | Status |
+| # | Critério | Fonte de Evidência | Status |
 |---|-----------|----------------|--------|
-| 1 | All sprint tasks pass QA (100% completion) | Evidence Collector screenshots per task | ☐ |
-| 2 | All API endpoints validated | API Tester regression report | ☐ |
-| 3 | Performance baselines met (P95 < 200ms) | Performance Benchmarker report | ☐ |
-| 4 | Brand consistency verified (95%+ adherence) | Brand Guardian audit | ☐ |
-| 5 | No critical bugs (zero P0/P1 open) | Test Results Analyzer summary | ☐ |
-| 6 | All acceptance criteria met | Task-by-task verification | ☐ |
-| 7 | Code review completed for all PRs | Git history evidence | ☐ |
+| 1 | Todas as tarefas do sprint passam no QA (100% de conclusão) | Screenshots do Evidence Collector por tarefa | ☐ |
+| 2 | Todos os endpoints de API validados | Relatório de regressão do API Tester | ☐ |
+| 3 | Linhas de base de desempenho atendidas (P95 < 200ms) | Relatório do Performance Benchmarker | ☐ |
+| 4 | Consistência de marca verificada (95%+ de aderência) | Auditoria do Brand Guardian | ☐ |
+| 5 | Nenhum bug crítico (zero P0/P1 abertos) | Resumo do Test Results Analyzer | ☐ |
+| 6 | Todos os critérios de aceite atendidos | Verificação tarefa por tarefa | ☐ |
+| 7 | Revisão de código concluída em todos os PRs | Evidência no histórico do Git | ☐ |
 
-## Gate Decision
+## Decisão do Gate (Gate Decision)
 
-**Gate Keeper**: Agents Orchestrator
+**Responsável pelo Gate**: Agents Orchestrator
 
-- **PASS**: Feature-complete application → Phase 4 activation
-- **CONTINUE**: More sprints needed → Continue Phase 3
-- **ESCALATE**: Systemic issues → Studio Producer intervention
+- **PASS**: Aplicação com funcionalidades completas → ativação da Fase 4
+- **CONTINUE**: Mais sprints necessários → continuar a Fase 3
+- **ESCALATE**: Problemas sistêmicos → intervenção do Studio Producer
 
-## Handoff to Phase 4
+## Handoff para a Fase 4 (Handoff to Phase 4)
 
 ```markdown
-## Phase 3 → Phase 4 Handoff Package
+## Pacote de Handoff da Fase 3 → Fase 4
 
-### For Reality Checker:
-- Complete application (all features implemented)
-- All QA evidence from Dev↔QA loops
-- API Tester regression results
-- Performance Benchmarker baseline data
-- Brand Guardian consistency audit
-- Known issues list (if any accepted limitations)
+### Para o Reality Checker:
+- Aplicação completa (todas as funcionalidades implementadas)
+- Todas as evidências de QA dos loops Dev↔QA
+- Resultados de regressão do API Tester
+- Dados de linha de base do Performance Benchmarker
+- Auditoria de consistência do Brand Guardian
+- Lista de problemas conhecidos (se houver limitações aceitas)
 
-### For Legal Compliance Checker:
-- Data handling implementation details
-- Privacy policy implementation
-- Consent management implementation
-- Security measures implemented
+### Para o Legal Compliance Checker:
+- Detalhes de implementação do tratamento de dados
+- Implementação da política de privacidade
+- Implementação da gestão de consentimento
+- Medidas de segurança implementadas
 
-### For Performance Benchmarker:
-- Application URLs for load testing
-- Expected traffic patterns
-- Performance budgets from architecture
+### Para o Performance Benchmarker:
+- URLs da aplicação para testes de carga
+- Padrões de tráfego esperados
+- Orçamentos de desempenho definidos na arquitetura
 
-### For Infrastructure Maintainer:
-- Production environment requirements
-- Scaling configuration needs
-- Monitoring alert thresholds
+### Para o Infrastructure Maintainer:
+- Requisitos do ambiente de produção
+- Necessidades de configuração de escala
+- Limiares de alerta de monitoramento
 ```
 
 ---
 
-*Phase 3 is complete when all sprint tasks pass QA, all API endpoints are validated, performance baselines are met, and no critical bugs remain open.*
+*A Fase 3 está concluída quando todas as tarefas do sprint passam no QA, todos os endpoints de API estão validados, as linhas de base de desempenho são atendidas e não resta nenhum bug crítico aberto.*

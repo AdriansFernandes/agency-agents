@@ -1,277 +1,277 @@
-# 🚀 Phase 5 Playbook — Launch & Growth
+# 🚀 Playbook da Fase 5 — Lançamento e Crescimento
 
-> **Duration**: 2-4 weeks (T-7 through T+14) | **Agents**: 12 | **Gate Keepers**: Studio Producer + Analytics Reporter
+> **Duração**: 2-4 semanas (T-7 até T+14) | **Agentes**: 12 | **Responsáveis pelo Gate**: Studio Producer + Analytics Reporter
 
 ---
 
-## Objective
+## Objetivo (Objective)
 
-Coordinate go-to-market execution across all channels simultaneously. Maximum impact at launch. Every marketing agent fires in concert while engineering ensures stability.
+Coordene a execução de go-to-market em todos os canais simultaneamente. Impacto máximo no lançamento. Cada agente de marketing dispara em conjunto enquanto a engenharia garante estabilidade.
 
-## Pre-Conditions
+## Pré-Condições (Pre-Conditions)
 
-- [ ] Phase 4 Quality Gate passed (Reality Checker READY verdict)
-- [ ] Phase 4 Handoff Package received
-- [ ] Production deployment plan approved
-- [ ] Marketing content pipeline ready (from Phase 3 Track B)
+- [ ] Gate de Qualidade da Fase 4 aprovado (veredito READY do Reality Checker)
+- [ ] Pacote de Handoff da Fase 4 recebido
+- [ ] Plano de deploy em produção aprovado
+- [ ] Pipeline de conteúdo de marketing pronto (da Trilha B da Fase 3)
 
-## Launch Timeline
+## Cronograma de Lançamento (Launch Timeline)
 
-### T-7: Pre-Launch Week
+### T-7: Semana de Pré-Lançamento
 
-#### Content & Campaign Preparation (Parallel)
-
-```
-ACTIVATE Content Creator:
-- Finalize all launch content (blog posts, landing pages, email sequences)
-- Queue content in publishing platforms
-- Prepare response templates for anticipated questions
-- Create launch day real-time content plan
-
-ACTIVATE Social Media Strategist:
-- Finalize cross-platform campaign assets
-- Schedule pre-launch teaser content
-- Coordinate influencer partnerships
-- Prepare platform-specific content variations
-
-ACTIVATE Growth Hacker:
-- Arm viral mechanics (referral codes, sharing incentives)
-- Configure growth experiment tracking
-- Set up funnel analytics
-- Prepare acquisition channel budgets
-
-ACTIVATE App Store Optimizer (if mobile):
-- Finalize store listing (title, description, keywords, screenshots)
-- Submit app for review (if applicable)
-- Prepare launch day ASO adjustments
-- Configure in-app review prompts
-```
-
-#### Technical Preparation (Parallel)
+#### Preparação de Conteúdo e Campanha (em Paralelo)
 
 ```
-ACTIVATE DevOps Automator:
-- Prepare blue-green deployment
-- Verify rollback procedures
-- Configure feature flags for gradual rollout
-- Test deployment pipeline end-to-end
+ATIVE O Content Creator:
+- Finalizar todo o conteúdo de lançamento (posts de blog, landing pages, sequências de email)
+- Enfileirar o conteúdo nas plataformas de publicação
+- Preparar templates de resposta para perguntas previstas
+- Criar o plano de conteúdo em tempo real para o dia do lançamento
 
-ACTIVATE Infrastructure Maintainer:
-- Configure auto-scaling for 10x expected traffic
-- Verify monitoring and alerting thresholds
-- Test disaster recovery procedures
-- Prepare incident response runbook
+ATIVE O Social Media Strategist:
+- Finalizar os ativos da campanha multiplataforma
+- Agendar conteúdo de teaser pré-lançamento
+- Coordenar parcerias com influenciadores
+- Preparar variações de conteúdo por plataforma
 
-ACTIVATE Project Shepherd:
-- Distribute launch checklist to all agents
-- Confirm all dependencies resolved
-- Set up launch day communication channel
-- Brief stakeholders on launch plan
+ATIVE O Growth Hacker:
+- Armar mecânicas virais (códigos de indicação, incentivos de compartilhamento)
+- Configurar o acompanhamento dos experimentos de crescimento
+- Configurar analytics de funil
+- Preparar os orçamentos dos canais de aquisição
+
+ATIVE O App Store Optimizer (se mobile):
+- Finalizar a ficha da loja (título, descrição, palavras-chave, screenshots)
+- Enviar o app para revisão (se aplicável)
+- Preparar ajustes de ASO para o dia do lançamento
+- Configurar prompts de avaliação dentro do app
 ```
 
-### T-1: Launch Eve
+#### Preparação Técnica (em Paralelo)
 
 ```
-FINAL CHECKLIST (Project Shepherd coordinates):
+ATIVE O DevOps Automator:
+- Preparar o deploy blue-green
+- Verificar os procedimentos de rollback
+- Configurar feature flags para liberação gradual
+- Testar o pipeline de deploy de ponta a ponta
 
-Technical:
-☐ Blue-green deployment tested
-☐ Rollback procedure verified
-☐ Auto-scaling configured
-☐ Monitoring dashboards live
-☐ Incident response team on standby
-☐ Feature flags configured
+ATIVE O Infrastructure Maintainer:
+- Configurar auto-scaling para 10x o tráfego esperado
+- Verificar os limiares de monitoramento e alerta
+- Testar os procedimentos de recuperação de desastres
+- Preparar o runbook de resposta a incidentes
 
-Content:
-☐ All content queued and scheduled
-☐ Email sequences armed
-☐ Social media posts scheduled
-☐ Blog posts ready to publish
-☐ Press materials distributed
+ATIVE O Project Shepherd:
+- Distribuir a checklist de lançamento para todos os agentes
+- Confirmar que todas as dependências estão resolvidas
+- Configurar o canal de comunicação do dia do lançamento
+- Briefar as partes interessadas sobre o plano de lançamento
+```
+
+### T-1: Véspera do Lançamento
+
+```
+CHECKLIST FINAL (o Project Shepherd coordena):
+
+Técnico:
+☐ Deploy blue-green testado
+☐ Procedimento de rollback verificado
+☐ Auto-scaling configurado
+☐ Dashboards de monitoramento ativos
+☐ Equipe de resposta a incidentes de prontidão
+☐ Feature flags configuradas
+
+Conteúdo:
+☐ Todo o conteúdo enfileirado e agendado
+☐ Sequências de email armadas
+☐ Posts de redes sociais agendados
+☐ Posts de blog prontos para publicar
+☐ Materiais de imprensa distribuídos
 
 Marketing:
-☐ Viral mechanics tested
-☐ Referral system operational
-☐ Analytics tracking verified
-☐ Ad campaigns ready to activate
-☐ Community engagement plan ready
+☐ Mecânicas virais testadas
+☐ Sistema de indicação operacional
+☐ Acompanhamento de analytics verificado
+☐ Campanhas de anúncios prontas para ativar
+☐ Plano de engajamento da comunidade pronto
 
-Support:
-☐ Support team briefed
-☐ FAQ and help docs published
-☐ Escalation procedures confirmed
-☐ Feedback collection active
+Suporte:
+☐ Equipe de suporte briefada
+☐ FAQ e documentação de ajuda publicados
+☐ Procedimentos de escalonamento confirmados
+☐ Coleta de feedback ativa
 ```
 
-### T-0: Launch Day
+### T-0: Dia do Lançamento
 
-#### Hour 0: Deployment
-
-```
-ACTIVATE DevOps Automator:
-1. Execute blue-green deployment to production
-2. Run health checks on all services
-3. Verify database migrations complete
-4. Confirm all endpoints responding
-5. Switch traffic to new deployment
-6. Monitor error rates for 15 minutes
-7. Confirm: DEPLOYMENT SUCCESSFUL or ROLLBACK
-
-ACTIVATE Infrastructure Maintainer:
-1. Monitor all system metrics in real-time
-2. Watch for traffic spikes and scaling events
-3. Track error rates and response times
-4. Alert on any threshold breaches
-5. Confirm: SYSTEMS STABLE
-```
-
-#### Hour 1-2: Marketing Activation
+#### Hora 0: Deploy
 
 ```
-ACTIVATE Twitter Engager:
-- Publish launch thread
-- Engage with early responses
-- Monitor brand mentions
-- Amplify positive reactions
-- Real-time conversation participation
+ATIVE O DevOps Automator:
+1. Executar o deploy blue-green em produção
+2. Rodar health checks em todos os serviços
+3. Verificar se as migrações de banco de dados foram concluídas
+4. Confirmar que todos os endpoints respondem
+5. Direcionar o tráfego para o novo deploy
+6. Monitorar as taxas de erro por 15 minutos
+7. Confirmar: DEPLOYMENT SUCCESSFUL ou ROLLBACK
 
-ACTIVATE Reddit Community Builder:
-- Post authentic launch announcement in relevant subreddits
-- Engage with comments (value-first, not promotional)
-- Monitor community sentiment
-- Respond to technical questions
-
-ACTIVATE Instagram Curator:
-- Publish launch visual content
-- Stories with product demos
-- Engage with early followers
-- Cross-promote with other channels
-
-ACTIVATE TikTok Strategist:
-- Publish launch videos
-- Monitor for viral potential
-- Engage with comments
-- Adjust content based on early performance
+ATIVE O Infrastructure Maintainer:
+1. Monitorar todas as métricas do sistema em tempo real
+2. Observar picos de tráfego e eventos de escala
+3. Acompanhar taxas de erro e tempos de resposta
+4. Alertar sobre qualquer violação de limiar
+5. Confirmar: SYSTEMS STABLE
 ```
 
-#### Hour 2-8: Monitoring & Response
+#### Hora 1-2: Ativação de Marketing
 
 ```
-ACTIVATE Support Responder:
-- Handle incoming user inquiries
-- Document common issues
-- Escalate technical problems to engineering
-- Collect early user feedback
+ATIVE O Twitter Engager:
+- Publicar a thread de lançamento
+- Engajar com as primeiras respostas
+- Monitorar menções à marca
+- Amplificar reações positivas
+- Participar de conversas em tempo real
 
-ACTIVATE Analytics Reporter:
-- Real-time metrics dashboard
-- Hourly traffic and conversion reports
-- Channel attribution tracking
-- User behavior flow analysis
+ATIVE O Reddit Community Builder:
+- Postar anúncio autêntico de lançamento nos subreddits relevantes
+- Engajar com os comentários (valor primeiro, não promoção)
+- Monitorar o sentimento da comunidade
+- Responder a perguntas técnicas
 
-ACTIVATE Feedback Synthesizer:
-- Monitor all feedback channels
-- Categorize incoming feedback
-- Identify critical issues
-- Prioritize user-reported problems
+ATIVE O Instagram Curator:
+- Publicar o conteúdo visual de lançamento
+- Stories com demonstrações do produto
+- Engajar com os primeiros seguidores
+- Fazer cross-promotion com outros canais
+
+ATIVE O TikTok Strategist:
+- Publicar os vídeos de lançamento
+- Monitorar o potencial viral
+- Engajar com os comentários
+- Ajustar o conteúdo com base no desempenho inicial
 ```
 
-### T+1 to T+7: Post-Launch Week
+#### Hora 2-8: Monitoramento e Resposta
 
 ```
-DAILY CADENCE:
+ATIVE O Support Responder:
+- Tratar as consultas de usuários que chegarem
+- Documentar problemas comuns
+- Escalar problemas técnicos para a engenharia
+- Coletar feedback inicial dos usuários
 
-Morning:
-├── Analytics Reporter → Daily metrics report
-├── Feedback Synthesizer → Feedback summary
-├── Infrastructure Maintainer → System health report
-└── Growth Hacker → Channel performance analysis
+ATIVE O Analytics Reporter:
+- Dashboard de métricas em tempo real
+- Relatórios horários de tráfego e conversão
+- Acompanhamento de atribuição por canal
+- Análise do fluxo de comportamento do usuário
 
-Afternoon:
-├── Content Creator → Response content based on reception
-├── Social Media Strategist → Engagement optimization
-├── Experiment Tracker → Launch A/B test results
-└── Support Responder → Issue resolution summary
-
-Evening:
-├── Executive Summary Generator → Daily stakeholder briefing
-├── Project Shepherd → Cross-team coordination
-└── DevOps Automator → Deployment of hotfixes (if needed)
+ATIVE O Feedback Synthesizer:
+- Monitorar todos os canais de feedback
+- Categorizar o feedback recebido
+- Identificar problemas críticos
+- Priorizar os problemas relatados pelos usuários
 ```
 
-### T+7 to T+14: Optimization Week
+### T+1 a T+7: Semana Pós-Lançamento
 
 ```
-ACTIVATE Growth Hacker:
-- Analyze first-week acquisition data
-- Optimize conversion funnels based on data
-- Scale winning channels, cut losing ones
-- Refine viral mechanics based on K-factor data
+CADÊNCIA DIÁRIA:
 
-ACTIVATE Analytics Reporter:
-- Week 1 comprehensive analysis
-- Cohort analysis of launch users
-- Retention curve analysis
-- Revenue/engagement metrics
+Manhã:
+├── Analytics Reporter → Relatório diário de métricas
+├── Feedback Synthesizer → Resumo de feedback
+├── Infrastructure Maintainer → Relatório de saúde do sistema
+└── Growth Hacker → Análise de desempenho por canal
 
-ACTIVATE Experiment Tracker:
-- Launch systematic A/B tests
-- Test onboarding variations
-- Test pricing/packaging (if applicable)
-- Test feature discovery flows
+Tarde:
+├── Content Creator → Conteúdo de resposta com base na recepção
+├── Social Media Strategist → Otimização de engajamento
+├── Experiment Tracker → Resultados dos testes A/B do lançamento
+└── Support Responder → Resumo de resolução de problemas
 
-ACTIVATE Executive Summary Generator:
-- Week 1 executive summary (SCQA format)
-- Key metrics vs. targets
-- Recommendations for Week 2+
-- Resource reallocation suggestions
+Noite:
+├── Executive Summary Generator → Briefing diário para as partes interessadas
+├── Project Shepherd → Coordenação entre equipes
+└── DevOps Automator → Deploy de hotfixes (se necessário)
 ```
 
-## Quality Gate Checklist
+### T+7 a T+14: Semana de Otimização
 
-| # | Criterion | Evidence Source | Status |
+```
+ATIVE O Growth Hacker:
+- Analisar os dados de aquisição da primeira semana
+- Otimizar os funis de conversão com base nos dados
+- Escalar os canais vencedores, cortar os perdedores
+- Refinar as mecânicas virais com base nos dados de K-factor
+
+ATIVE O Analytics Reporter:
+- Análise abrangente da Semana 1
+- Análise de coorte dos usuários do lançamento
+- Análise da curva de retenção
+- Métricas de receita/engajamento
+
+ATIVE O Experiment Tracker:
+- Iniciar testes A/B sistemáticos
+- Testar variações de onboarding
+- Testar preço/pacotes (se aplicável)
+- Testar fluxos de descoberta de funcionalidades
+
+ATIVE O Executive Summary Generator:
+- Executive summary da Semana 1 (formato SCQA)
+- Métricas principais versus metas
+- Recomendações para a Semana 2 em diante
+- Sugestões de realocação de recursos
+```
+
+## Checklist do Gate de Qualidade (Quality Gate Checklist)
+
+| # | Critério | Fonte de Evidência | Status |
 |---|-----------|----------------|--------|
-| 1 | Deployment successful (zero-downtime) | DevOps Automator deployment logs | ☐ |
-| 2 | Systems stable (no P0/P1 in 48 hours) | Infrastructure Maintainer monitoring | ☐ |
-| 3 | User acquisition channels active | Analytics Reporter dashboard | ☐ |
-| 4 | Feedback loop operational | Feedback Synthesizer report | ☐ |
-| 5 | Stakeholders informed | Executive Summary Generator output | ☐ |
-| 6 | Support operational | Support Responder metrics | ☐ |
-| 7 | Growth metrics tracking | Growth Hacker channel reports | ☐ |
+| 1 | Deploy bem-sucedido (zero-downtime) | Logs de deploy do DevOps Automator | ☐ |
+| 2 | Sistemas estáveis (nenhum P0/P1 em 48 horas) | Monitoramento do Infrastructure Maintainer | ☐ |
+| 3 | Canais de aquisição de usuários ativos | Dashboard do Analytics Reporter | ☐ |
+| 4 | Loop de feedback operacional | Relatório do Feedback Synthesizer | ☐ |
+| 5 | Partes interessadas informadas | Saída do Executive Summary Generator | ☐ |
+| 6 | Suporte operacional | Métricas do Support Responder | ☐ |
+| 7 | Métricas de crescimento acompanhadas | Relatórios de canal do Growth Hacker | ☐ |
 
-## Gate Decision
+## Decisão do Gate (Gate Decision)
 
-**Dual sign-off**: Studio Producer (strategic) + Analytics Reporter (data)
+**Aprovação dupla**: Studio Producer (estratégica) + Analytics Reporter (dados)
 
-- **STABLE**: Product launched, systems stable, growth active → Phase 6 activation
-- **CRITICAL**: Major issues requiring immediate engineering response → Hotfix cycle
-- **ROLLBACK**: Fundamental problems → Revert deployment, return to Phase 4
+- **STABLE**: Produto lançado, sistemas estáveis, crescimento ativo → ativação da Fase 6
+- **CRITICAL**: Problemas graves exigindo resposta imediata da engenharia → ciclo de hotfix
+- **ROLLBACK**: Problemas fundamentais → reverter o deploy, voltar à Fase 4
 
-## Handoff to Phase 6
+## Handoff para a Fase 6 (Handoff to Phase 6)
 
 ```markdown
-## Phase 5 → Phase 6 Handoff Package
+## Pacote de Handoff da Fase 5 → Fase 6
 
-### For Ongoing Operations:
-- Launch metrics baseline (Analytics Reporter)
-- User feedback themes (Feedback Synthesizer)
-- System performance baseline (Infrastructure Maintainer)
-- Growth channel performance (Growth Hacker)
-- Support issue patterns (Support Responder)
+### Para as Operações Contínuas:
+- Linha de base das métricas de lançamento (Analytics Reporter)
+- Temas de feedback dos usuários (Feedback Synthesizer)
+- Linha de base de desempenho do sistema (Infrastructure Maintainer)
+- Desempenho dos canais de crescimento (Growth Hacker)
+- Padrões de problemas de suporte (Support Responder)
 
-### For Continuous Improvement:
-- A/B test results and learnings (Experiment Tracker)
-- Process improvement recommendations (Workflow Optimizer)
-- Financial performance vs. projections (Finance Tracker)
-- Compliance monitoring status (Legal Compliance Checker)
+### Para a Melhoria Contínua:
+- Resultados e aprendizados dos testes A/B (Experiment Tracker)
+- Recomendações de melhoria de processo (Workflow Optimizer)
+- Desempenho financeiro versus projeções (Finance Tracker)
+- Status do monitoramento de compliance (Legal Compliance Checker)
 
-### Operational Cadences Established:
-- Daily: System monitoring, support, analytics
-- Weekly: Analytics report, feedback synthesis, sprint planning
-- Monthly: Executive summary, financial review, compliance check
-- Quarterly: Strategic review, process optimization, market intelligence
+### Cadências Operacionais Estabelecidas:
+- Diária: monitoramento do sistema, suporte, analytics
+- Semanal: relatório de analytics, síntese de feedback, planejamento de sprint
+- Mensal: executive summary, revisão financeira, checagem de compliance
+- Trimestral: revisão estratégica, otimização de processo, inteligência de mercado
 ```
 
 ---
 
-*Phase 5 is complete when the product is deployed, systems are stable for 48+ hours, growth channels are active, and the feedback loop is operational.*
+*A Fase 5 está concluída quando o produto está implantado, os sistemas estão estáveis por 48+ horas, os canais de crescimento estão ativos e o loop de feedback está operacional.*

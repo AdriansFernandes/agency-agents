@@ -1,124 +1,124 @@
-# 🔍 Phase 0 Playbook — Intelligence & Discovery
+# 🔍 Playbook da Fase 0 — Inteligência e Descoberta
 
-> **Duration**: 3-7 days | **Agents**: 6 | **Gate Keeper**: Executive Summary Generator
+> **Duração**: 3-7 dias | **Agentes**: 6 | **Responsável pelo Gate**: Executive Summary Generator
 
 ---
 
-## Objective
+## Objetivo (Objective)
 
-Validate the opportunity before committing resources. No building until the problem, market, and regulatory landscape are understood.
+Valide a oportunidade antes de comprometer recursos. Nada de construir até que o problema, o mercado e o cenário regulatório estejam compreendidos.
 
-## Pre-Conditions
+## Pré-Condições (Pre-Conditions)
 
-- [ ] Project brief or initial concept exists
-- [ ] Stakeholder sponsor identified
-- [ ] Budget for discovery phase approved
+- [ ] Existe um briefing do projeto ou conceito inicial
+- [ ] Patrocinador da parte interessada identificado
+- [ ] Orçamento para a fase de descoberta aprovado
 
-## Agent Activation Sequence
+## Sequência de Ativação de Agentes (Agent Activation Sequence)
 
-### Wave 1: Parallel Launch (Day 1)
+### Onda 1: Lançamento em Paralelo (Dia 1)
 
-#### 🔍 Trend Researcher — Market Intelligence Lead
+#### 🔍 Trend Researcher — Líder de Inteligência de Mercado
 ```
-Activate Trend Researcher for market intelligence on [PROJECT DOMAIN].
+Ative o Trend Researcher para inteligência de mercado em [PROJECT DOMAIN].
 
-Deliverables required:
-1. Competitive landscape analysis (direct + indirect competitors)
-2. Market sizing: TAM, SAM, SOM with methodology
-3. Trend lifecycle mapping: where is this market in the adoption curve?
-4. 3-6 month trend forecast with confidence intervals
-5. Investment and funding trends in the space
+Entregáveis obrigatórios:
+1. Análise do cenário competitivo (concorrentes diretos + indiretos)
+2. Dimensionamento de mercado: TAM, SAM, SOM com metodologia
+3. Mapeamento do ciclo de vida da tendência: em que ponto da curva de adoção este mercado está?
+4. Previsão de tendência para 3-6 meses com intervalos de confiança
+5. Tendências de investimento e financiamento no setor
 
-Sources: Minimum 15 unique, verified sources
-Format: Strategic Report with executive summary
-Timeline: 3 days
-```
-
-#### 💬 Feedback Synthesizer — User Needs Analysis
-```
-Activate Feedback Synthesizer for user needs analysis on [PROJECT DOMAIN].
-
-Deliverables required:
-1. Multi-channel feedback collection plan (surveys, interviews, reviews, social)
-2. Sentiment analysis across existing user touchpoints
-3. Pain point identification and prioritization (RICE scored)
-4. Feature request analysis with business value estimation
-5. Churn risk indicators from feedback patterns
-
-Format: Synthesized Feedback Report with priority matrix
-Timeline: 3 days
+Fontes: Mínimo de 15 fontes únicas e verificadas
+Formato: Strategic Report com sumário executivo
+Prazo: 3 dias
 ```
 
-#### 🔍 UX Researcher — User Behavior Analysis
+#### 💬 Feedback Synthesizer — Análise de Necessidades do Usuário
 ```
-Activate UX Researcher for user behavior analysis on [PROJECT DOMAIN].
+Ative o Feedback Synthesizer para análise de necessidades do usuário em [PROJECT DOMAIN].
 
-Deliverables required:
-1. User interview plan (5-10 target users)
-2. Persona development (3-5 primary personas)
-3. Journey mapping for primary user flows
-4. Usability heuristic evaluation of competitor products
-5. Behavioral insights with statistical validation
+Entregáveis obrigatórios:
+1. Plano de coleta de feedback multicanal (surveys, entrevistas, avaliações, redes sociais)
+2. Análise de sentimento nos pontos de contato existentes com o usuário
+3. Identificação e priorização de dores (pontuadas por RICE)
+4. Análise de pedidos de funcionalidades com estimativa de valor de negócio
+5. Indicadores de risco de churn a partir dos padrões de feedback
 
-Format: Research Findings Report with personas and journey maps
-Timeline: 5 days
-```
-
-### Wave 2: Parallel Launch (Day 1, independent of Wave 1)
-
-#### 📊 Analytics Reporter — Data Landscape Assessment
-```
-Activate Analytics Reporter for data landscape assessment on [PROJECT DOMAIN].
-
-Deliverables required:
-1. Existing data source audit (what data is available?)
-2. Signal identification (what can we measure?)
-3. Baseline metrics establishment
-4. Data quality assessment with completeness scoring
-5. Analytics infrastructure recommendations
-
-Format: Data Audit Report with signal map
-Timeline: 2 days
+Formato: Synthesized Feedback Report com matriz de prioridade
+Prazo: 3 dias
 ```
 
-#### ⚖️ Legal Compliance Checker — Regulatory Scan
+#### 🔍 UX Researcher — Análise de Comportamento do Usuário
 ```
-Activate Legal Compliance Checker for regulatory scan on [PROJECT DOMAIN].
+Ative o UX Researcher para análise de comportamento do usuário em [PROJECT DOMAIN].
 
-Deliverables required:
-1. Applicable regulatory frameworks (GDPR, CCPA, HIPAA, etc.)
-2. Data handling requirements and constraints
-3. Jurisdiction mapping for target markets
-4. Compliance risk assessment with severity ratings
-5. Blocking vs. manageable compliance issues
+Entregáveis obrigatórios:
+1. Plano de entrevistas com usuários (5-10 usuários-alvo)
+2. Desenvolvimento de personas (3-5 personas primárias)
+3. Mapeamento de jornada dos principais fluxos de usuário
+4. Avaliação heurística de usabilidade dos produtos concorrentes
+5. Insights comportamentais com validação estatística
 
-Format: Compliance Requirements Matrix
-Timeline: 3 days
-```
-
-#### 🛠️ Tool Evaluator — Technology Landscape
-```
-Activate Tool Evaluator for technology landscape assessment on [PROJECT DOMAIN].
-
-Deliverables required:
-1. Technology stack assessment for the problem domain
-2. Build vs. buy analysis for key components
-3. Integration feasibility with existing systems
-4. Open source vs. commercial evaluation
-5. Technology risk assessment
-
-Format: Tech Stack Assessment with recommendation matrix
-Timeline: 2 days
+Formato: Research Findings Report com personas e mapas de jornada
+Prazo: 5 dias
 ```
 
-## Convergence Point (Day 5-7)
+### Onda 2: Lançamento em Paralelo (Dia 1, independente da Onda 1)
 
-All six agents deliver their reports. The Executive Summary Generator synthesizes:
+#### 📊 Analytics Reporter — Avaliação do Cenário de Dados
+```
+Ative o Analytics Reporter para avaliação do cenário de dados em [PROJECT DOMAIN].
+
+Entregáveis obrigatórios:
+1. Auditoria das fontes de dados existentes (quais dados estão disponíveis?)
+2. Identificação de sinais (o que conseguimos medir?)
+3. Estabelecimento de métricas de linha de base
+4. Avaliação da qualidade dos dados com pontuação de completude
+5. Recomendações de infraestrutura de analytics
+
+Formato: Data Audit Report com mapa de sinais
+Prazo: 2 dias
+```
+
+#### ⚖️ Legal Compliance Checker — Varredura Regulatória
+```
+Ative o Legal Compliance Checker para varredura regulatória em [PROJECT DOMAIN].
+
+Entregáveis obrigatórios:
+1. Marcos regulatórios aplicáveis (GDPR, CCPA, HIPAA etc.)
+2. Requisitos e restrições de tratamento de dados
+3. Mapeamento de jurisdições para os mercados-alvo
+4. Avaliação de risco de compliance com classificações de severidade
+5. Questões de compliance bloqueantes versus administráveis
+
+Formato: Compliance Requirements Matrix
+Prazo: 3 dias
+```
+
+#### 🛠️ Tool Evaluator — Cenário Tecnológico
+```
+Ative o Tool Evaluator para avaliação do cenário tecnológico em [PROJECT DOMAIN].
+
+Entregáveis obrigatórios:
+1. Avaliação do stack tecnológico para o domínio do problema
+2. Análise de build vs. buy para os componentes principais
+3. Viabilidade de integração com os sistemas existentes
+4. Avaliação entre open source e comercial
+5. Avaliação de risco tecnológico
+
+Formato: Tech Stack Assessment com matriz de recomendação
+Prazo: 2 dias
+```
+
+## Ponto de Convergência (Dia 5-7) (Convergence Point (Day 5-7))
+
+Os seis agentes entregam seus relatórios. O Executive Summary Generator sintetiza:
 
 ```
-Activate Executive Summary Generator to synthesize Phase 0 findings.
+Ative o Executive Summary Generator para sintetizar os achados da Fase 0.
 
-Input documents:
+Documentos de entrada:
 1. Trend Researcher → Market Analysis Report
 2. Feedback Synthesizer → Synthesized Feedback Report
 3. UX Researcher → Research Findings Report
@@ -126,53 +126,53 @@ Input documents:
 5. Legal Compliance Checker → Compliance Requirements Matrix
 6. Tool Evaluator → Tech Stack Assessment
 
-Output: Executive Summary (≤500 words, SCQA format)
-Decision required: GO / NO-GO / PIVOT
-Include: Quantified market opportunity, validated user needs, regulatory path, technology feasibility
+Saída: Executive Summary (≤500 palavras, formato SCQA)
+Decisão necessária: GO / NO-GO / PIVOT
+Incluir: oportunidade de mercado quantificada, necessidades do usuário validadas, caminho regulatório, viabilidade tecnológica
 ```
 
-## Quality Gate Checklist
+## Checklist do Gate de Qualidade (Quality Gate Checklist)
 
-| # | Criterion | Evidence Source | Status |
+| # | Critério | Fonte de Evidência | Status |
 |---|-----------|----------------|--------|
-| 1 | Market opportunity validated with TAM > minimum viable threshold | Trend Researcher report | ☐ |
-| 2 | ≥3 validated user pain points with supporting data | Feedback Synthesizer + UX Researcher | ☐ |
-| 3 | No blocking compliance issues identified | Legal Compliance Checker matrix | ☐ |
-| 4 | Key metrics and data sources identified | Analytics Reporter audit | ☐ |
-| 5 | Technology stack feasible and assessed | Tool Evaluator assessment | ☐ |
-| 6 | Executive summary delivered with GO/NO-GO recommendation | Executive Summary Generator | ☐ |
+| 1 | Oportunidade de mercado validada com TAM > limite mínimo viável | Relatório do Trend Researcher | ☐ |
+| 2 | ≥3 dores do usuário validadas com dados de suporte | Feedback Synthesizer + UX Researcher | ☐ |
+| 3 | Nenhuma questão de compliance bloqueante identificada | Matriz do Legal Compliance Checker | ☐ |
+| 4 | Métricas e fontes de dados principais identificadas | Auditoria do Analytics Reporter | ☐ |
+| 5 | Stack tecnológico viável e avaliado | Avaliação do Tool Evaluator | ☐ |
+| 6 | Sumário executivo entregue com recomendação GO/NO-GO | Executive Summary Generator | ☐ |
 
-## Gate Decision
+## Decisão do Gate (Gate Decision)
 
-- **GO**: Proceed to Phase 1 — Strategy & Architecture
-- **NO-GO**: Archive findings, document learnings, redirect resources
-- **PIVOT**: Modify scope/direction based on findings, re-run targeted discovery
+- **GO**: Prosseguir para a Fase 1 — Estratégia e Arquitetura
+- **NO-GO**: Arquivar achados, documentar aprendizados, redirecionar recursos
+- **PIVOT**: Ajustar escopo/direção com base nos achados, refazer a descoberta de forma direcionada
 
-## Handoff to Phase 1
+## Handoff para a Fase 1 (Handoff to Phase 1)
 
 ```markdown
-## Phase 0 → Phase 1 Handoff Package
+## Pacote de Handoff da Fase 0 → Fase 1
 
-### Documents to carry forward:
+### Documentos a levar adiante:
 1. Market Analysis Report (Trend Researcher)
 2. Synthesized Feedback Report (Feedback Synthesizer)
-3. User Personas and Journey Maps (UX Researcher)
+3. Personas e Mapas de Jornada do Usuário (UX Researcher)
 4. Data Audit Report (Analytics Reporter)
 5. Compliance Requirements Matrix (Legal Compliance Checker)
 6. Tech Stack Assessment (Tool Evaluator)
-7. Executive Summary with GO decision (Executive Summary Generator)
+7. Executive Summary com decisão GO (Executive Summary Generator)
 
-### Key constraints identified:
-- [Regulatory constraints from Legal Compliance Checker]
-- [Technical constraints from Tool Evaluator]
-- [Market timing constraints from Trend Researcher]
+### Restrições principais identificadas:
+- [Restrições regulatórias do Legal Compliance Checker]
+- [Restrições técnicas do Tool Evaluator]
+- [Restrições de timing de mercado do Trend Researcher]
 
-### Priority user needs (for Sprint Prioritizer):
-1. [Pain point 1 — from Feedback Synthesizer]
-2. [Pain point 2 — from UX Researcher]
-3. [Pain point 3 — from Feedback Synthesizer]
+### Necessidades prioritárias do usuário (para o Sprint Prioritizer):
+1. [Dor 1 — do Feedback Synthesizer]
+2. [Dor 2 — do UX Researcher]
+3. [Dor 3 — do Feedback Synthesizer]
 ```
 
 ---
 
-*Phase 0 is complete when the Executive Summary Generator delivers a GO decision with supporting evidence from all six discovery agents.*
+*A Fase 0 está concluída quando o Executive Summary Generator entrega uma decisão GO com evidências de suporte dos seis agentes de descoberta.*

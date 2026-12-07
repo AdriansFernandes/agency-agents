@@ -1,187 +1,187 @@
-# 📢 Runbook: Multi-Channel Marketing Campaign
+# 📢 Runbook: Campanha de Marketing Multicanal
 
-> **Mode**: NEXUS-Micro to NEXUS-Sprint | **Duration**: 2-4 weeks | **Agents**: 10-15
+> **Modo**: NEXUS-Micro a NEXUS-Sprint | **Duração**: 2-4 semanas | **Agentes**: 10-15
 
 ---
 
-## Scenario
+## Cenário (Scenario)
 
-You're launching a coordinated marketing campaign across multiple channels. Content needs to be platform-specific, brand-consistent, and data-driven. The campaign needs to drive measurable acquisition and engagement.
+Você está lançando uma campanha de marketing coordenada em vários canais. O conteúdo precisa ser específico por plataforma, consistente com a marca e guiado por dados. A campanha precisa gerar aquisição e engajamento mensuráveis.
 
-## Agent Roster
+## Equipe de Agentes (Agent Roster)
 
-### Campaign Core
-| Agent | Role |
+### Núcleo da Campanha
+| Agente | Papel |
 |-------|------|
-| Social Media Strategist | Campaign lead, cross-platform strategy |
-| Content Creator | Content production across all formats |
-| Growth Hacker | Acquisition strategy, funnel optimization |
-| Brand Guardian | Brand consistency across all channels |
-| Analytics Reporter | Performance tracking and optimization |
+| Social Media Strategist | Líder da campanha, estratégia multiplataforma |
+| Content Creator | Produção de conteúdo em todos os formatos |
+| Growth Hacker | Estratégia de aquisição, otimização de funil |
+| Brand Guardian | Consistência de marca em todos os canais |
+| Analytics Reporter | Acompanhamento e otimização de desempenho |
 
-### Platform Specialists
-| Agent | Role |
+### Especialistas por Plataforma
+| Agente | Papel |
 |-------|------|
-| Twitter Engager | Twitter/X campaign execution |
-| TikTok Strategist | TikTok content and growth |
-| Instagram Curator | Instagram visual content |
-| Reddit Community Builder | Reddit authentic engagement |
-| App Store Optimizer | App store presence (if mobile) |
+| Twitter Engager | Execução da campanha no Twitter/X |
+| TikTok Strategist | Conteúdo e crescimento no TikTok |
+| Instagram Curator | Conteúdo visual no Instagram |
+| Reddit Community Builder | Engajamento autêntico no Reddit |
+| App Store Optimizer | Presença na loja de apps (se mobile) |
 
-### Support
-| Agent | Role |
+### Suporte
+| Agente | Papel |
 |-------|------|
-| Trend Researcher | Market timing and trend alignment |
-| Experiment Tracker | A/B testing campaign variations |
-| Executive Summary Generator | Campaign reporting |
-| Legal Compliance Checker | Ad compliance, disclosure requirements |
+| Trend Researcher | Timing de mercado e alinhamento a tendências |
+| Experiment Tracker | Testes A/B de variações da campanha |
+| Executive Summary Generator | Reporte da campanha |
+| Legal Compliance Checker | Compliance de anúncios, requisitos de divulgação |
 
-## Execution Plan
+## Plano de Execução (Execution Plan)
 
-### Week 1: Strategy & Content Creation
-
-```
-Day 1-2: Campaign Strategy
-├── Social Media Strategist → Cross-platform campaign strategy
-│   ├── Campaign objectives and KPIs
-│   ├── Target audience definition
-│   ├── Platform selection and budget allocation
-│   ├── Content calendar (4-week plan)
-│   └── Engagement strategy per platform
-│
-├── Trend Researcher → Market timing analysis
-│   ├── Trending topics to align with
-│   ├── Competitor campaign analysis
-│   └── Optimal launch timing
-│
-├── Growth Hacker → Acquisition funnel design
-│   ├── Landing page optimization plan
-│   ├── Conversion funnel mapping
-│   ├── Viral mechanics (referral, sharing)
-│   └── Channel budget allocation
-│
-├── Brand Guardian → Campaign brand guidelines
-│   ├── Campaign-specific visual guidelines
-│   ├── Messaging framework
-│   ├── Tone and voice for campaign
-│   └── Do's and don'ts
-│
-└── Legal Compliance Checker → Ad compliance review
-    ├── Disclosure requirements
-    ├── Platform-specific ad policies
-    └── Regulatory constraints
-
-Day 3-5: Content Production
-├── Content Creator → Multi-format content creation
-│   ├── Blog posts / articles
-│   ├── Email sequences
-│   ├── Landing page copy
-│   ├── Video scripts
-│   └── Social media copy (platform-adapted)
-│
-├── Twitter Engager → Twitter-specific content
-│   ├── Launch thread (10-15 tweets)
-│   ├── Daily engagement tweets
-│   ├── Reply templates
-│   └── Hashtag strategy
-│
-├── TikTok Strategist → TikTok content plan
-│   ├── Video concepts (3-5 videos)
-│   ├── Hook strategies
-│   ├── Trending audio/format alignment
-│   └── Posting schedule
-│
-├── Instagram Curator → Instagram content
-│   ├── Feed posts (carousel, single image)
-│   ├── Stories content
-│   ├── Reels concepts
-│   └── Visual aesthetic guidelines
-│
-└── Reddit Community Builder → Reddit strategy
-    ├── Subreddit targeting
-    ├── Value-first post drafts
-    ├── Comment engagement plan
-    └── AMA preparation (if applicable)
-```
-
-### Week 2: Launch & Activate
+### Semana 1: Estratégia e Criação de Conteúdo
 
 ```
-Day 1: Pre-Launch
-├── All content queued and scheduled
-├── Analytics tracking verified
-├── A/B test variants configured
-├── Landing pages live and tested
-└── Team briefed on engagement protocols
+Dia 1-2: Estratégia da Campanha
+├── Social Media Strategist → Estratégia de campanha multiplataforma
+│   ├── Objetivos e KPIs da campanha
+│   ├── Definição do público-alvo
+│   ├── Seleção de plataformas e alocação de orçamento
+│   ├── Calendário de conteúdo (plano de 4 semanas)
+│   └── Estratégia de engajamento por plataforma
+│
+├── Trend Researcher → Análise de timing de mercado
+│   ├── Tópicos em alta para se alinhar
+│   ├── Análise de campanhas concorrentes
+│   └── Timing ideal de lançamento
+│
+├── Growth Hacker → Design do funil de aquisição
+│   ├── Plano de otimização da landing page
+│   ├── Mapeamento do funil de conversão
+│   ├── Mecânicas virais (indicação, compartilhamento)
+│   └── Alocação de orçamento por canal
+│
+├── Brand Guardian → Diretrizes de marca da campanha
+│   ├── Diretrizes visuais específicas da campanha
+│   ├── Framework de mensagens
+│   ├── Tom e voz da campanha
+│   └── O que fazer e o que não fazer
+│
+└── Legal Compliance Checker → Revisão de compliance de anúncios
+    ├── Requisitos de divulgação
+    ├── Políticas de anúncios específicas por plataforma
+    └── Restrições regulatórias
 
-Day 2-3: Launch
-├── Twitter Engager → Launch thread + real-time engagement
-├── Instagram Curator → Launch posts + stories
-├── TikTok Strategist → Launch videos
-├── Reddit Community Builder → Authentic community posts
-├── Content Creator → Blog post published + email blast
-├── Growth Hacker → Paid campaigns activated
-└── Analytics Reporter → Real-time dashboard monitoring
-
-Day 4-5: Optimize
-├── Analytics Reporter → First 48-hour performance report
-├── Growth Hacker → Channel optimization based on data
-├── Experiment Tracker → A/B test early results
-├── Social Media Strategist → Engagement strategy adjustment
-└── Content Creator → Response content based on reception
+Dia 3-5: Produção de Conteúdo
+├── Content Creator → Criação de conteúdo multiformato
+│   ├── Posts de blog / artigos
+│   ├── Sequências de email
+│   ├── Texto da landing page
+│   ├── Roteiros de vídeo
+│   └── Texto para redes sociais (adaptado por plataforma)
+│
+├── Twitter Engager → Conteúdo específico para Twitter
+│   ├── Thread de lançamento (10-15 tweets)
+│   ├── Tweets diários de engajamento
+│   ├── Templates de resposta
+│   └── Estratégia de hashtags
+│
+├── TikTok Strategist → Plano de conteúdo para TikTok
+│   ├── Conceitos de vídeo (3-5 vídeos)
+│   ├── Estratégias de gancho
+│   ├── Alinhamento a áudios/formatos em alta
+│   └── Calendário de postagem
+│
+├── Instagram Curator → Conteúdo para Instagram
+│   ├── Posts do feed (carrossel, imagem única)
+│   ├── Conteúdo de Stories
+│   ├── Conceitos de Reels
+│   └── Diretrizes de estética visual
+│
+└── Reddit Community Builder → Estratégia para Reddit
+    ├── Segmentação de subreddits
+    ├── Rascunhos de posts com valor primeiro
+    ├── Plano de engajamento em comentários
+    └── Preparação de AMA (se aplicável)
 ```
 
-### Week 3-4: Sustain & Optimize
+### Semana 2: Lançamento e Ativação
 
 ```
-Daily:
-├── Platform agents → Engagement and content posting
-├── Analytics Reporter → Daily performance snapshot
-└── Growth Hacker → Funnel optimization
+Dia 1: Pré-Lançamento
+├── Todo o conteúdo enfileirado e agendado
+├── Acompanhamento de analytics verificado
+├── Variantes de testes A/B configuradas
+├── Landing pages no ar e testadas
+└── Equipe briefada sobre os protocolos de engajamento
 
-Weekly:
-├── Social Media Strategist → Campaign performance review
-├── Experiment Tracker → A/B test results and new tests
-├── Content Creator → New content based on performance data
-└── Analytics Reporter → Weekly campaign report
+Dia 2-3: Lançamento
+├── Twitter Engager → Thread de lançamento + engajamento em tempo real
+├── Instagram Curator → Posts de lançamento + stories
+├── TikTok Strategist → Vídeos de lançamento
+├── Reddit Community Builder → Posts autênticos na comunidade
+├── Content Creator → Post de blog publicado + envio de email
+├── Growth Hacker → Campanhas pagas ativadas
+└── Analytics Reporter → Monitoramento do dashboard em tempo real
 
-End of Campaign:
-├── Analytics Reporter → Comprehensive campaign analysis
-├── Growth Hacker → ROI analysis and channel effectiveness
-├── Executive Summary Generator → Campaign executive summary
-└── Social Media Strategist → Lessons learned and recommendations
+Dia 4-5: Otimização
+├── Analytics Reporter → Relatório de desempenho das primeiras 48 horas
+├── Growth Hacker → Otimização de canais com base nos dados
+├── Experiment Tracker → Resultados iniciais dos testes A/B
+├── Social Media Strategist → Ajuste da estratégia de engajamento
+└── Content Creator → Conteúdo de resposta com base na recepção
 ```
 
-## Campaign Metrics
+### Semana 3-4: Sustentação e Otimização
 
-| Metric | Target | Owner |
+```
+Diariamente:
+├── Agentes de plataforma → Engajamento e postagem de conteúdo
+├── Analytics Reporter → Snapshot diário de desempenho
+└── Growth Hacker → Otimização de funil
+
+Semanalmente:
+├── Social Media Strategist → Revisão de desempenho da campanha
+├── Experiment Tracker → Resultados dos testes A/B e novos testes
+├── Content Creator → Novo conteúdo com base nos dados de desempenho
+└── Analytics Reporter → Relatório semanal da campanha
+
+Fim da Campanha:
+├── Analytics Reporter → Análise abrangente da campanha
+├── Growth Hacker → Análise de ROI e efetividade dos canais
+├── Executive Summary Generator → Executive summary da campanha
+└── Social Media Strategist → Aprendizados e recomendações
+```
+
+## Métricas da Campanha (Campaign Metrics)
+
+| Métrica | Meta | Responsável |
 |--------|--------|-------|
-| Total reach | [Target based on budget] | Social Media Strategist |
-| Engagement rate | > 3% average across platforms | Platform agents |
-| Click-through rate | > 2% on CTAs | Growth Hacker |
-| Conversion rate | > 5% landing page | Growth Hacker |
-| Cost per acquisition | < [Target CAC] | Growth Hacker |
-| Brand sentiment | Net positive | Brand Guardian |
-| Content pieces published | [Target count] | Content Creator |
-| A/B tests completed | ≥ 5 | Experiment Tracker |
+| Alcance total | [Meta definida com base no orçamento] | Social Media Strategist |
+| Taxa de engajamento | > 3% de média entre as plataformas | Agentes de plataforma |
+| Taxa de cliques | > 2% nas CTAs | Growth Hacker |
+| Taxa de conversão | > 5% na landing page | Growth Hacker |
+| Custo por aquisição | < [CAC alvo] | Growth Hacker |
+| Sentimento de marca | Líquido positivo | Brand Guardian |
+| Peças de conteúdo publicadas | [Quantidade alvo] | Content Creator |
+| Testes A/B concluídos | ≥ 5 | Experiment Tracker |
 
-## Platform-Specific KPIs
+## KPIs por Plataforma (Platform-Specific KPIs)
 
-| Platform | Primary KPI | Secondary KPI | Agent |
+| Plataforma | KPI Primário | KPI Secundário | Agente |
 |----------|------------|---------------|-------|
-| Twitter/X | Impressions + engagement rate | Follower growth | Twitter Engager |
-| TikTok | Views + completion rate | Follower growth | TikTok Strategist |
-| Instagram | Reach + saves | Profile visits | Instagram Curator |
-| Reddit | Upvotes + comment quality | Referral traffic | Reddit Community Builder |
-| Email | Open rate + CTR | Unsubscribe rate | Content Creator |
-| Blog | Organic traffic + time on page | Backlinks | Content Creator |
-| Paid ads | ROAS + CPA | Quality score | Growth Hacker |
+| Twitter/X | Impressões + taxa de engajamento | Crescimento de seguidores | Twitter Engager |
+| TikTok | Visualizações + taxa de conclusão | Crescimento de seguidores | TikTok Strategist |
+| Instagram | Alcance + salvamentos | Visitas ao perfil | Instagram Curator |
+| Reddit | Upvotes + qualidade dos comentários | Tráfego de indicação | Reddit Community Builder |
+| Email | Taxa de abertura + CTR | Taxa de descadastro | Content Creator |
+| Blog | Tráfego orgânico + tempo na página | Backlinks | Content Creator |
+| Anúncios pagos | ROAS + CPA | Quality score | Growth Hacker |
 
-## Brand Consistency Checkpoints
+## Pontos de Verificação de Consistência de Marca (Brand Consistency Checkpoints)
 
-| Checkpoint | When | Agent |
+| Ponto de Verificação | Quando | Agente |
 |-----------|------|-------|
-| Content review before publishing | Every piece | Brand Guardian |
-| Visual consistency audit | Weekly | Brand Guardian |
-| Voice and tone check | Weekly | Brand Guardian |
-| Compliance review | Before launch + weekly | Legal Compliance Checker |
+| Revisão de conteúdo antes da publicação | Cada peça | Brand Guardian |
+| Auditoria de consistência visual | Semanal | Brand Guardian |
+| Checagem de voz e tom | Semanal | Brand Guardian |
+| Revisão de compliance | Antes do lançamento + semanal | Legal Compliance Checker |

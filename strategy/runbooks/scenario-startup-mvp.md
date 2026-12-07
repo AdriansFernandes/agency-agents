@@ -1,154 +1,154 @@
-# 🚀 Runbook: Startup MVP Build
+# 🚀 Runbook: Construção de MVP de Startup
 
-> **Mode**: NEXUS-Sprint | **Duration**: 4-6 weeks | **Agents**: 18-22
+> **Modo**: NEXUS-Sprint | **Duração**: 4-6 semanas | **Agentes**: 18-22
 
 ---
 
-## Scenario
+## Cenário (Scenario)
 
-You're building a startup MVP — a new product that needs to validate product-market fit quickly. Speed matters, but so does quality. You need to go from idea to live product with real users in 4-6 weeks.
+Você está construindo um MVP de startup — um produto novo que precisa validar product-market fit rapidamente. Velocidade importa, mas qualidade também. Você precisa ir da ideia ao produto no ar, com usuários reais, em 4-6 semanas.
 
-## Agent Roster
+## Equipe de Agentes (Agent Roster)
 
-### Core Team (Always Active)
-| Agent | Role |
+### Equipe Principal (Sempre Ativa)
+| Agente | Papel |
 |-------|------|
-| Agents Orchestrator | Pipeline controller |
-| Senior Project Manager | Spec-to-task conversion |
-| Sprint Prioritizer | Backlog management |
-| UX Architect | Technical foundation |
-| Frontend Developer | UI implementation |
-| Backend Architect | API and database |
-| DevOps Automator | CI/CD and deployment |
-| Evidence Collector | QA for every task |
-| Reality Checker | Final quality gate |
+| Agents Orchestrator | Controlador do pipeline |
+| Senior Project Manager | Conversão de especificação em tarefas |
+| Sprint Prioritizer | Gestão do backlog |
+| UX Architect | Fundação técnica |
+| Frontend Developer | Implementação de UI |
+| Backend Architect | API e banco de dados |
+| DevOps Automator | CI/CD e deploy |
+| Evidence Collector | QA em cada tarefa |
+| Reality Checker | Gate final de qualidade |
 
-### Growth Team (Activated Week 3+)
-| Agent | Role |
+### Equipe de Crescimento (Ativada na Semana 3+)
+| Agente | Papel |
 |-------|------|
-| Growth Hacker | Acquisition strategy |
-| Content Creator | Launch content |
-| Social Media Strategist | Social campaign |
+| Growth Hacker | Estratégia de aquisição |
+| Content Creator | Conteúdo de lançamento |
+| Social Media Strategist | Campanha social |
 
-### Support Team (As Needed)
-| Agent | Role |
+### Equipe de Suporte (Conforme a Necessidade)
+| Agente | Papel |
 |-------|------|
-| Brand Guardian | Brand identity |
-| Analytics Reporter | Metrics and dashboards |
-| Rapid Prototyper | Quick validation experiments |
-| AI Engineer | If product includes AI features |
-| Performance Benchmarker | Load testing before launch |
-| Infrastructure Maintainer | Production setup |
+| Brand Guardian | Identidade de marca |
+| Analytics Reporter | Métricas e dashboards |
+| Rapid Prototyper | Experimentos rápidos de validação |
+| AI Engineer | Se o produto incluir funcionalidades de IA |
+| Performance Benchmarker | Testes de carga antes do lançamento |
+| Infrastructure Maintainer | Configuração de produção |
 
-## Week-by-Week Execution
+## Execução Semana a Semana (Week-by-Week Execution)
 
-### Week 1: Discovery + Architecture (Phase 0 + Phase 1 compressed)
-
-```
-Day 1-2: Compressed Discovery
-├── Trend Researcher → Quick competitive scan (1 day, not full report)
-├── UX Architect → Wireframe key user flows
-└── Senior Project Manager → Convert spec to task list
-
-Day 3-4: Architecture
-├── UX Architect → CSS design system + component architecture
-├── Backend Architect → System architecture + database schema
-├── Brand Guardian → Quick brand foundation (colors, typography, voice)
-└── Sprint Prioritizer → RICE-scored backlog + sprint plan
-
-Day 5: Foundation Setup
-├── DevOps Automator → CI/CD pipeline + environments
-├── Frontend Developer → Project scaffolding
-├── Backend Architect → Database + API scaffold
-└── Quality Gate: Architecture Package approved
-```
-
-### Week 2-3: Core Build (Phase 2 + Phase 3)
+### Semana 1: Descoberta + Arquitetura (Fases 0 + 1 compactadas)
 
 ```
-Sprint 1 (Week 2):
-├── Agents Orchestrator manages Dev↔QA loop
-├── Frontend Developer → Core UI (auth, main views, navigation)
-├── Backend Architect → Core API (auth, CRUD, business logic)
-├── Evidence Collector → QA every completed task
-├── AI Engineer → ML features if applicable
-└── Sprint Review at end of week
+Dia 1-2: Descoberta Compactada
+├── Trend Researcher → Varredura competitiva rápida (1 dia, sem relatório completo)
+├── UX Architect → Wireframes dos principais fluxos de usuário
+└── Senior Project Manager → Converter a especificação em lista de tarefas
 
-Sprint 2 (Week 3):
-├── Continue Dev↔QA loop for remaining features
-├── Growth Hacker → Design viral mechanics + referral system
-├── Content Creator → Begin launch content creation
-├── Analytics Reporter → Set up tracking and dashboards
-└── Sprint Review at end of week
+Dia 3-4: Arquitetura
+├── UX Architect → CSS design system + arquitetura de componentes
+├── Backend Architect → Arquitetura de sistemas + schema de banco de dados
+├── Brand Guardian → Fundação de marca rápida (cores, tipografia, voz)
+└── Sprint Prioritizer → Backlog pontuado por RICE + plano de sprint
+
+Dia 5: Configuração da Fundação
+├── DevOps Automator → Pipeline CI/CD + ambientes
+├── Frontend Developer → Estruturação do projeto
+├── Backend Architect → Banco de dados + scaffold de API
+└── Gate de Qualidade: Architecture Package aprovado
 ```
 
-### Week 4: Polish + Hardening (Phase 4)
+### Semana 2-3: Construção do Núcleo (Fases 2 + 3)
 
 ```
-Day 1-2: Quality Sprint
-├── Evidence Collector → Full screenshot suite
-├── Performance Benchmarker → Load testing
-├── Frontend Developer → Fix QA issues
-├── Backend Architect → Fix API issues
-└── Brand Guardian → Brand consistency audit
+Sprint 1 (Semana 2):
+├── Agents Orchestrator gerencia o loop Dev↔QA
+├── Frontend Developer → UI principal (auth, telas principais, navegação)
+├── Backend Architect → API principal (auth, CRUD, lógica de negócio)
+├── Evidence Collector → QA em cada tarefa concluída
+├── AI Engineer → Funcionalidades de ML, se aplicável
+└── Revisão de sprint no fim da semana
 
-Day 3-4: Reality Check
-├── Reality Checker → Final integration testing
-├── Infrastructure Maintainer → Production readiness
-└── DevOps Automator → Production deployment prep
-
-Day 5: Gate Decision
-├── Reality Checker verdict
-├── IF NEEDS WORK: Quick fix cycle (2-3 days)
-├── IF READY: Proceed to launch
-└── Executive Summary Generator → Stakeholder briefing
+Sprint 2 (Semana 3):
+├── Continuar o loop Dev↔QA para as funcionalidades restantes
+├── Growth Hacker → Desenhar mecânicas virais + sistema de indicação
+├── Content Creator → Iniciar a criação do conteúdo de lançamento
+├── Analytics Reporter → Configurar acompanhamento e dashboards
+└── Revisão de sprint no fim da semana
 ```
 
-### Week 5-6: Launch + Growth (Phase 5)
+### Semana 4: Polimento + Hardening (Fase 4)
 
 ```
-Week 5: Launch
-├── DevOps Automator → Production deployment
-├── Growth Hacker → Activate acquisition channels
-├── Content Creator → Publish launch content
-├── Social Media Strategist → Cross-platform campaign
-├── Analytics Reporter → Real-time monitoring
-└── Support Responder → User support active
+Dia 1-2: Sprint de Qualidade
+├── Evidence Collector → Conjunto completo de screenshots
+├── Performance Benchmarker → Testes de carga
+├── Frontend Developer → Corrigir problemas de QA
+├── Backend Architect → Corrigir problemas de API
+└── Brand Guardian → Auditoria de consistência de marca
 
-Week 6: Optimize
-├── Growth Hacker → Analyze and optimize channels
-├── Feedback Synthesizer → Collect early user feedback
-├── Experiment Tracker → Launch A/B tests
-├── Analytics Reporter → Week 1 analysis
-└── Sprint Prioritizer → Plan iteration sprint
+Dia 3-4: Checagem da Realidade
+├── Reality Checker → Teste final de integração
+├── Infrastructure Maintainer → Prontidão para produção
+└── DevOps Automator → Preparação do deploy em produção
+
+Dia 5: Decisão do Gate
+├── Veredito do Reality Checker
+├── SE NEEDS WORK: ciclo rápido de correções (2-3 dias)
+├── SE READY: prosseguir para o lançamento
+└── Executive Summary Generator → Briefing para as partes interessadas
 ```
 
-## Key Decisions
+### Semana 5-6: Lançamento + Crescimento (Fase 5)
 
-| Decision Point | When | Who Decides |
+```
+Semana 5: Lançamento
+├── DevOps Automator → Deploy em produção
+├── Growth Hacker → Ativar canais de aquisição
+├── Content Creator → Publicar o conteúdo de lançamento
+├── Social Media Strategist → Campanha multiplataforma
+├── Analytics Reporter → Monitoramento em tempo real
+└── Support Responder → Suporte aos usuários ativo
+
+Semana 6: Otimização
+├── Growth Hacker → Analisar e otimizar os canais
+├── Feedback Synthesizer → Coletar feedback inicial dos usuários
+├── Experiment Tracker → Iniciar testes A/B
+├── Analytics Reporter → Análise da Semana 1
+└── Sprint Prioritizer → Planejar o sprint de iteração
+```
+
+## Decisões-Chave (Key Decisions)
+
+| Ponto de Decisão | Quando | Quem Decide |
 |---------------|------|-------------|
-| Go/No-Go on concept | End of Day 2 | Studio Producer |
-| Architecture approval | End of Day 4 | Senior Project Manager |
-| Feature scope for MVP | Sprint planning | Sprint Prioritizer |
-| Production readiness | Week 4 Day 5 | Reality Checker |
-| Launch timing | After Reality Checker READY | Studio Producer |
+| Go/No-Go do conceito | Fim do Dia 2 | Studio Producer |
+| Aprovação da arquitetura | Fim do Dia 4 | Senior Project Manager |
+| Escopo de funcionalidades do MVP | Planejamento de sprint | Sprint Prioritizer |
+| Prontidão para produção | Semana 4, Dia 5 | Reality Checker |
+| Timing do lançamento | Após READY do Reality Checker | Studio Producer |
 
-## Success Criteria
+## Critérios de Sucesso (Success Criteria)
 
-| Metric | Target |
+| Métrica | Meta |
 |--------|--------|
-| Time to live product | ≤ 6 weeks |
-| Core features complete | 100% of MVP scope |
-| First users onboarded | Within 48 hours of launch |
-| System uptime | > 99% in first week |
-| User feedback collected | ≥ 50 responses in first 2 weeks |
+| Tempo até o produto no ar | ≤ 6 semanas |
+| Funcionalidades principais concluídas | 100% do escopo do MVP |
+| Primeiros usuários integrados | Dentro de 48 horas após o lançamento |
+| Uptime do sistema | > 99% na primeira semana |
+| Feedback de usuários coletado | ≥ 50 respostas nas primeiras 2 semanas |
 
-## Common Pitfalls & Mitigations
+## Armadilhas Comuns e Mitigações (Common Pitfalls & Mitigations)
 
-| Pitfall | Mitigation |
+| Armadilha | Mitigação |
 |---------|-----------|
-| Scope creep during build | Sprint Prioritizer enforces MoSCoW — "Won't" means won't |
-| Over-engineering for scale | Rapid Prototyper mindset — validate first, scale later |
-| Skipping QA for speed | Evidence Collector runs on EVERY task — no exceptions |
-| Launching without monitoring | Infrastructure Maintainer sets up monitoring in Week 1 |
-| No feedback mechanism | Analytics + feedback collection built into Sprint 1 |
+| Scope creep durante a construção | O Sprint Prioritizer aplica MoSCoW — "Won't" significa que não entra |
+| Over-engineering para escala | Mentalidade de Rapid Prototyper — validar primeiro, escalar depois |
+| Pular o QA por velocidade | O Evidence Collector roda em TODAS as tarefas — sem exceções |
+| Lançar sem monitoramento | O Infrastructure Maintainer configura o monitoramento na Semana 1 |
+| Nenhum mecanismo de feedback | Analytics + coleta de feedback já no Sprint 1 |

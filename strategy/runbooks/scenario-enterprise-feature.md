@@ -1,157 +1,157 @@
-# 🏢 Runbook: Enterprise Feature Development
+# 🏢 Runbook: Desenvolvimento de Funcionalidade Enterprise
 
-> **Mode**: NEXUS-Sprint | **Duration**: 6-12 weeks | **Agents**: 20-30
+> **Modo**: NEXUS-Sprint | **Duração**: 6-12 semanas | **Agentes**: 20-30
 
 ---
 
-## Scenario
+## Cenário (Scenario)
 
-You're adding a major feature to an existing enterprise product. Compliance, security, and quality gates are non-negotiable. Multiple stakeholders need alignment. The feature must integrate seamlessly with existing systems.
+Você está adicionando uma funcionalidade importante a um produto enterprise existente. Gates de compliance, segurança e qualidade não são negociáveis. Várias partes interessadas precisam de alinhamento. A funcionalidade deve se integrar perfeitamente aos sistemas existentes.
 
-## Agent Roster
+## Equipe de Agentes (Agent Roster)
 
-### Core Team
-| Agent | Role |
+### Equipe Principal
+| Agente | Papel |
 |-------|------|
-| Agents Orchestrator | Pipeline controller |
-| Project Shepherd | Cross-functional coordination |
-| Senior Project Manager | Spec-to-task conversion |
-| Sprint Prioritizer | Backlog management |
-| UX Architect | Technical foundation |
-| UX Researcher | User validation |
-| UI Designer | Component design |
-| Frontend Developer | UI implementation |
-| Backend Architect | API and system integration |
-| Senior Developer | Complex implementation |
-| DevOps Automator | CI/CD and deployment |
-| Evidence Collector | Visual QA |
-| API Tester | Endpoint validation |
-| Reality Checker | Final quality gate |
-| Performance Benchmarker | Load testing |
+| Agents Orchestrator | Controlador do pipeline |
+| Project Shepherd | Coordenação multifuncional |
+| Senior Project Manager | Conversão de especificação em tarefas |
+| Sprint Prioritizer | Gestão do backlog |
+| UX Architect | Fundação técnica |
+| UX Researcher | Validação com usuários |
+| UI Designer | Design de componentes |
+| Frontend Developer | Implementação de UI |
+| Backend Architect | API e integração de sistemas |
+| Senior Developer | Implementação complexa |
+| DevOps Automator | CI/CD e deploy |
+| Evidence Collector | QA visual |
+| API Tester | Validação de endpoints |
+| Reality Checker | Gate final de qualidade |
+| Performance Benchmarker | Testes de carga |
 
-### Compliance & Governance
-| Agent | Role |
+### Compliance e Governança
+| Agente | Papel |
 |-------|------|
-| Legal Compliance Checker | Regulatory compliance |
-| Brand Guardian | Brand consistency |
-| Finance Tracker | Budget tracking |
-| Executive Summary Generator | Stakeholder reporting |
+| Legal Compliance Checker | Conformidade regulatória |
+| Brand Guardian | Consistência de marca |
+| Finance Tracker | Acompanhamento de orçamento |
+| Executive Summary Generator | Reporte às partes interessadas |
 
-### Quality Assurance
-| Agent | Role |
+### Garantia de Qualidade
+| Agente | Papel |
 |-------|------|
-| Test Results Analyzer | Quality metrics |
-| Workflow Optimizer | Process improvement |
-| Experiment Tracker | A/B testing |
+| Test Results Analyzer | Métricas de qualidade |
+| Workflow Optimizer | Melhoria de processo |
+| Experiment Tracker | Testes A/B |
 
-## Execution Plan
+## Plano de Execução (Execution Plan)
 
-### Phase 1: Requirements & Architecture (Week 1-2)
-
-```
-Week 1: Stakeholder Alignment
-├── Project Shepherd → Stakeholder analysis + communication plan
-├── UX Researcher → User research on feature need
-├── Legal Compliance Checker → Compliance requirements scan
-├── Senior Project Manager → Spec-to-task conversion
-└── Finance Tracker → Budget framework
-
-Week 2: Technical Architecture
-├── UX Architect → UX foundation + component architecture
-├── Backend Architect → System architecture + integration plan
-├── UI Designer → Component design + design system updates
-├── Sprint Prioritizer → RICE-scored backlog
-├── Brand Guardian → Brand impact assessment
-└── Quality Gate: Architecture Review (Project Shepherd + Reality Checker)
-```
-
-### Phase 2: Foundation (Week 3)
+### Fase 1: Requisitos e Arquitetura (Semana 1-2)
 
 ```
-├── DevOps Automator → Feature branch pipeline + feature flags
-├── Frontend Developer → Component scaffolding
-├── Backend Architect → API scaffold + database migrations
-├── Infrastructure Maintainer → Staging environment setup
-└── Quality Gate: Foundation verified (Evidence Collector)
+Semana 1: Alinhamento das Partes Interessadas
+├── Project Shepherd → Análise das partes interessadas + plano de comunicação
+├── UX Researcher → Pesquisa de usuários sobre a necessidade da funcionalidade
+├── Legal Compliance Checker → Varredura de requisitos de compliance
+├── Senior Project Manager → Conversão de especificação em tarefas
+└── Finance Tracker → Estrutura orçamentária
+
+Semana 2: Arquitetura Técnica
+├── UX Architect → Fundação de UX + arquitetura de componentes
+├── Backend Architect → Arquitetura de sistemas + plano de integração
+├── UI Designer → Design de componentes + atualizações do design system
+├── Sprint Prioritizer → Backlog pontuado por RICE
+├── Brand Guardian → Avaliação de impacto na marca
+└── Gate de Qualidade: Revisão de Arquitetura (Project Shepherd + Reality Checker)
 ```
 
-### Phase 3: Build (Week 4-9)
+### Fase 2: Fundação (Semana 3)
 
 ```
-Sprint 1-3 (Week 4-9):
-├── Agents Orchestrator → Dev↔QA loop management
-├── Frontend Developer → UI implementation (task by task)
-├── Backend Architect → API implementation (task by task)
-├── Senior Developer → Complex/premium features
-├── Evidence Collector → QA every task (screenshots)
-├── API Tester → Endpoint validation every API task
-├── Experiment Tracker → A/B test setup for key features
+├── DevOps Automator → Pipeline de branch de funcionalidade + feature flags
+├── Frontend Developer → Estruturação de componentes
+├── Backend Architect → Scaffold de API + migrações de banco de dados
+├── Infrastructure Maintainer → Configuração do ambiente de staging
+└── Gate de Qualidade: Fundação verificada (Evidence Collector)
+```
+
+### Fase 3: Construção (Semana 4-9)
+
+```
+Sprints 1-3 (Semana 4-9):
+├── Agents Orchestrator → Gestão do loop Dev↔QA
+├── Frontend Developer → Implementação de UI (tarefa por tarefa)
+├── Backend Architect → Implementação de API (tarefa por tarefa)
+├── Senior Developer → Funcionalidades complexas/premium
+├── Evidence Collector → QA em cada tarefa (screenshots)
+├── API Tester → Validação de endpoints em cada tarefa de API
+├── Experiment Tracker → Preparação de testes A/B para funcionalidades-chave
 │
-├── Bi-weekly:
-│   ├── Project Shepherd → Stakeholder status update
-│   ├── Executive Summary Generator → Executive briefing
-│   └── Finance Tracker → Budget tracking
+├── Quinzenalmente:
+│   ├── Project Shepherd → Atualização de status para as partes interessadas
+│   ├── Executive Summary Generator → Briefing executivo
+│   └── Finance Tracker → Acompanhamento de orçamento
 │
-└── Sprint Reviews with stakeholder demos
+└── Revisões de sprint com demonstrações para as partes interessadas
 ```
 
-### Phase 4: Hardening (Week 10-11)
+### Fase 4: Hardening (Semana 10-11)
 
 ```
-Week 10: Evidence Collection
-├── Evidence Collector → Full screenshot suite
-├── API Tester → Complete regression suite
-├── Performance Benchmarker → Load test at 10x traffic
-├── Legal Compliance Checker → Final compliance audit
-├── Test Results Analyzer → Quality metrics dashboard
-└── Infrastructure Maintainer → Production readiness
+Semana 10: Coleta de Evidências
+├── Evidence Collector → Conjunto completo de screenshots
+├── API Tester → Suíte completa de regressão
+├── Performance Benchmarker → Teste de carga com 10x o tráfego
+├── Legal Compliance Checker → Auditoria final de compliance
+├── Test Results Analyzer → Dashboard de métricas de qualidade
+└── Infrastructure Maintainer → Prontidão para produção
 
-Week 11: Final Judgment
-├── Reality Checker → Integration testing (default: NEEDS WORK)
-├── Fix cycle if needed (2-3 days)
-├── Re-verification
-└── Executive Summary Generator → Go/No-Go recommendation
+Semana 11: Julgamento Final
+├── Reality Checker → Teste de integração (padrão: NEEDS WORK)
+├── Ciclo de correções se necessário (2-3 dias)
+├── Reverificação
+└── Executive Summary Generator → Recomendação Go/No-Go
 ```
 
-### Phase 5: Rollout (Week 12)
+### Fase 5: Rollout (Semana 12)
 
 ```
-├── DevOps Automator → Canary deployment (5% → 25% → 100%)
-├── Infrastructure Maintainer → Real-time monitoring
-├── Analytics Reporter → Feature adoption tracking
-├── Support Responder → User support for new feature
-├── Feedback Synthesizer → Early feedback collection
-└── Executive Summary Generator → Launch report
+├── DevOps Automator → Deploy canário (5% → 25% → 100%)
+├── Infrastructure Maintainer → Monitoramento em tempo real
+├── Analytics Reporter → Acompanhamento de adoção da funcionalidade
+├── Support Responder → Suporte aos usuários da nova funcionalidade
+├── Feedback Synthesizer → Coleta inicial de feedback
+└── Executive Summary Generator → Relatório de lançamento
 ```
 
-## Stakeholder Communication Cadence
+## Cadência de Comunicação com as Partes Interessadas (Stakeholder Communication Cadence)
 
-| Audience | Frequency | Agent | Format |
+| Público | Frequência | Agente | Formato |
 |----------|-----------|-------|--------|
-| Executive sponsors | Bi-weekly | Executive Summary Generator | SCQA summary (≤500 words) |
-| Product team | Weekly | Project Shepherd | Status report |
-| Engineering team | Daily | Agents Orchestrator | Pipeline status |
-| Compliance team | Monthly | Legal Compliance Checker | Compliance status |
-| Finance | Monthly | Finance Tracker | Budget report |
+| Patrocinadores executivos | Quinzenal | Executive Summary Generator | Resumo SCQA (≤500 palavras) |
+| Equipe de produto | Semanal | Project Shepherd | Relatório de status |
+| Equipe de engenharia | Diária | Agents Orchestrator | Status do pipeline |
+| Equipe de compliance | Mensal | Legal Compliance Checker | Status de compliance |
+| Finanças | Mensal | Finance Tracker | Relatório de orçamento |
 
-## Quality Requirements
+## Requisitos de Qualidade (Quality Requirements)
 
-| Requirement | Threshold | Verification |
+| Requisito | Limiar | Verificação |
 |-------------|-----------|-------------|
-| Code coverage | > 80% | Test Results Analyzer |
-| API response time | P95 < 200ms | Performance Benchmarker |
-| Accessibility | WCAG 2.1 AA | Evidence Collector |
-| Security | Zero critical vulnerabilities | Legal Compliance Checker |
-| Brand consistency | 95%+ adherence | Brand Guardian |
-| Spec compliance | 100% | Reality Checker |
-| Load handling | 10x current traffic | Performance Benchmarker |
+| Cobertura de código | > 80% | Test Results Analyzer |
+| Tempo de resposta da API | P95 < 200ms | Performance Benchmarker |
+| Acessibilidade | WCAG 2.1 AA | Evidence Collector |
+| Segurança | Zero vulnerabilidades críticas | Legal Compliance Checker |
+| Consistência de marca | 95%+ de aderência | Brand Guardian |
+| Aderência à especificação | 100% | Reality Checker |
+| Suporte de carga | 10x o tráfego atual | Performance Benchmarker |
 
-## Risk Management
+## Gestão de Riscos (Risk Management)
 
-| Risk | Probability | Impact | Mitigation | Owner |
+| Risco | Probabilidade | Impacto | Mitigação | Responsável |
 |------|------------|--------|-----------|-------|
-| Integration complexity | High | High | Early integration testing, API Tester in every sprint | Backend Architect |
-| Scope creep | Medium | High | Sprint Prioritizer enforces MoSCoW, Project Shepherd manages changes | Sprint Prioritizer |
-| Compliance issues | Medium | Critical | Legal Compliance Checker involved from Day 1 | Legal Compliance Checker |
-| Performance regression | Medium | High | Performance Benchmarker tests every sprint | Performance Benchmarker |
-| Stakeholder misalignment | Low | High | Bi-weekly executive briefings, Project Shepherd coordination | Project Shepherd |
+| Complexidade de integração | Alta | Alto | Testes de integração antecipados, API Tester em todos os sprints | Backend Architect |
+| Scope creep | Média | Alto | O Sprint Prioritizer aplica MoSCoW, o Project Shepherd gerencia mudanças | Sprint Prioritizer |
+| Problemas de compliance | Média | Crítico | Legal Compliance Checker envolvido desde o Dia 1 | Legal Compliance Checker |
+| Regressão de desempenho | Média | Alto | Performance Benchmarker testa em todos os sprints | Performance Benchmarker |
+| Desalinhamento das partes interessadas | Baixa | Alto | Briefings executivos quinzenais, coordenação do Project Shepherd | Project Shepherd |
