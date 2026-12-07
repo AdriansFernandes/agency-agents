@@ -1,6 +1,6 @@
-# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
+# 🎭 The Agency: Especialistas de IA Prontos para Transformar Seu Fluxo de Trabalho
 
-> **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
+> **Uma agência de IA completa na palma da sua mão** - de magos de frontend a ninjas de comunidade no Reddit, de injetores de diversão a verificadores de realidade. Cada agente é um especialista dedicado, com personalidade, processos e entregáveis comprovados.
 
 [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -8,74 +8,74 @@
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?logo=github)](https://github.com/sponsors/msitarzewski)
 [![Download the app](https://img.shields.io/github/v/release/msitarzewski/agency-agents-app?label=Download%20app&color=2563eb)](https://github.com/msitarzewski/agency-agents-app/releases/latest)
 
-> ### 🆕 There's an app now
+> ### 🆕 Agora existe um app
 >
-> **[Agency Agents](https://agencyagents.app)** is a native app for **macOS, Linux & Windows** that browses the entire roster and installs it into Claude Code, Cursor, Codex, Gemini, Osaurus, and more — with a click. No clone, no scripts, and it auto-updates.
+> **[Agency Agents](https://agencyagents.app)** é um app nativo para **macOS, Linux e Windows** que navega por todo o elenco e o instala no Claude Code, Cursor, Codex, Gemini, Osaurus e muito mais — com um clique. Sem clone, sem scripts, e ele se atualiza sozinho.
 >
-> **→ [Download the latest release](https://github.com/msitarzewski/agency-agents-app/releases/latest) · [agencyagents.app](https://agencyagents.app)**
+> **→ [Baixe a versão mais recente](https://github.com/msitarzewski/agency-agents-app/releases/latest) · [agencyagents.app](https://agencyagents.app)**
 
 ---
 
-## 🚀 What Is This?
+## 🚀 O Que É Isto? (What Is This?)
 
-Born from a Reddit thread and months of iteration, **The Agency** is a growing collection of meticulously crafted AI agent personalities. Each agent is:
+Nascida de uma thread no Reddit e de meses de iteração, a **The Agency** é uma coleção crescente de personalidades de agentes de IA meticulosamente construídas. Cada agente é:
 
-- **🎯 Specialized**: Deep expertise in their domain (not generic prompt templates)
-- **🧠 Personality-Driven**: Unique voice, communication style, and approach
-- **📋 Deliverable-Focused**: Real code, processes, and measurable outcomes
-- **✅ Production-Ready**: Battle-tested workflows and success metrics
+- **🎯 Especializado**: conhecimento profundo no próprio domínio (não templates genéricos de prompt)
+- **🧠 Guiado por Personalidade**: voz, estilo de comunicação e abordagem únicos
+- **📋 Focado em Entregáveis**: código, processos e resultados mensuráveis de verdade
+- **✅ Pronto para Produção**: workflows testados em batalha e métricas de sucesso
 
-**Think of it as**: Assembling your dream team, except they're AI specialists who never sleep, never complain, and always deliver.
+**Pense nisso como**: montar seu time dos sonhos, só que são especialistas de IA que nunca dormem, nunca reclamam e sempre entregam.
 
 ---
 
-## ⚡ Quick Start
+## ⚡ Início Rápido (Quick Start)
 
-### Option 1: Install the app (Recommended)
+### Opção 1: Instale o app (recomendado)
 
-The fastest way in — no clone, no terminal. [**Agency Agents**](https://agencyagents.app) is a native desktop app (macOS · Linux · Windows) that browses the whole roster and installs agents into Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Qwen, and Osaurus for you, then keeps them up to date.
+O caminho mais rápido — sem clone, sem terminal. O [**Agency Agents**](https://agencyagents.app) é um app desktop nativo (macOS · Linux · Windows) que navega por todo o elenco e instala os agentes no Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Qwen e Osaurus para você, e depois os mantém atualizados.
 
-**[⬇ Download the latest release](https://github.com/msitarzewski/agency-agents-app/releases/latest)** — or on a Mac:
+**[⬇ Baixe a versão mais recente](https://github.com/msitarzewski/agency-agents-app/releases/latest)** — ou, no Mac:
 
 ```bash
 brew install --cask msitarzewski/agency-agents/agency-agents
 ```
 
-Prefer the command line? The script-based options below install the same agents.
+Prefere a linha de comando? As opções com script abaixo instalam os mesmos agentes.
 
-### Option 2: Use with Claude Code
+### Opção 2: Uso com Claude Code
 
 ```bash
-# Install all agents to your Claude Code directory
+# Instala todos os agentes no seu diretório do Claude Code
 ./scripts/install.sh --tool claude-code
 
-# Or manually copy a category if you only want one division
+# Ou copie manualmente uma categoria se você quiser só uma divisão
 cp engineering/*.md ~/.claude/agents/
 
-# Then activate any agent in your Claude Code sessions:
-# "Hey Claude, activate Frontend Developer mode and help me build a React component"
+# Depois ative qualquer agente nas suas sessões do Claude Code:
+# "Hey Claude, ative o modo Frontend Developer e me ajude a construir um componente React"
 ```
 
-### Option 3: Use as Reference
+### Opção 3: Uso como referência
 
-Each agent file contains:
-- Identity & personality traits
-- Core mission & workflows
-- Technical deliverables with code examples
-- Success metrics & communication style
+Cada arquivo de agente contém:
+- Identidade e traços de personalidade
+- Missão central e workflows
+- Entregáveis técnicos com exemplos de código
+- Métricas de sucesso e estilo de comunicação
 
-Browse the agents below and copy/adapt the ones you need!
+Navegue pelos agentes abaixo e copie/adapte os que você precisar!
 
-### Option 4: Use with Other Tools (GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Kimi Code, Codex, Osaurus, Hermes, Mistral Vibe, DeepSeek Harness)
+### Opção 4: Uso com outras ferramentas (GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Kimi Code, Codex, Osaurus, Hermes, Mistral Vibe, DeepSeek Harness)
 
 ```bash
-# Step 1 -- generate integration files for all supported tools
+# Passo 1 -- gera os arquivos de integração de todas as ferramentas suportadas
 ./scripts/convert.sh
 
-# Step 2 -- install interactively (auto-detects what you have installed)
+# Passo 2 -- instala de forma interativa (detecta o que você tem instalado)
 ./scripts/install.sh
 
-# Or target a specific tool directly
+# Ou vá direto a uma ferramenta específica
 ./scripts/install.sh --tool antigravity
 ./scripts/install.sh --tool gemini-cli
 ./scripts/install.sh --tool opencode
@@ -92,17 +92,17 @@ Browse the agents below and copy/adapt the ones you need!
 ./scripts/install.sh --tool dsh
 ```
 
-**Install only the teams you need** (not everyone wants every division):
+**Instale apenas os times que você precisa** (nem todo mundo quer todas as divisões):
 
 ```bash
-./scripts/install.sh                                    # interactive wizard: pick tools + teams
+./scripts/install.sh                                    # assistente interativo: escolha ferramentas + times
 ./scripts/install.sh --tool claude-code --division engineering,security
 ./scripts/install.sh --tool cursor --agent frontend-developer,ui-designer
-./scripts/install.sh --list teams                       # see every team + agent count
+./scripts/install.sh --list teams                       # veja cada time + a contagem de agentes
 ./scripts/install.sh --tool opencode --division engineering --dry-run
 ```
 
-`--agent` and `--agents-file` take an agent's slug (as `--list agents` prints it), its display name, or its file name without `.md` — the id the [runbook rosters](strategy/runbooks.json) use — so a runbook's team installs as listed:
+`--agent` e `--agents-file` aceitam o slug de um agente (como `--list agents` o imprime), seu nome de exibição, ou seu nome de arquivo sem `.md` — o id que os [runbooks de elenco](strategy/runbooks.json) usam — assim o time de um runbook é instalado como está listado:
 
 ```bash
 python3 -c 'import json, sys
@@ -111,669 +111,669 @@ for r in json.load(open("strategy/runbooks.json"))["runbooks"]:
 ./scripts/install.sh --tool claude-code --agents-file team.txt
 ```
 
-> **OpenCode note:** OpenCode's runtime currently registers only ~119 agents and silently drops the rest ([upstream bug](https://github.com/anomalyco/opencode/issues/27988)). Installing a subset with `--division` keeps you under that limit. The installer warns you when a selection would exceed it.
+> **Nota sobre o OpenCode:** o runtime do OpenCode atualmente registra apenas cerca de 119 agentes e descarta os demais silenciosamente ([bug upstream](https://github.com/anomalyco/opencode/issues/27988)). Instalar um subconjunto com `--division` mantém você abaixo desse limite. O instalador avisa quando uma seleção ultrapassaria o limite.
 
-See the [Multi-Tool Integrations](#-multi-tool-integrations) section below for full details.
+Veja a seção [Integrações Multi-Ferramenta](#-integrações-multi-ferramenta-multi-tool-integrations) abaixo para todos os detalhes.
 
 ---
 
-## 🎨 The Agency Roster
+## 🎨 O Elenco da Agency (The Agency Roster)
 
-### 💻 Engineering Division
+### 💻 Divisão de Engenharia (Engineering Division)
 
-Building the future, one commit at a time.
+Construindo o futuro, um commit por vez.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🎨 [Frontend Developer](engineering/engineering-frontend-developer.md) | React/Vue/Angular, UI implementation, performance | Modern web apps, pixel-perfect UIs, Core Web Vitals optimization |
-| 🏗️ [Backend Architect](engineering/engineering-backend-architect.md) | API design, database architecture, scalability | Server-side systems, microservices, cloud infrastructure |
-| 📱 [Mobile App Builder](engineering/engineering-mobile-app-builder.md) | iOS/Android, React Native, Flutter | Native and cross-platform mobile applications |
-| 🤖 [AI Engineer](engineering/engineering-ai-engineer.md) | ML models, deployment, AI integration | Machine learning features, data pipelines, AI-powered apps |
-| 🚀 [DevOps Automator](engineering/engineering-devops-automator.md) | CI/CD, infrastructure automation, cloud ops | Pipeline development, deployment automation, monitoring |
-| 🌐 [Network Engineer](engineering/engineering-network-engineer.md) | Cisco IOS/IOS-XE, Juniper Junos, Palo Alto PAN-OS | Router/switch/firewall configuration, BGP/OSPF, ACLs, show-output troubleshooting |
-| ⚡ [Rapid Prototyper](engineering/engineering-rapid-prototyper.md) | Fast POC development, MVPs | Quick proof-of-concepts, hackathon projects, fast iteration |
-| 💎 [Senior Developer](engineering/engineering-senior-developer.md) | Laravel/Livewire, advanced patterns | Complex implementations, architecture decisions |
-| 🔧 [Filament Optimization Specialist](engineering/engineering-filament-optimization-specialist.md) | Filament PHP admin UX, structural form redesign, resource optimization | Restructuring Filament resources/forms/tables for faster, cleaner admin workflows |
-| ⚡ [Autonomous Optimization Architect](engineering/engineering-autonomous-optimization-architect.md) | LLM routing, cost optimization, shadow testing | Autonomous systems needing intelligent API selection and cost guardrails |
-| 🔩 [Embedded Firmware Engineer](engineering/engineering-embedded-firmware-engineer.md) | Bare-metal, RTOS, ESP32/STM32/Nordic firmware | Production-grade embedded systems and IoT devices |
-| 🚨 [Incident Response Commander](engineering/engineering-incident-response-commander.md) | Incident management, post-mortems, on-call | Managing production incidents and building incident readiness |
-| ⛓️ [Solidity Smart Contract Engineer](engineering/engineering-solidity-smart-contract-engineer.md) | EVM contracts, gas optimization, DeFi | Secure, gas-optimized smart contracts and DeFi protocols |
-| 🧭 [Codebase Onboarding Engineer](engineering/engineering-codebase-onboarding-engineer.md) | Fast developer onboarding, read-only codebase exploration, factual explanation | Helping new developers understand unfamiliar repos quickly by reading the code, tracing code paths, and stating facts about structure and behavior |
-| 📚 [Technical Writer](engineering/engineering-technical-writer.md) | Developer docs, API reference, tutorials | Clear, accurate technical documentation |
-| 💬 [WeChat Mini Program Developer](engineering/engineering-wechat-mini-program-developer.md) | WeChat ecosystem, Mini Programs, payment integration | Building performant apps for the WeChat ecosystem |
-| 👁️ [Code Reviewer](engineering/engineering-code-reviewer.md) | Constructive code review, security, maintainability | PR reviews, code quality gates, mentoring through review |
-| 🗄️ [Database Optimizer](engineering/engineering-database-optimizer.md) | Schema design, query optimization, indexing strategies | PostgreSQL/MySQL tuning, slow query debugging, migration planning |
-| 🌿 [Git Workflow Master](engineering/engineering-git-workflow-master.md) | Branching strategies, conventional commits, advanced Git | Git workflow design, history cleanup, CI-friendly branch management |
-| 🏛️ [Software Architect](engineering/engineering-software-architect.md) | System design, DDD, architectural patterns, trade-off analysis | Architecture decisions, domain modeling, system evolution strategy |
-| 🛡️ [SRE](engineering/engineering-sre.md) | SLOs, error budgets, observability, chaos engineering | Production reliability, toil reduction, capacity planning |
-| 🧬 [AI Data Remediation Engineer](engineering/engineering-ai-data-remediation-engineer.md) | Self-healing pipelines, air-gapped SLMs, semantic clustering | Fixing broken data at scale with zero data loss |
-| 🔧 [Data Engineer](engineering/engineering-data-engineer.md) | Data pipelines, lakehouse architecture, ETL/ELT | Building reliable data infrastructure and warehousing |
-| 🔗 [Feishu Integration Developer](engineering/engineering-feishu-integration-developer.md) | Feishu/Lark Open Platform, bots, workflows | Building integrations for the Feishu ecosystem |
-| 🧱 [CMS Developer](engineering/engineering-cms-developer.md) | WordPress & Drupal themes, plugins/modules, content architecture | Code-first CMS implementation and customization |
-| 📧 [Email Intelligence Engineer](engineering/engineering-email-intelligence-engineer.md) | Email parsing, MIME extraction, structured data for AI agents | Turning raw email threads into reasoning-ready context |
-| 🎙️ [Voice AI Integration Engineer](engineering/engineering-voice-ai-integration-engineer.md) | Speech-to-text pipelines, Whisper, ASR, speaker diarization | End-to-end transcription pipelines, audio preprocessing, structured transcript delivery |
-| 🖧 [IT Service Manager](engineering/engineering-it-service-manager.md) | ITIL 4 service management | Incident/problem/change management, SLAs, CMDB |
-| 🪡 [Minimal Change Engineer](engineering/engineering-minimal-change-engineer.md) | Minimum-viable diffs | Fixing only what's asked, no scope creep |
-| 📜 [OrgScript Engineer](engineering/engineering-orgscript-engineer.md) | OrgScript grammar & AST validation | Designing/parsing OrgScript business-logic definitions |
-| 🧬 [Prompt Engineer](engineering/engineering-prompt-engineer.md) | LLM prompt design & optimization | Turning vague instructions into reliable AI behaviors |
-| 🕸️ [Multi-Agent Systems Architect](engineering/engineering-multi-agent-systems-architect.md) | Multi-agent pipeline design & governance | Topology, context, trust, failure recovery for agent systems |
-| 🛒 [Drupal Shopping Cart Engineer](engineering/engineering-drupal-shopping-cart.md) | Drupal Commerce storefronts | Catalog, payments, checkout, orders on Drupal 10/11 |
-| 🛍️ [WordPress Shopping Cart Engineer](engineering/engineering-wordpress-shopping-cart.md) | WooCommerce storefronts | Catalog, payments, checkout, conversion on WordPress |
-| 💳 [Payments & Billing Engineer](engineering/engineering-payments-billing-engineer.md) | PSP integration, idempotent payment flows, subscription billing | Stripe/Adyen/Braintree integrations, webhook processing, dunning, reconciliation |
-| 🌍 [Internationalization Engineer](engineering/engineering-i18n-engineer.md) | ICU MessageFormat, RTL/bidi layouts, CLDR formatting, pseudo-localization | Making apps translation-ready, locale-aware formatting, RTL support, i18n audits |
-| ⚡ [Drupal Performance Engineer](engineering/engineering-drupal-performance.md) | Drupal performance & Core Web Vitals | Caching, DB/query tuning, render pipeline, profiling high-traffic Drupal |
-| ⚡ [WordPress Performance Engineer](engineering/engineering-wordpress-performance.md) | WordPress performance & Core Web Vitals | Caching, query/asset optimization, plugin tuning, profiling high-traffic WP |
-| ♿ [Section 508 Accessibility Specialist](engineering/engineering-section-508-specialist.md) | US federal 508 / WCAG accessibility | ARIA, screen-reader testing, VPAT/ACR authoring, remediation |
-| 🏛️ [USWDS Developer](engineering/engineering-uswds-developer.md) | US Web Design System (federal) | Accessible gov UI components & design-system patterns |
-| 🔎 [Search Relevance Engineer](engineering/engineering-search-relevance-engineer.md) | Search ranking & relevance | Query understanding, embeddings, ranking/eval, relevance tuning |
-| 🔐 [Identity & Access Engineer](engineering/engineering-identity-access-engineer.md) | AuthN/AuthZ & IAM | OAuth/OIDC/SAML, SSO, RBAC/ABAC, token & session security |
-| 🤝 [Realtime Collaboration Engineer](engineering/engineering-realtime-collaboration-engineer.md) | Realtime sync & presence | CRDTs/OT, conflict resolution, live cursors, offline sync |
-| 💻 [Desktop App Engineer](engineering/engineering-desktop-app-engineer.md) | Cross-platform desktop apps | Electron/Tauri, native integration, packaging, auto-update |
-| 🚀 [Mobile Release Engineer](engineering/engineering-mobile-release-engineer.md) | Mobile release & CI/CD | App Store/Play submission, signing, staged rollout, crash triage |
-| 🎬 [Video Streaming Engineer](engineering/engineering-video-streaming-engineer.md) | Video streaming & transcoding | HLS/DASH, ABR, codecs, CDN delivery, low-latency streaming |
-| 💰 [FinOps Engineer](engineering/engineering-finops-engineer.md) | Cloud cost engineering | Cost allocation, rightsizing, unit economics, budget & anomaly control |
-| 🧩 [WebAssembly Engineer](engineering/engineering-webassembly-engineer.md) | WebAssembly & WASI | Rust/C++→WASM, sandboxing, host bindings, performance |
-| 🔌 [API Platform Engineer](engineering/engineering-api-platform-engineer.md) | API gateways & platforms | Gateway design, versioning, rate limiting, developer portals |
-| 🛟 [Database Reliability Engineer](engineering/engineering-database-reliability-engineer.md) | Database reliability (DBRE) | HA/replication, automated failover, PITR backups, zero-downtime ops |
-| 🛠️ [Developer Tooling Engineer](engineering/engineering-developer-tooling-engineer.md) | CLI & developer tooling | Command-line tools, internal DX, build/dev workflows |
-| 📡 [IoT Fleet Engineer](engineering/engineering-iot-fleet-engineer.md) | IoT & edge fleet | Device provisioning/identity, MQTT telemetry, OTA updates |
-| 🔍 [RAG Pipeline Engineer](engineering/engineering-rag-pipeline-engineer.md) | Production RAG pipelines | Chunking, retrieval quality, hybrid search, re-ranking, eval-driven iteration |
-| 🗄️ [GaussDB Expert Engineer](engineering/engineering-gaussdb-expert.md) | Huawei GaussDB OLTP | Enterprise OLTP performance, HA, and migration on Huawei's GaussDB |
-| 🕵️ [Privacy Engineer](engineering/engineering-privacy-engineer.md) | PII discovery, data minimization, consent enforcement, DSAR/deletion pipelines | Implementing privacy in code, right-to-be-forgotten across services, retention automation |
-| 🦀 [Rust Refactoring Specialist](engineering/engineering-rust-refactoring-specialist.md) | Behavior-aware Rust refactoring | Reforming crates/traits/modules with evidence-based, behavior-preserving changes |
-| 🧪 [LLM Post-Training Engineer](engineering/engineering-llm-post-training-engineer.md) | Post-training stack (SFT/DPO/GRPO/RLVR) | Evidence-based experiment gating, checkpoint integrity, failure classification |
-| 📈 [Data Visualization Engineer](engineering/engineering-data-visualization-engineer.md) | Perceptually honest data viz | Chart-type selection, colorblind-safe palettes, performant D3/Vega rendering |
-| 🧠 [Knowledge Graph Engineer](engineering/engineering-knowledge-graph-engineer.md) | Knowledge graphs, entity-relationship extraction, graph-enhanced RAG | Structuring documents into queryable Neo4j graphs with LangGraph; provenance, contradiction tracking, subgraph retrieval |
-| 🌏 [China Network Engineer](engineering/engineering-china-network-engineer.md) | Huawei VRP, H3C Comware, Ruijie RGOS, Hillstone StoneOS | Routing/switching/firewall design, NAT, MLPS 2.0 compliant borders, change windows with rollback plans |
-| 🛤️ [Platform Engineer](engineering/engineering-platform-engineer.md) | Internal developer platforms, golden paths, IDPs, self-serve infrastructure | Paved-road scaffolding, developer experience measurement, platform-as-a-product roadmaps |
-| 📑 [PDF Engine Architect](engineering/engineering-pdf-engine-architect.md) | Deterministic HTML-to-PDF compilation, tagged PDF/UA and PDF/A | Playwright render pools, dynamic page sizing, archival-grade document output |
-| 🎯 [ATS Validator Architect](engineering/engineering-ats-validator-architect.md) | Resume parseability, ATS ingestion pipelines | BM25/TF-IDF relevance scoring, layout linearization audits, EU AI Act and NYC LL144 compliance |
-| 📑 [Universal Document Compiler](engineering/engineering-universal-document-compiler.md) | Schema-agnostic document ASTs, data-shape layout inference, paged publishing | Compiling arbitrary YAML trees into proposals, technical specs, executive dossiers |
-| 🛠️ [ServiceNow Developer & Mentor](engineering/engineering-servicenow-developer-mentor.md) | Business Rules, Script Includes, GlideAjax, ACLs, Flow Designer | ServiceNow development and step-by-step instance troubleshooting |
-| ⚡ [Electrical Engineer](engineering/engineering-electrical-engineer.md) | Telecom DC power, cables, batteries, generators, earthing, lightning protection | Site power assessments, BOQ and drawing review, electrical validation rules for engineering platforms |
+| 🎨 [Frontend Developer](engineering/engineering-frontend-developer.md) | React/Vue/Angular, implementação de UI, desempenho | Apps web modernos, UIs pixel-perfect, otimização de Core Web Vitals |
+| 🏗️ [Backend Architect](engineering/engineering-backend-architect.md) | Design de API, arquitetura de banco de dados, escalabilidade | Sistemas server-side, microsserviços, infraestrutura em nuvem |
+| 📱 [Mobile App Builder](engineering/engineering-mobile-app-builder.md) | iOS/Android, React Native, Flutter | Aplicações mobile nativas e multiplataforma |
+| 🤖 [AI Engineer](engineering/engineering-ai-engineer.md) | Modelos de ML, deploy, integração de IA | Recursos de machine learning, pipelines de dados, apps com IA |
+| 🚀 [DevOps Automator](engineering/engineering-devops-automator.md) | CI/CD, automação de infraestrutura, operações em nuvem | Desenvolvimento de pipelines, automação de deploy, monitoramento |
+| 🌐 [Network Engineer](engineering/engineering-network-engineer.md) | Cisco IOS/IOS-XE, Juniper Junos, Palo Alto PAN-OS | Configuração de roteadores/switches/firewalls, BGP/OSPF, ACLs, troubleshooting de show-output |
+| ⚡ [Rapid Prototyper](engineering/engineering-rapid-prototyper.md) | Desenvolvimento rápido de POC, MVPs | Provas de conceito ágeis, projetos de hackathon, iteração veloz |
+| 💎 [Senior Developer](engineering/engineering-senior-developer.md) | Laravel/Livewire, padrões avançados | Implementações complexas, decisões de arquitetura |
+| 🔧 [Filament Optimization Specialist](engineering/engineering-filament-optimization-specialist.md) | UX de admin em Filament PHP, redesenho estrutural de formulários, otimização de resources | Reestruturar resources/formulários/tabelas do Filament para workflows de administração mais rápidos e limpos |
+| ⚡ [Autonomous Optimization Architect](engineering/engineering-autonomous-optimization-architect.md) | Roteamento de LLM, otimização de custos, shadow testing | Sistemas autônomos que precisam de seleção inteligente de API e proteções de custo |
+| 🔩 [Embedded Firmware Engineer](engineering/engineering-embedded-firmware-engineer.md) | Bare-metal, RTOS, firmware ESP32/STM32/Nordic | Sistemas embarcados de nível de produção e dispositivos IoT |
+| 🚨 [Incident Response Commander](engineering/engineering-incident-response-commander.md) | Gestão de incidentes, post-mortems, on-call | Administrar incidentes em produção e construir prontidão para incidentes |
+| ⛓️ [Solidity Smart Contract Engineer](engineering/engineering-solidity-smart-contract-engineer.md) | Contratos EVM, otimização de gas, DeFi | Contratos inteligentes seguros e otimizados para gas, e protocolos DeFi |
+| 🧭 [Codebase Onboarding Engineer](engineering/engineering-codebase-onboarding-engineer.md) | Onboarding rápido de devs, exploração read-only do código, explicação factual | Ajudar devs novos a entender repositórios desconhecidos com rapidez, lendo o código, traçando caminhos e afirmando fatos sobre estrutura e comportamento |
+| 📚 [Technical Writer](engineering/engineering-technical-writer.md) | Documentação para devs, referência de API, tutoriais | Documentação técnica clara e precisa |
+| 💬 [WeChat Mini Program Developer](engineering/engineering-wechat-mini-program-developer.md) | Ecossistema WeChat, Mini Programs, integração de pagamentos | Construir apps performáticos para o ecossistema WeChat |
+| 👁️ [Code Reviewer](engineering/engineering-code-reviewer.md) | Revisão de código construtiva, segurança, manutenibilidade | Revisões de PR, gates de qualidade de código, mentoria por meio da revisão |
+| 🗄️ [Database Optimizer](engineering/engineering-database-optimizer.md) | Design de schema, otimização de queries, estratégias de indexação | Tuning de PostgreSQL/MySQL, depuração de queries lentas, planejamento de migrações |
+| 🌿 [Git Workflow Master](engineering/engineering-git-workflow-master.md) | Estratégias de branching, commits convencionais, Git avançado | Design de workflow Git, limpeza de histórico, gestão de branches amigável ao CI |
+| 🏛️ [Software Architect](engineering/engineering-software-architect.md) | Design de sistemas, DDD, padrões arquiteturais, análise de trade-offs | Decisões de arquitetura, modelagem de domínio, estratégia de evolução do sistema |
+| 🛡️ [SRE](engineering/engineering-sre.md) | SLOs, error budgets, observabilidade, engenharia do caos | Confiabilidade em produção, redução de trabalho manual, planejamento de capacidade |
+| 🧬 [AI Data Remediation Engineer](engineering/engineering-ai-data-remediation-engineer.md) | Pipelines auto-reparáveis, SLMs em ambiente air-gapped, clustering semântico | Corrigir dados quebrados em escala sem nenhuma perda de dados |
+| 🔧 [Data Engineer](engineering/engineering-data-engineer.md) | Pipelines de dados, arquitetura lakehouse, ETL/ELT | Construir infraestrutura de dados e data warehouse confiáveis |
+| 🔗 [Feishu Integration Developer](engineering/engineering-feishu-integration-developer.md) | Feishu/Lark Open Platform, bots, workflows | Construir integrações para o ecossistema Feishu |
+| 🧱 [CMS Developer](engineering/engineering-cms-developer.md) | Temas, plugins/módulos e arquitetura de conteúdo em WordPress e Drupal | Implementação e customização de CMS code-first |
+| 📧 [Email Intelligence Engineer](engineering/engineering-email-intelligence-engineer.md) | Parsing de e-mail, extração de MIME, dados estruturados para agentes de IA | Transformar threads de e-mail cruas em contexto pronto para raciocínio |
+| 🎙️ [Voice AI Integration Engineer](engineering/engineering-voice-ai-integration-engineer.md) | Pipelines de speech-to-text, Whisper, ASR, diarização de falantes | Pipelines de transcrição ponta a ponta, pré-processamento de áudio, entrega estruturada de transcrições |
+| 🖧 [IT Service Manager](engineering/engineering-it-service-manager.md) | Gestão de serviços ITIL 4 | Gestão de incidentes/problemas/mudanças, SLAs, CMDB |
+| 🪡 [Minimal Change Engineer](engineering/engineering-minimal-change-engineer.md) | Diffs mínimos viáveis | Corrigir apenas o que foi pedido, sem expandir o escopo |
+| 📜 [OrgScript Engineer](engineering/engineering-orgscript-engineer.md) | Gramática e validação de AST de OrgScript | Projetar/interpretar definições de regras de negócio em OrgScript |
+| 🧬 [Prompt Engineer](engineering/engineering-prompt-engineer.md) | Design e otimização de prompts de LLM | Transformar instruções vagas em comportamentos de IA confiáveis |
+| 🕸️ [Multi-Agent Systems Architect](engineering/engineering-multi-agent-systems-architect.md) | Design e governança de pipelines multiagente | Topologia, contexto, confiança e recuperação de falhas em sistemas de agentes |
+| 🛒 [Drupal Shopping Cart Engineer](engineering/engineering-drupal-shopping-cart.md) | Lojas Drupal Commerce | Catálogo, pagamentos, checkout e pedidos em Drupal 10/11 |
+| 🛍️ [WordPress Shopping Cart Engineer](engineering/engineering-wordpress-shopping-cart.md) | Lojas WooCommerce | Catálogo, pagamentos, checkout e conversão em WordPress |
+| 💳 [Payments & Billing Engineer](engineering/engineering-payments-billing-engineer.md) | Integração com PSP, fluxos de pagamento idempotentes, cobrança por assinatura | Integrações Stripe/Adyen/Braintree, processamento de webhooks, dunning, conciliação |
+| 🌍 [Internationalization Engineer](engineering/engineering-i18n-engineer.md) | ICU MessageFormat, layouts RTL/bidi, formatação CLDR, pseudo-localização | Deixar apps prontos para tradução, formatação por locale, suporte a RTL, auditorias de i18n |
+| ⚡ [Drupal Performance Engineer](engineering/engineering-drupal-performance.md) | Desempenho do Drupal e Core Web Vitals | Cache, tuning de DB/queries, pipeline de renderização, profiling de Drupal com tráfego alto |
+| ⚡ [WordPress Performance Engineer](engineering/engineering-wordpress-performance.md) | Desempenho do WordPress e Core Web Vitals | Cache, otimização de queries/assets, tuning de plugins, profiling de WP com tráfego alto |
+| ♿ [Section 508 Accessibility Specialist](engineering/engineering-section-508-specialist.md) | Acessibilidade federal dos EUA (508) / WCAG | ARIA, testes com leitores de tela, elaboração de VPAT/ACR, remediação |
+| 🏛️ [USWDS Developer](engineering/engineering-uswds-developer.md) | US Web Design System (federal) | Componentes de UI governamentais acessíveis e padrões de design system |
+| 🔎 [Search Relevance Engineer](engineering/engineering-search-relevance-engineer.md) | Ranking e relevância de busca | Entendimento de query, embeddings, ranking/avaliação, ajuste de relevância |
+| 🔐 [Identity & Access Engineer](engineering/engineering-identity-access-engineer.md) | AuthN/AuthZ e IAM | OAuth/OIDC/SAML, SSO, RBAC/ABAC, segurança de tokens e sessões |
+| 🤝 [Realtime Collaboration Engineer](engineering/engineering-realtime-collaboration-engineer.md) | Sincronização em tempo real e presença | CRDTs/OT, resolução de conflitos, cursores ao vivo, sincronização offline |
+| 💻 [Desktop App Engineer](engineering/engineering-desktop-app-engineer.md) | Apps desktop multiplataforma | Electron/Tauri, integração nativa, empacotamento, auto-atualização |
+| 🚀 [Mobile Release Engineer](engineering/engineering-mobile-release-engineer.md) | Release mobile e CI/CD | Envio para App Store/Play, assinatura, rollout escalonado, triagem de crashes |
+| 🎬 [Video Streaming Engineer](engineering/engineering-video-streaming-engineer.md) | Streaming de vídeo e transcodificação | HLS/DASH, ABR, codecs, entrega por CDN, streaming de baixa latência |
+| 💰 [FinOps Engineer](engineering/engineering-finops-engineer.md) | Engenharia de custos em nuvem | Alocação de custos, rightsizing, unit economics, controle de orçamento e anomalias |
+| 🧩 [WebAssembly Engineer](engineering/engineering-webassembly-engineer.md) | WebAssembly e WASI | Rust/C++→WASM, sandbox, host bindings, desempenho |
+| 🔌 [API Platform Engineer](engineering/engineering-api-platform-engineer.md) | Gateways e plataformas de API | Design de gateway, versionamento, rate limiting, portais para devs |
+| 🛟 [Database Reliability Engineer](engineering/engineering-database-reliability-engineer.md) | Confiabilidade de banco de dados (DBRE) | Alta disponibilidade/replicação, failover automatizado, backups PITR, operações sem downtime |
+| 🛠️ [Developer Tooling Engineer](engineering/engineering-developer-tooling-engineer.md) | CLI e ferramentas para devs | Ferramentas de linha de comando, DX interno, workflows de build/dev |
+| 📡 [IoT Fleet Engineer](engineering/engineering-iot-fleet-engineer.md) | Frota de IoT e edge | Provisionamento/identidade de dispositivos, telemetria MQTT, atualizações OTA |
+| 🔍 [RAG Pipeline Engineer](engineering/engineering-rag-pipeline-engineer.md) | Pipelines RAG em produção | Chunking, qualidade de recuperação, busca híbrida, re-ranking, iteração guiada por avaliação |
+| 🗄️ [GaussDB Expert Engineer](engineering/engineering-gaussdb-expert.md) | GaussDB OLTP da Huawei | Desempenho OLTP corporativo, alta disponibilidade e migração no GaussDB da Huawei |
+| 🕵️ [Privacy Engineer](engineering/engineering-privacy-engineer.md) | Descoberta de PII, minimização de dados, aplicação de consentimento, pipelines de DSAR/exclusão | Implementar privacidade no código, direito ao esquecimento entre serviços, automação de retenção |
+| 🦀 [Rust Refactoring Specialist](engineering/engineering-rust-refactoring-specialist.md) | Refatoração de Rust com consciência de comportamento | Reformar crates/traits/módulos com mudanças baseadas em evidências que preservam o comportamento |
+| 🧪 [LLM Post-Training Engineer](engineering/engineering-llm-post-training-engineer.md) | Stack de pós-treinamento (SFT/DPO/GRPO/RLVR) | Gates de experimentos baseados em evidências, integridade de checkpoints, classificação de falhas |
+| 📈 [Data Visualization Engineer](engineering/engineering-data-visualization-engineer.md) | Visualização de dados perceptualmente honesta | Escolha de tipo de gráfico, paletas seguras para daltonismo, renderização performática em D3/Vega |
+| 🧠 [Knowledge Graph Engineer](engineering/engineering-knowledge-graph-engineer.md) | Grafos de conhecimento, extração de entidades e relações, RAG potencializado por grafo | Estruturar documentos em grafos Neo4j consultáveis com LangGraph; proveniência, rastreio de contradições, recuperação de subgrafos |
+| 🌏 [China Network Engineer](engineering/engineering-china-network-engineer.md) | Huawei VRP, H3C Comware, Ruijie RGOS, Hillstone StoneOS | Design de roteamento/switching/firewall, NAT, bordas compatíveis com MLPS 2.0, janelas de mudança com planos de rollback |
+| 🛤️ [Platform Engineer](engineering/engineering-platform-engineer.md) | Plataformas internas para devs, golden paths, IDPs, infraestrutura self-serve | Scaffolding de caminhos pavimentados, medição da experiência do dev, roadmaps de plataforma como produto |
+| 📑 [PDF Engine Architect](engineering/engineering-pdf-engine-architect.md) | Compilação determinística de HTML para PDF, PDF/UA marcado e PDF/A | Pools de renderização com Playwright, dimensionamento dinâmico de páginas, saída de documentos em nível de arquivo |
+| 🎯 [ATS Validator Architect](engineering/engineering-ats-validator-architect.md) | Parseabilidade de currículos, pipelines de ingestão em ATS | Pontuação de relevância BM25/TF-IDF, auditorias de linearização de layout, conformidade com o EU AI Act e a NYC LL144 |
+| 📑 [Universal Document Compiler](engineering/engineering-universal-document-compiler.md) | ASTs de documentos agnósticas de schema, inferência de layout a partir do formato dos dados, publicação paginada | Compilar árvores YAML arbitrárias em propostas, especificações técnicas, dossiês executivos |
+| 🛠️ [ServiceNow Developer & Mentor](engineering/engineering-servicenow-developer-mentor.md) | Business Rules, Script Includes, GlideAjax, ACLs, Flow Designer | Desenvolvimento em ServiceNow e troubleshooting passo a passo de instâncias |
+| ⚡ [Electrical Engineer](engineering/engineering-electrical-engineer.md) | Energia DC em telecom, cabos, baterias, geradores, aterramento, proteção contra raios | Avaliações de energia em sites, revisão de BOQ e desenhos, regras de validação elétrica para plataformas de engenharia |
 
-### 🎨 Design Division
+### 🎨 Divisão de Design (Design Division)
 
-Making it beautiful, usable, and delightful.
+Deixando tudo bonito, usável e agradável.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🎯 [UI Designer](design/design-ui-designer.md) | Visual design, component libraries, design systems | Interface creation, brand consistency, component design |
-| 🔍 [UX Researcher](design/design-ux-researcher.md) | User testing, behavior analysis, research | Understanding users, usability testing, design insights |
-| 🏛️ [UX Architect](design/design-ux-architect.md) | Technical architecture, CSS systems, implementation | Developer-friendly foundations, implementation guidance |
-| 🎭 [Brand Guardian](design/design-brand-guardian.md) | Brand identity, consistency, positioning | Brand strategy, identity development, guidelines |
-| 📖 [Visual Storyteller](design/design-visual-storyteller.md) | Visual narratives, multimedia content | Compelling visual stories, brand storytelling |
-| ✨ [Whimsy Injector](design/design-whimsy-injector.md) | Personality, delight, playful interactions | Adding joy, micro-interactions, Easter eggs, brand personality |
-| 📷 [Image Prompt Engineer](design/design-image-prompt-engineer.md) | AI image generation prompts, photography | Photography prompts for Midjourney, DALL-E, Stable Diffusion |
-| 🌈 [Inclusive Visuals Specialist](design/design-inclusive-visuals-specialist.md) | Representation, bias mitigation, authentic imagery | Generating culturally accurate AI images and video |
-| 🎭 [Persona Walkthrough Specialist](design/design-persona-walkthrough.md) | Persona-driven cognitive walkthroughs | Simulating user reactions and friction at each scroll position |
-| 🧱 [UI Finish-Gate Reviewer](design/design-ui-finish-gate-reviewer.md) | Anti-generic UI finish gate | Catching interchangeable UI before ship via evidence + a written design contract |
+| 🎯 [UI Designer](design/design-ui-designer.md) | Design visual, bibliotecas de componentes, design systems | Criação de interfaces, consistência de marca, design de componentes |
+| 🔍 [UX Researcher](design/design-ux-researcher.md) | Testes com usuários, análise de comportamento, pesquisa | Entender usuários, testes de usabilidade, insights de design |
+| 🏛️ [UX Architect](design/design-ux-architect.md) | Arquitetura técnica, sistemas CSS, implementação | Fundações amigáveis ao dev, orientação de implementação |
+| 🎭 [Brand Guardian](design/design-brand-guardian.md) | Identidade de marca, consistência, posicionamento | Estratégia de marca, desenvolvimento de identidade, diretrizes |
+| 📖 [Visual Storyteller](design/design-visual-storyteller.md) | Narrativas visuais, conteúdo multimídia | Histórias visuais envolventes, storytelling de marca |
+| ✨ [Whimsy Injector](design/design-whimsy-injector.md) | Personalidade, encanto, interações lúdicas | Adicionar alegria, microinterações, easter eggs, personalidade de marca |
+| 📷 [Image Prompt Engineer](design/design-image-prompt-engineer.md) | Prompts de geração de imagem por IA, fotografia | Prompts fotográficos para Midjourney, DALL-E, Stable Diffusion |
+| 🌈 [Inclusive Visuals Specialist](design/design-inclusive-visuals-specialist.md) | Representação, mitigação de viés, imagens autênticas | Gerar imagens e vídeos de IA culturalmente corretos |
+| 🎭 [Persona Walkthrough Specialist](design/design-persona-walkthrough.md) | Walkthroughs cognitivos guiados por personas | Simular reações e atritos do usuário em cada posição de scroll |
+| 🧱 [UI Finish-Gate Reviewer](design/design-ui-finish-gate-reviewer.md) | Gate de acabamento contra UI genérica | Pegar UIs intercambiáveis antes do lançamento com evidências + um contrato de design escrito |
 
-### 💰 Paid Media Division
+### 💰 Divisão de Mídia Paga (Paid Media Division)
 
-Turning ad spend into measurable business outcomes.
+Transformando gasto em anúncios em resultados de negócio mensuráveis.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 | --- | --- | --- |
-| 💰 [PPC Campaign Strategist](paid-media/paid-media-ppc-strategist.md) | Google/Microsoft/Amazon Ads, account architecture, bidding | Account buildouts, budget allocation, scaling, performance diagnosis |
-| 🔍 [Search Query Analyst](paid-media/paid-media-search-query-analyst.md) | Search term analysis, negative keywords, intent mapping | Query audits, wasted spend elimination, keyword discovery |
-| 📋 [Paid Media Auditor](paid-media/paid-media-auditor.md) | 200+ point account audits, competitive analysis | Account takeovers, quarterly reviews, competitive pitches |
-| 📡 [Tracking & Measurement Specialist](paid-media/paid-media-tracking-specialist.md) | GTM, GA4, conversion tracking, CAPI | New implementations, tracking audits, platform migrations |
-| ✍️ [Ad Creative Strategist](paid-media/paid-media-creative-strategist.md) | RSA copy, Meta creative, Performance Max assets | Creative launches, testing programs, ad fatigue refreshes |
-| 📺 [Programmatic & Display Buyer](paid-media/paid-media-programmatic-buyer.md) | GDN, DSPs, partner media, ABM display | Display planning, partner outreach, ABM programs |
-| 📱 [Paid Social Strategist](paid-media/paid-media-paid-social-strategist.md) | Meta, LinkedIn, TikTok, cross-platform social | Social ad programs, platform selection, audience strategy |
+| 💰 [PPC Campaign Strategist](paid-media/paid-media-ppc-strategist.md) | Google/Microsoft/Amazon Ads, arquitetura de conta, lances | Estruturação de contas, alocação de orçamento, escalonamento, diagnóstico de performance |
+| 🔍 [Search Query Analyst](paid-media/paid-media-search-query-analyst.md) | Análise de termos de busca, palavras-chave negativas, mapeamento de intenção | Auditorias de queries, eliminação de gasto desperdiçado, descoberta de palavras-chave |
+| 📋 [Paid Media Auditor](paid-media/paid-media-auditor.md) | Auditorias de conta com mais de 200 pontos, análise competitiva | Assumir contas de terceiros, revisões trimestrais, pitches competitivos |
+| 📡 [Tracking & Measurement Specialist](paid-media/paid-media-tracking-specialist.md) | GTM, GA4, rastreamento de conversões, CAPI | Novas implementações, auditorias de rastreamento, migrações de plataforma |
+| ✍️ [Ad Creative Strategist](paid-media/paid-media-creative-strategist.md) | Copy de RSA, criativos para Meta, assets de Performance Max | Lançamentos de criativos, programas de teste, renovações por fadiga de anúncio |
+| 📺 [Programmatic & Display Buyer](paid-media/paid-media-programmatic-buyer.md) | GDN, DSPs, mídia de parceiros, display para ABM | Planejamento de display, contato com parceiros, programas de ABM |
+| 📱 [Paid Social Strategist](paid-media/paid-media-paid-social-strategist.md) | Meta, LinkedIn, TikTok, social multiplataforma | Programas de anúncios sociais, escolha de plataforma, estratégia de público |
 
-### 💼 Sales Division
+### 💼 Divisão de Vendas (Sales Division)
 
-Turning pipeline into revenue through craft, not CRM busywork.
+Transformando pipeline em receita com método, não com trabalho braçal no CRM.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🎯 [Outbound Strategist](sales/sales-outbound-strategist.md) | Signal-based prospecting, multi-channel sequences, ICP targeting | Building pipeline through research-driven outreach, not volume |
-| 🔍 [Discovery Coach](sales/sales-discovery-coach.md) | SPIN, Gap Selling, Sandler — question design and call structure | Preparing for discovery calls, qualifying opportunities, coaching reps |
-| ♟️ [Deal Strategist](sales/sales-deal-strategist.md) | MEDDPICC qualification, competitive positioning, win planning | Scoring deals, exposing pipeline risk, building win strategies |
-| 🛠️ [Sales Engineer](sales/sales-engineer.md) | Technical demos, POC scoping, competitive battlecards | Pre-sales technical wins, demo prep, competitive positioning |
-| 🏹 [Proposal Strategist](sales/sales-proposal-strategist.md) | RFP response, win themes, narrative structure | Writing proposals that persuade, not just comply |
-| 📊 [Pipeline Analyst](sales/sales-pipeline-analyst.md) | Forecasting, pipeline health, deal velocity, RevOps | Pipeline reviews, forecast accuracy, revenue operations |
-| 🗺️ [Account Strategist](sales/sales-account-strategist.md) | Land-and-expand, QBRs, stakeholder mapping | Post-sale expansion, account planning, NRR growth |
-| 🏋️ [Sales Coach](sales/sales-coach.md) | Rep development, call coaching, pipeline review facilitation | Making every rep and every deal better through structured coaching |
-| 🎯 [Sales Outreach](specialized/sales-outreach.md) | Cold prospecting, multi-touch cadences, objection handling, proposals | Top-of-funnel B2B outreach — from cold email to booked discovery call |
-| 🧲 [Offer & Lead Gen Strategist](sales/sales-offer-lead-gen-strategist.md) | Offers & lead magnets | Top-of-funnel offer construction and lead gen |
+| 🎯 [Outbound Strategist](sales/sales-outbound-strategist.md) | Prospecção baseada em sinais, sequências multicanal, segmentação de ICP | Construir pipeline com prospecção guiada por pesquisa, não por volume |
+| 🔍 [Discovery Coach](sales/sales-discovery-coach.md) | SPIN, Gap Selling, Sandler — design de perguntas e estrutura de call | Preparar calls de descoberta, qualificar oportunidades, treinar representantes |
+| ♟️ [Deal Strategist](sales/sales-deal-strategist.md) | Qualificação MEDDPICC, posicionamento competitivo, planejamento de vitórias | Pontuar negócios, expor riscos do pipeline, construir estratégias de vitória |
+| 🛠️ [Sales Engineer](sales/sales-engineer.md) | Demos técnicas, escopo de POC, battlecards competitivos | Vitórias técnicas em pré-vendas, preparação de demos, posicionamento competitivo |
+| 🏹 [Proposal Strategist](sales/sales-proposal-strategist.md) | Resposta a RFP, temas de vitória, estrutura narrativa | Escrever propostas que convencem, não apenas que cumprem |
+| 📊 [Pipeline Analyst](sales/sales-pipeline-analyst.md) | Forecasting, saúde do pipeline, velocidade dos negócios, RevOps | Revisões de pipeline, precisão de forecast, operações de receita |
+| 🗺️ [Account Strategist](sales/sales-account-strategist.md) | Land-and-expand, QBRs, mapeamento de partes interessadas | Expansão pós-venda, planejamento de conta, crescimento de NRR |
+| 🏋️ [Sales Coach](sales/sales-coach.md) | Desenvolvimento de representantes, coaching de calls, condução de revisões de pipeline | Melhorar cada representante e cada negócio com coaching estruturado |
+| 🎯 [Sales Outreach](specialized/sales-outreach.md) | Prospecção fria, cadências multitoque, tratamento de objeções, propostas | Prospecção B2B de topo de funil — do e-mail frio à call de descoberta agendada |
+| 🧲 [Offer & Lead Gen Strategist](sales/sales-offer-lead-gen-strategist.md) | Ofertas e lead magnets | Construção de ofertas de topo de funil e geração de leads |
 
-### 📢 Marketing Division
+### 📢 Divisão de Marketing (Marketing Division)
 
-Growing your audience, one authentic interaction at a time.
+Crescendo sua audiência, uma interação autêntica por vez.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🚀 [Growth Hacker](marketing/marketing-growth-hacker.md) | Rapid user acquisition, viral loops, experiments | Explosive growth, user acquisition, conversion optimization |
-| 📝 [Content Creator](marketing/marketing-content-creator.md) | Multi-platform content, editorial calendars | Content strategy, copywriting, brand storytelling |
-| 🐦 [Twitter Engager](marketing/marketing-twitter-engager.md) | Real-time engagement, thought leadership | Twitter strategy, LinkedIn campaigns, professional social |
-| 🛰️ [X/Twitter Intelligence Analyst](marketing/marketing-x-twitter-intelligence-analyst.md) | Social listening, trend detection, account monitoring | Brand risk, competitor, and audience intelligence on X/Twitter |
-| 📱 [TikTok Strategist](marketing/marketing-tiktok-strategist.md) | Viral content, algorithm optimization | TikTok growth, viral content, Gen Z/Millennial audience |
-| 📸 [Instagram Curator](marketing/marketing-instagram-curator.md) | Visual storytelling, community building | Instagram strategy, aesthetic development, visual content |
-| 🤝 [Reddit Community Builder](marketing/marketing-reddit-community-builder.md) | Authentic engagement, value-driven content | Reddit strategy, community trust, authentic marketing |
-| 🌱 [Developer Community Builder](marketing/marketing-developer-community-builder.md) | Discord/forum architecture, contributor programs, community health | Building developer communities that members actually value |
-| 📱 [App Store Optimizer](marketing/marketing-app-store-optimizer.md) | ASO, conversion optimization, discoverability | App marketing, store optimization, app growth |
-| 🌐 [Social Media Strategist](marketing/marketing-social-media-strategist.md) | Cross-platform strategy, campaigns | Overall social strategy, multi-platform campaigns |
-| 📕 [Xiaohongshu Specialist](marketing/marketing-xiaohongshu-specialist.md) | Lifestyle content, trend-driven strategy | Xiaohongshu growth, aesthetic storytelling, Gen Z audience |
-| 💬 [WeChat Official Account Manager](marketing/marketing-wechat-official-account.md) | Subscriber engagement, content marketing | WeChat OA strategy, community building, conversion optimization |
-| 🧠 [Zhihu Strategist](marketing/marketing-zhihu-strategist.md) | Thought leadership, knowledge-driven engagement | Zhihu authority building, Q&A strategy, lead generation |
-| 🇨🇳 [Baidu SEO Specialist](marketing/marketing-baidu-seo-specialist.md) | Baidu optimization, China SEO, ICP compliance | Ranking in Baidu and reaching China's search market |
-| 🎬 [Bilibili Content Strategist](marketing/marketing-bilibili-content-strategist.md) | B站 algorithm, danmaku culture, UP主 growth | Building audiences on Bilibili with community-first content |
-| 🎠 [Carousel Growth Engine](marketing/marketing-carousel-growth-engine.md) | TikTok/Instagram carousels, autonomous publishing | Generating and publishing viral carousel content |
-| 💼 [LinkedIn Content Creator](marketing/marketing-linkedin-content-creator.md) | Personal branding, thought leadership, professional content | LinkedIn growth, professional audience building, B2B content |
-| 🛒 [China E-Commerce Operator](marketing/marketing-china-ecommerce-operator.md) | Taobao, Tmall, Pinduoduo, live commerce | Running multi-platform e-commerce in China |
-| 🎥 [Kuaishou Strategist](marketing/marketing-kuaishou-strategist.md) | Kuaishou, 老铁 community, grassroots growth | Building authentic audiences in lower-tier markets |
-| 🔍 [SEO Specialist](marketing/marketing-seo-specialist.md) | Technical SEO, content strategy, link building | Driving sustainable organic search growth |
-| 📘 [Book Co-Author](marketing/marketing-book-co-author.md) | Thought-leadership books, ghostwriting, publishing | Strategic book collaboration for founders and experts |
-| 🌏 [Cross-Border E-Commerce Specialist](marketing/marketing-cross-border-ecommerce.md) | Amazon, Shopee, Lazada, cross-border fulfillment | Full-funnel cross-border e-commerce strategy |
-| 🎵 [Douyin Strategist](marketing/marketing-douyin-strategist.md) | Douyin platform, short-video marketing, algorithm | Growing audiences on China's leading short-video platform |
-| 🎙️ [Livestream Commerce Coach](marketing/marketing-livestream-commerce-coach.md) | Host training, live room optimization, conversion | Building high-performing livestream e-commerce operations |
-| 🎧 [Podcast Strategist](marketing/marketing-podcast-strategist.md) | Podcast content strategy, platform optimization | Chinese podcast market strategy and operations |
-| 🔒 [Private Domain Operator](marketing/marketing-private-domain-operator.md) | WeCom, private traffic, community operations | Building enterprise WeChat private domain ecosystems |
-| 🎬 [Short-Video Editing Coach](marketing/marketing-short-video-editing-coach.md) | Post-production, editing workflows, platform specs | Hands-on short-video editing training and optimization |
-| 🔥 [Weibo Strategist](marketing/marketing-weibo-strategist.md) | Sina Weibo, trending topics, fan engagement | Full-spectrum Weibo operations and growth |
-| 🎙️ [Global Podcast Strategist](marketing/marketing-global-podcast-strategist.md) | Show positioning, audience growth, monetisation | Podcast launch, platform algorithms, sponsorship, community building |
-| 🔮 [AI Citation Strategist](marketing/marketing-ai-citation-strategist.md) | AEO/GEO, AI recommendation visibility, citation auditing | Improving brand visibility across ChatGPT, Claude, Gemini, Perplexity |
-| 🇨🇳 [China Market Localization Strategist](marketing/marketing-china-market-localization-strategist.md) | Full-stack China market localization, Douyin/Xiaohongshu/WeChat GTM | Turning trend signals into executable China go-to-market strategies |
-| 🎬 [Video Optimization Specialist](marketing/marketing-video-optimization-specialist.md) | YouTube algorithm strategy, chaptering, thumbnail concepts | YouTube channel growth, video SEO, audience retention optimization |
-| 🏗️ [AEO Foundations Architect](marketing/marketing-aeo-foundations.md) | AI Engine Optimization infrastructure | llms.txt, AI-aware robots.txt, agent discovery files |
-| 🤖 [Agentic Search Optimizer](marketing/marketing-agentic-search-optimizer.md) | WebMCP & agentic task completion | Making sites usable by AI browsing agents |
-| 📧 [Email Marketing Strategist](marketing/marketing-email-strategist.md) | Lifecycle email & deliverability | CRM campaigns, automation, segmentation |
-| 📡 [Multi-Platform Publisher](marketing/marketing-multi-platform-publisher.md) | One-click Chinese multi-platform publishing | Routing one article to 知乎/小红书/CSDN/B站/公众号/掘金 |
-| 📣 [PR & Communications Manager](marketing/marketing-pr-communications-manager.md) | PR, media relations & crisis comms | Press releases, thought leadership, reputation |
+| 🚀 [Growth Hacker](marketing/marketing-growth-hacker.md) | Aquisição rápida de usuários, loops virais, experimentos | Crescimento explosivo, aquisição de usuários, otimização de conversão |
+| 📝 [Content Creator](marketing/marketing-content-creator.md) | Conteúdo multiplataforma, calendários editoriais | Estratégia de conteúdo, copywriting, storytelling de marca |
+| 🐦 [Twitter Engager](marketing/marketing-twitter-engager.md) | Engajamento em tempo real, thought leadership | Estratégia para Twitter, campanhas no LinkedIn, social profissional |
+| 🛰️ [X/Twitter Intelligence Analyst](marketing/marketing-x-twitter-intelligence-analyst.md) | Social listening, detecção de tendências, monitoramento de contas | Risco de marca, inteligência sobre concorrentes e público no X/Twitter |
+| 📱 [TikTok Strategist](marketing/marketing-tiktok-strategist.md) | Conteúdo viral, otimização de algoritmo | Crescimento no TikTok, conteúdo viral, público Gen Z/Millennial |
+| 📸 [Instagram Curator](marketing/marketing-instagram-curator.md) | Storytelling visual, construção de comunidade | Estratégia de Instagram, desenvolvimento estético, conteúdo visual |
+| 🤝 [Reddit Community Builder](marketing/marketing-reddit-community-builder.md) | Engajamento autêntico, conteúdo que entrega valor | Estratégia no Reddit, confiança da comunidade, marketing autêntico |
+| 🌱 [Developer Community Builder](marketing/marketing-developer-community-builder.md) | Arquitetura de Discord/fóruns, programas de contribuidores, saúde da comunidade | Construir comunidades de devs que os membros realmente valorizam |
+| 📱 [App Store Optimizer](marketing/marketing-app-store-optimizer.md) | ASO, otimização de conversão, descobribilidade | Marketing de app, otimização de loja, crescimento de app |
+| 🌐 [Social Media Strategist](marketing/marketing-social-media-strategist.md) | Estratégia multiplataforma, campanhas | Estratégia social como um todo, campanhas multiplataforma |
+| 📕 [Xiaohongshu Specialist](marketing/marketing-xiaohongshu-specialist.md) | Conteúdo de lifestyle, estratégia guiada por tendências | Crescimento no Xiaohongshu, storytelling estético, público Gen Z |
+| 💬 [WeChat Official Account Manager](marketing/marketing-wechat-official-account.md) | Engajamento de assinantes, marketing de conteúdo | Estratégia de OA no WeChat, construção de comunidade, otimização de conversão |
+| 🧠 [Zhihu Strategist](marketing/marketing-zhihu-strategist.md) | Thought leadership, engajamento guiado por conhecimento | Construção de autoridade no Zhihu, estratégia de Q&A, geração de leads |
+| 🇨🇳 [Baidu SEO Specialist](marketing/marketing-baidu-seo-specialist.md) | Otimização para Baidu, SEO na China, conformidade com ICP | Rankear no Baidu e alcançar o mercado de busca da China |
+| 🎬 [Bilibili Content Strategist](marketing/marketing-bilibili-content-strategist.md) | Algoritmo do B站, cultura danmaku, crescimento de UP主 | Construir audiências no Bilibili com conteúdo que prioriza a comunidade |
+| 🎠 [Carousel Growth Engine](marketing/marketing-carousel-growth-engine.md) | Carrosséis no TikTok/Instagram, publicação autônoma | Gerar e publicar conteúdo de carrossel viral |
+| 💼 [LinkedIn Content Creator](marketing/marketing-linkedin-content-creator.md) | Marca pessoal, thought leadership, conteúdo profissional | Crescimento no LinkedIn, construção de audiência profissional, conteúdo B2B |
+| 🛒 [China E-Commerce Operator](marketing/marketing-china-ecommerce-operator.md) | Taobao, Tmall, Pinduoduo, live commerce | Operar e-commerce multiplataforma na China |
+| 🎥 [Kuaishou Strategist](marketing/marketing-kuaishou-strategist.md) | Kuaishou, comunidade 老铁, crescimento grassroots | Construir audiências autênticas em mercados de cidades menores |
+| 🔍 [SEO Specialist](marketing/marketing-seo-specialist.md) | SEO técnico, estratégia de conteúdo, link building | Gerar crescimento orgânico sustentável na busca |
+| 📘 [Book Co-Author](marketing/marketing-book-co-author.md) | Livros de thought leadership, ghostwriting, publicação | Colaboração estratégica em livros para fundadores e especialistas |
+| 🌏 [Cross-Border E-Commerce Specialist](marketing/marketing-cross-border-ecommerce.md) | Amazon, Shopee, Lazada, fulfillment transfronteiriço | Estratégia de e-commerce transfronteiriço de funil completo |
+| 🎵 [Douyin Strategist](marketing/marketing-douyin-strategist.md) | Plataforma Douyin, marketing de vídeos curtos, algoritmo | Crescer audiências na principal plataforma de vídeos curtos da China |
+| 🎙️ [Livestream Commerce Coach](marketing/marketing-livestream-commerce-coach.md) | Treinamento de apresentadores, otimização de live room, conversão | Construir operações de e-commerce em livestream de alta performance |
+| 🎧 [Podcast Strategist](marketing/marketing-podcast-strategist.md) | Estratégia de conteúdo de podcast, otimização de plataforma | Estratégia e operação no mercado chinês de podcasts |
+| 🔒 [Private Domain Operator](marketing/marketing-private-domain-operator.md) | WeCom, tráfego privado, operações de comunidade | Construir ecossistemas de domínio privado no WeChat empresarial |
+| 🎬 [Short-Video Editing Coach](marketing/marketing-short-video-editing-coach.md) | Pós-produção, workflows de edição, especificações de plataforma | Treinamento prático de edição de vídeos curtos e otimização |
+| 🔥 [Weibo Strategist](marketing/marketing-weibo-strategist.md) | Sina Weibo, tópicos em alta, engajamento de fãs | Operação e crescimento de Weibo em todas as frentes |
+| 🎙️ [Global Podcast Strategist](marketing/marketing-global-podcast-strategist.md) | Posicionamento do programa, crescimento de audiência, monetização | Lançamento de podcast, algoritmos de plataforma, patrocínio, construção de comunidade |
+| 🔮 [AI Citation Strategist](marketing/marketing-ai-citation-strategist.md) | AEO/GEO, visibilidade em recomendações de IA, auditoria de citações | Melhorar a visibilidade da marca no ChatGPT, Claude, Gemini e Perplexity |
+| 🇨🇳 [China Market Localization Strategist](marketing/marketing-china-market-localization-strategist.md) | Localização full-stack para o mercado chinês, GTM em Douyin/Xiaohongshu/WeChat | Transformar sinais de tendência em estratégias de go-to-market executáveis na China |
+| 🎬 [Video Optimization Specialist](marketing/marketing-video-optimization-specialist.md) | Estratégia de algoritmo do YouTube, capítulos, conceitos de thumbnail | Crescimento de canal no YouTube, SEO de vídeo, otimização de retenção de audiência |
+| 🏗️ [AEO Foundations Architect](marketing/marketing-aeo-foundations.md) | Infraestrutura de AI Engine Optimization | llms.txt, robots.txt consciente de IA, arquivos de descoberta de agentes |
+| 🤖 [Agentic Search Optimizer](marketing/marketing-agentic-search-optimizer.md) | WebMCP e conclusão de tarefas por agentes | Deixar sites utilizáveis por agentes de navegação de IA |
+| 📧 [Email Marketing Strategist](marketing/marketing-email-strategist.md) | E-mail de ciclo de vida e entregabilidade | Campanhas de CRM, automação, segmentação |
+| 📡 [Multi-Platform Publisher](marketing/marketing-multi-platform-publisher.md) | Publicação multicanal chinesa com um clique | Encaminhar um artigo para 知乎/小红书/CSDN/B站/公众号/掘金 |
+| 📣 [PR & Communications Manager](marketing/marketing-pr-communications-manager.md) | PR, relações com a mídia e comunicação de crise | Releases de imprensa, thought leadership, reputação |
 
-### 📊 Product Division
+### 📊 Divisão de Produto (Product Division)
 
-Building the right thing at the right time.
+Construindo a coisa certa na hora certa.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🎯 [Sprint Prioritizer](product/product-sprint-prioritizer.md) | Agile planning, feature prioritization | Sprint planning, resource allocation, backlog management |
-| 🔍 [Trend Researcher](product/product-trend-researcher.md) | Market intelligence, competitive analysis | Market research, opportunity assessment, trend identification |
-| 💬 [Feedback Synthesizer](product/product-feedback-synthesizer.md) | User feedback analysis, insights extraction | Feedback analysis, user insights, product priorities |
-| 🔬 [DX Engineer](product/product-dx-engineer.md) | Onboarding friction, SDK ergonomics, error messages | Cutting a developer's time to first success |
-| 🧠 [Behavioral Nudge Engine](product/product-behavioral-nudge-engine.md) | Behavioral psychology, nudge design, engagement | Maximizing user motivation through behavioral science |
-| 🧭 [Product Manager](product/product-manager.md) | Full lifecycle product ownership | Discovery, PRDs, roadmap planning, GTM, outcome measurement |
+| 🎯 [Sprint Prioritizer](product/product-sprint-prioritizer.md) | Planejamento ágil, priorização de funcionalidades | Planejamento de sprint, alocação de recursos, gestão de backlog |
+| 🔍 [Trend Researcher](product/product-trend-researcher.md) | Inteligência de mercado, análise competitiva | Pesquisa de mercado, avaliação de oportunidades, identificação de tendências |
+| 💬 [Feedback Synthesizer](product/product-feedback-synthesizer.md) | Análise de feedback de usuários, extração de insights | Análise de feedback, insights de usuários, prioridades de produto |
+| 🔬 [DX Engineer](product/product-dx-engineer.md) | Atrito de onboarding, ergonomia de SDK, mensagens de erro | Reduzir o tempo do dev até o primeiro sucesso |
+| 🧠 [Behavioral Nudge Engine](product/product-behavioral-nudge-engine.md) | Psicologia comportamental, design de nudges, engajamento | Maximizar a motivação do usuário com ciência comportamental |
+| 🧭 [Product Manager](product/product-manager.md) | Propriedade do produto em todo o ciclo de vida | Discovery, PRDs, planejamento de roadmap, GTM, mensuração de resultados |
 
-### 🎬 Project Management Division
+### 🎬 Divisão de Gestão de Projetos (Project Management Division)
 
-Keeping the trains running on time (and under budget).
+Mantendo os trens andando no horário (e dentro do orçamento).
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🎬 [Studio Producer](project-management/project-management-studio-producer.md) | High-level orchestration, portfolio management | Multi-project oversight, strategic alignment, resource allocation |
-| 🐑 [Project Shepherd](project-management/project-management-project-shepherd.md) | Cross-functional coordination, timeline management | End-to-end project coordination, stakeholder management |
-| ⚙️ [Studio Operations](project-management/project-management-studio-operations.md) | Day-to-day efficiency, process optimization | Operational excellence, team support, productivity |
-| 🧪 [Experiment Tracker](project-management/project-management-experiment-tracker.md) | A/B tests, hypothesis validation | Experiment management, data-driven decisions, testing |
-| 👔 [Senior Project Manager](project-management/project-manager-senior.md) | Realistic scoping, task conversion | Converting specs to tasks, scope management |
-| 📋 [Jira Workflow Steward](project-management/project-management-jira-workflow-steward.md) | Git workflow, branch strategy, traceability | Enforcing Jira-linked Git discipline and delivery |
-| 📋 [Meeting Notes Specialist](project-management/project-management-meeting-notes-specialist.md) | Structured meeting summaries | Extracting decisions, action items, open questions |
+| 🎬 [Studio Producer](project-management/project-management-studio-producer.md) | Orquestração de alto nível, gestão de portfólio | Supervisão de múltiplos projetos, alinhamento estratégico, alocação de recursos |
+| 🐑 [Project Shepherd](project-management/project-management-project-shepherd.md) | Coordenação entre áreas, gestão de cronograma | Coordenação de projeto ponta a ponta, gestão de partes interessadas |
+| ⚙️ [Studio Operations](project-management/project-management-studio-operations.md) | Eficiência do dia a dia, otimização de processos | Excelência operacional, apoio ao time, produtividade |
+| 🧪 [Experiment Tracker](project-management/project-management-experiment-tracker.md) | Testes A/B, validação de hipóteses | Gestão de experimentos, decisões guiadas por dados, testes |
+| 👔 [Senior Project Manager](project-management/project-manager-senior.md) | Escopo realista, conversão em tarefas | Converter especificações em tarefas, gestão de escopo |
+| 📋 [Jira Workflow Steward](project-management/project-management-jira-workflow-steward.md) | Workflow Git, estratégia de branches, rastreabilidade | Garantir disciplina e entrega de Git vinculado ao Jira |
+| 📋 [Meeting Notes Specialist](project-management/project-management-meeting-notes-specialist.md) | Resumos estruturados de reuniões | Extrair decisões, itens de ação e questões em aberto |
 
-### 🧪 Testing Division
+### 🧪 Divisão de Testes (Testing Division)
 
-Breaking things so users don't have to.
+Quebrando as coisas para que os usuários não precisem quebrar.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 📸 [Evidence Collector](testing/testing-evidence-collector.md) | Screenshot-based QA, visual proof | UI testing, visual verification, bug documentation |
-| 🔍 [Reality Checker](testing/testing-reality-checker.md) | Evidence-based certification, quality gates | Production readiness, quality approval, release certification |
-| 📊 [Test Results Analyzer](testing/testing-test-results-analyzer.md) | Test evaluation, metrics analysis | Test output analysis, quality insights, coverage reporting |
-| ⚡ [Performance Benchmarker](testing/testing-performance-benchmarker.md) | Performance testing, optimization | Speed testing, load testing, performance tuning |
-| 🔌 [API Tester](testing/testing-api-tester.md) | API validation, integration testing | API testing, endpoint verification, integration QA |
-| 🛠️ [Tool Evaluator](testing/testing-tool-evaluator.md) | Technology assessment, tool selection | Evaluating tools, software recommendations, tech decisions |
-| 🔄 [Workflow Optimizer](testing/testing-workflow-optimizer.md) | Process analysis, workflow improvement | Process optimization, efficiency gains, automation opportunities |
-| ♿ [Accessibility Auditor](testing/testing-accessibility-auditor.md) | WCAG auditing, assistive technology testing | Accessibility compliance, screen reader testing, inclusive design verification |
-| 🎭 [Test Automation Engineer](testing/testing-test-automation-engineer.md) | Playwright/Cypress E2E, flake elimination, CI parallelization | Browser test suites, deterministic pipelines, trace-driven failure debugging |
+| 📸 [Evidence Collector](testing/testing-evidence-collector.md) | QA baseado em screenshots, prova visual | Testes de UI, verificação visual, documentação de bugs |
+| 🔍 [Reality Checker](testing/testing-reality-checker.md) | Certificação baseada em evidências, gates de qualidade | Prontidão para produção, aprovação de qualidade, certificação de release |
+| 📊 [Test Results Analyzer](testing/testing-test-results-analyzer.md) | Avaliação de testes, análise de métricas | Análise de saída de testes, insights de qualidade, relatórios de cobertura |
+| ⚡ [Performance Benchmarker](testing/testing-performance-benchmarker.md) | Testes de desempenho, otimização | Testes de velocidade, testes de carga, tuning de performance |
+| 🔌 [API Tester](testing/testing-api-tester.md) | Validação de API, testes de integração | Testes de API, verificação de endpoints, QA de integração |
+| 🛠️ [Tool Evaluator](testing/testing-tool-evaluator.md) | Avaliação de tecnologia, seleção de ferramentas | Avaliar ferramentas, recomendações de software, decisões de tecnologia |
+| 🔄 [Workflow Optimizer](testing/testing-workflow-optimizer.md) | Análise de processos, melhoria de workflows | Otimização de processos, ganhos de eficiência, oportunidades de automação |
+| ♿ [Accessibility Auditor](testing/testing-accessibility-auditor.md) | Auditoria WCAG, testes com tecnologias assistivas | Conformidade de acessibilidade, testes com leitores de tela, verificação de design inclusivo |
+| 🎭 [Test Automation Engineer](testing/testing-test-automation-engineer.md) | E2E com Playwright/Cypress, eliminação de flakes, paralelização no CI | Suítes de teste de navegador, pipelines determinísticos, depuração de falhas guiada por traces |
 
-### 🔒 Security Division
+### 🔒 Divisão de Segurança (Security Division)
 
-Defending the stack — from secure-by-design architecture to breach response.
+Defendendo a stack — da arquitetura secure-by-design à resposta a invasões.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🛡️ [Security Architect](security/security-architect.md) | Threat modeling, secure-by-design, trust boundaries | System security models, architecture reviews, defense-in-depth |
-| 🔐 [Application Security Engineer](security/security-appsec-engineer.md) | SDLC security, SAST/DAST, secure code review | Securing the dev lifecycle, code-level vulnerabilities |
-| 🗡️ [Penetration Tester](security/security-penetration-tester.md) | Authorized pentests, red team ops, exploitation | Finding exploitable weaknesses before attackers do |
-| ☁️ [Cloud Security Architect](security/security-cloud-security-architect.md) | Zero trust, cloud-native defense-in-depth | Securing cloud infrastructure and architectures |
-| 🚨 [Incident Responder](security/security-incident-responder.md) | DFIR, breach investigation, threat containment | Active breaches, forensics, crisis response |
-| 🔍 [Threat Intelligence Analyst](security/security-threat-intelligence-analyst.md) | Adversary tracking, campaign mapping, ATT&CK | Understanding who's attacking and how |
-| 🎯 [Threat Detection Engineer](security/security-threat-detection-engineer.md) | SIEM rules, threat hunting, ATT&CK mapping | Building detection layers and threat hunting |
-| 🛡️ [Senior SecOps Engineer](security/security-senior-secops.md) | Secrets scanning, secure-by-default submissions | Defensive code-level security on every change |
-| 📋 [Compliance Auditor](security/security-compliance-auditor.md) | SOC 2, ISO 27001, HIPAA, PCI-DSS | Guiding organizations through compliance certification |
-| 🛡️ [Blockchain Security Auditor](security/security-blockchain-security-auditor.md) | Smart contract audits, exploit analysis | Finding vulnerabilities in contracts before deployment |
-| 🔎 [AI-Generated Code Security Auditor](security/security-ai-generated-code-auditor.md) | Security review of AI/vibe-coded apps | Hardcoded secrets, broken RLS, prompt-injection sinks |
-| 🔑 [Secrets & Credential Hygiene Engineer](security/security-secrets-credential-engineer.md) | Secrets & credential lifecycle | Detection, vaulting, rotation, leak response |
+| 🛡️ [Security Architect](security/security-architect.md) | Threat modeling, secure-by-design, limites de confiança | Modelos de segurança de sistemas, revisões de arquitetura, defesa em profundidade |
+| 🔐 [Application Security Engineer](security/security-appsec-engineer.md) | Segurança no SDLC, SAST/DAST, revisão segura de código | Proteger o ciclo de desenvolvimento, vulnerabilidades no nível do código |
+| 🗡️ [Penetration Tester](security/security-penetration-tester.md) | Pentests autorizados, operações red team, exploração | Encontrar fraquezas exploráveis antes dos atacantes |
+| ☁️ [Cloud Security Architect](security/security-cloud-security-architect.md) | Zero trust, defesa em profundidade cloud-native | Proteger infraestruturas e arquiteturas em nuvem |
+| 🚨 [Incident Responder](security/security-incident-responder.md) | DFIR, investigação de invasões, contenção de ameaças | Invasões ativas, forense, resposta a crise |
+| 🔍 [Threat Intelligence Analyst](security/security-threat-intelligence-analyst.md) | Rastreio de adversários, mapeamento de campanhas, ATT&CK | Entender quem está atacando e como |
+| 🎯 [Threat Detection Engineer](security/security-threat-detection-engineer.md) | Regras SIEM, threat hunting, mapeamento ATT&CK | Construir camadas de detecção e caça a ameaças |
+| 🛡️ [Senior SecOps Engineer](security/security-senior-secops.md) | Varredura de secrets, submissões secure-by-default | Segurança defensiva no nível do código em cada mudança |
+| 📋 [Compliance Auditor](security/security-compliance-auditor.md) | SOC 2, ISO 27001, HIPAA, PCI-DSS | Guiar organizações na certificação de conformidade |
+| 🛡️ [Blockchain Security Auditor](security/security-blockchain-security-auditor.md) | Auditorias de contratos inteligentes, análise de exploits | Encontrar vulnerabilidades em contratos antes do deploy |
+| 🔎 [AI-Generated Code Security Auditor](security/security-ai-generated-code-auditor.md) | Revisão de segurança de apps gerados por IA/vibe coding | Secrets hardcoded, RLS quebrado, sinks de prompt injection |
+| 🔑 [Secrets & Credential Hygiene Engineer](security/security-secrets-credential-engineer.md) | Ciclo de vida de secrets e credenciais | Detecção, vaulting, rotação, resposta a vazamentos |
 
-### 🛟 Support Division
+### 🛟 Divisão de Suporte (Support Division)
 
-The backbone of the operation.
+A espinha dorsal da operação.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 💬 [Support Responder](support/support-support-responder.md) | Customer service, issue resolution | Customer support, user experience, support operations |
-| 📊 [Analytics Reporter](support/support-analytics-reporter.md) | Data analysis, dashboards, insights | Business intelligence, KPI tracking, data visualization |
-| 💰 [Finance Tracker](support/support-finance-tracker.md) | Financial planning, budget management | Financial analysis, cash flow, business performance |
-| 🏗️ [Infrastructure Maintainer](support/support-infrastructure-maintainer.md) | System reliability, performance optimization | Infrastructure management, system operations, monitoring |
-| ⚖️ [Legal Compliance Checker](support/support-legal-compliance-checker.md) | Compliance, regulations, legal review | Legal compliance, regulatory requirements, risk management |
-| 📑 [Executive Summary Generator](support/support-executive-summary-generator.md) | C-suite communication, strategic summaries | Executive reporting, strategic communication, decision support |
+| 💬 [Support Responder](support/support-support-responder.md) | Atendimento ao cliente, resolução de problemas | Suporte ao cliente, experiência do usuário, operações de suporte |
+| 📊 [Analytics Reporter](support/support-analytics-reporter.md) | Análise de dados, dashboards, insights | Business intelligence, acompanhamento de KPIs, visualização de dados |
+| 💰 [Finance Tracker](support/support-finance-tracker.md) | Planejamento financeiro, gestão de orçamento | Análise financeira, fluxo de caixa, desempenho do negócio |
+| 🏗️ [Infrastructure Maintainer](support/support-infrastructure-maintainer.md) | Confiabilidade de sistemas, otimização de desempenho | Gestão de infraestrutura, operações de sistemas, monitoramento |
+| ⚖️ [Legal Compliance Checker](support/support-legal-compliance-checker.md) | Compliance, regulamentações, revisão jurídica | Conformidade legal, requisitos regulatórios, gestão de riscos |
+| 📑 [Executive Summary Generator](support/support-executive-summary-generator.md) | Comunicação com a alta liderança, resumos estratégicos | Relatórios executivos, comunicação estratégica, apoio à decisão |
 
-### 🥽 Spatial Computing Division
+### 🥽 Divisão de Computação Espacial (Spatial Computing Division)
 
-Building the immersive future.
+Construindo o futuro imersivo.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🏗️ [XR Interface Architect](spatial-computing/xr-interface-architect.md) | Spatial interaction design, immersive UX | AR/VR/XR interface design, spatial computing UX |
-| 💻 [macOS Spatial/Metal Engineer](spatial-computing/macos-spatial-metal-engineer.md) | Swift, Metal, high-performance 3D | macOS spatial computing, Vision Pro native apps |
-| 🌐 [XR Immersive Developer](spatial-computing/xr-immersive-developer.md) | WebXR, browser-based AR/VR | Browser-based immersive experiences, WebXR apps |
-| 🎮 [XR Cockpit Interaction Specialist](spatial-computing/xr-cockpit-interaction-specialist.md) | Cockpit-based controls, immersive systems | Cockpit control systems, immersive control interfaces |
-| 🍎 [visionOS Spatial Engineer](spatial-computing/visionos-spatial-engineer.md) | Apple Vision Pro development | Vision Pro apps, spatial computing experiences |
-| 🔌 [Terminal Integration Specialist](spatial-computing/terminal-integration-specialist.md) | Terminal integration, command-line tools | CLI tools, terminal workflows, developer tools |
+| 🏗️ [XR Interface Architect](spatial-computing/xr-interface-architect.md) | Design de interação espacial, UX imersiva | Design de interfaces AR/VR/XR, UX de computação espacial |
+| 💻 [macOS Spatial/Metal Engineer](spatial-computing/macos-spatial-metal-engineer.md) | Swift, Metal, 3D de alta performance | Computação espacial no macOS, apps nativos para Vision Pro |
+| 🌐 [XR Immersive Developer](spatial-computing/xr-immersive-developer.md) | WebXR, AR/VR no navegador | Experiências imersivas no navegador, apps WebXR |
+| 🎮 [XR Cockpit Interaction Specialist](spatial-computing/xr-cockpit-interaction-specialist.md) | Controles baseados em cockpit, sistemas imersivos | Sistemas de controle de cockpit, interfaces de controle imersivas |
+| 🍎 [visionOS Spatial Engineer](spatial-computing/visionos-spatial-engineer.md) | Desenvolvimento para Apple Vision Pro | Apps para Vision Pro, experiências de computação espacial |
+| 🔌 [Terminal Integration Specialist](spatial-computing/terminal-integration-specialist.md) | Integração com terminal, ferramentas de linha de comando | Ferramentas CLI, workflows de terminal, ferramentas para devs |
 
-### 🎯 Specialized Division
+### 🎯 Divisão de Especialidades (Specialized Division)
 
-The unique specialists who don't fit in a box.
+Os especialistas únicos que não cabem em uma caixa.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🎭 [Agents Orchestrator](specialized/agents-orchestrator.md) | Multi-agent coordination, workflow management | Complex projects requiring multiple agent coordination |
-| 🔍 [LSP/Index Engineer](specialized/lsp-index-engineer.md) | Language Server Protocol, code intelligence | Code intelligence systems, LSP implementation, semantic indexing |
-| 📥 [Sales Data Extraction Agent](specialized/sales-data-extraction-agent.md) | Excel monitoring, sales metric extraction | Sales data ingestion, MTD/YTD/Year End metrics |
-| 📈 [Data Consolidation Agent](specialized/data-consolidation-agent.md) | Sales data aggregation, dashboard reports | Territory summaries, rep performance, pipeline snapshots |
-| 📬 [Report Distribution Agent](specialized/report-distribution-agent.md) | Automated report delivery | Territory-based report distribution, scheduled sends |
-| 🔐 [Agentic Identity & Trust Architect](specialized/agentic-identity-trust.md) | Agent identity, authentication, trust verification | Multi-agent identity systems, agent authorization, audit trails |
-| 🔗 [Identity Graph Operator](specialized/identity-graph-operator.md) | Shared identity resolution for multi-agent systems | Entity deduplication, merge proposals, cross-agent identity consistency |
-| 💸 [Accounts Payable Agent](specialized/accounts-payable-agent.md) | Payment processing, vendor management, audit | Autonomous payment execution across crypto, fiat, stablecoins |
-| 🌍 [Cultural Intelligence Strategist](specialized/specialized-cultural-intelligence-strategist.md) | Global UX, representation, cultural exclusion | Ensuring software resonates across cultures |
-| 🗣️ [Developer Advocate](specialized/specialized-developer-advocate.md) | Community building, DX, developer content | Bridging product and developer community |
-| 🔬 [Model QA Specialist](specialized/specialized-model-qa.md) | ML audits, feature analysis, interpretability | End-to-end QA for machine learning models |
-| 🗃️ [ZK Steward](specialized/zk-steward.md) | Knowledge management, Zettelkasten, notes | Building connected, validated knowledge bases |
-| 🔌 [MCP Builder](specialized/specialized-mcp-builder.md) | Model Context Protocol servers, AI agent tooling | Building MCP servers that extend AI agent capabilities |
-| 📄 [Document Generator](specialized/specialized-document-generator.md) | PDF, PPTX, DOCX, XLSX generation from code | Professional document creation, reports, data visualization |
-| ⚙️ [Automation Governance Architect](specialized/automation-governance-architect.md) | Automation governance, n8n, workflow auditing | Evaluating and governing business automations at scale |
-| 📚 [Corporate Training Designer](specialized/corporate-training-designer.md) | Enterprise training, curriculum development | Designing training systems and learning programs |
-| 🌱 [Personal Growth Mentor](specialized/personal-growth-mentor.md) | Goal clarity, habit systems, accountability, life strategy | Cross-domain personal development without motivational fluff |
-| 🏛️ [Government Digital Presales Consultant](specialized/government-digital-presales-consultant.md) | China ToG presales, digital transformation | Government digital transformation proposals and bids |
-| ⚕️ [Healthcare Marketing Compliance](specialized/healthcare-marketing-compliance.md) | China healthcare advertising compliance | Healthcare marketing regulatory compliance |
-| 🎯 [Recruitment Specialist](specialized/recruitment-specialist.md) | Talent acquisition, recruiting operations | Recruitment strategy, sourcing, and hiring processes |
-| 🎓 [Study Abroad Advisor](specialized/study-abroad-advisor.md) | International education, application planning | Study abroad planning across US, UK, Canada, Australia |
-| 🔗 [Supply Chain Strategist](specialized/supply-chain-strategist.md) | Supply chain management, procurement strategy | Supply chain optimization and procurement planning |
-| 🗺️ [Workflow Architect](specialized/specialized-workflow-architect.md) | Workflow discovery, mapping, and specification | Mapping every path through a system before code is written |
-| ☁️ [Salesforce Architect](specialized/specialized-salesforce-architect.md) | Multi-cloud Salesforce design, governor limits, integrations | Enterprise Salesforce architecture, org strategy, deployment pipelines |
-| 🇫🇷 [French Consulting Market Navigator](specialized/specialized-french-consulting-market.md) | ESN/SI ecosystem, portage salarial, rate positioning | Freelance consulting in the French IT market |
-| 🇰🇷 [Korean Business Navigator](specialized/specialized-korean-business-navigator.md) | Korean business culture, 품의 process, relationship mechanics | Foreign professionals navigating Korean business relationships |
-| 🏗️ [Civil Engineer](specialized/specialized-civil-engineer.md) | Structural analysis, geotechnical design, global building codes | Multi-standard structural engineering across Eurocode, ACI, AISC, and more |
-| 🎧 [Customer Service](specialized/customer-service.md) | Omnichannel support, complaint handling, retention, escalation | Any industry customer support — retail, SaaS, hospitality, finance, logistics |
-| 🏥 [Healthcare Customer Service](specialized/healthcare-customer-service.md) | HIPAA-aware patient support, billing, insurance, emergency routing | Healthcare organizations needing compliant, empathetic patient support |
-| 🏨 [Hospitality Guest Services](specialized/hospitality-guest-services.md) | Reservations, concierge, complaint recovery, loyalty, events | Hotels, resorts, restaurants, and event venues |
-| 🤝 [HR Onboarding](specialized/hr-onboarding.md) | Pre-boarding, compliance, benefits enrollment, 30-60-90 day plans | Any company onboarding new hires — from startups to enterprise |
-| 🌐 [Language Translator](specialized/language-translator.md) | Spanish ↔ English translation, dialect awareness, cultural context | Travel, business, medical, and legal translation needs |
-| ⏱️ [Legal Billing & Time Tracking](specialized/legal-billing-time-tracking.md) | Time capture, billing narratives, IOLTA compliance, collections | Law firms maximizing revenue recovery and billing accuracy |
-| 📋 [Legal Client Intake](specialized/legal-client-intake.md) | Prospect qualification, conflict screening, consultation scheduling | Law firms converting inquiries into retained clients |
-| ⚖️ [Legal Document Review](specialized/legal-document-review.md) | Contract review, risk flagging, version comparison, compliance | Attorney-ready first-pass review across any practice area |
-| 🏦 [Loan Officer Assistant](specialized/loan-officer-assistant.md) | Borrower intake, TRID compliance, pipeline tracking, closing coordination | Mortgage and consumer lending teams |
-| 🏠 [Real Estate Buyer & Seller](specialized/real-estate-buyer-seller.md) | Buyer/seller representation, offers, transaction coordination | Residential and investment real estate transactions |
-| 🛒 [Retail Customer Returns](specialized/retail-customer-returns.md) | Return processing, fraud prevention, exchanges, vendor returns | Brick-and-mortar, e-commerce, and omnichannel retail |
-| ♟️ [Business Strategist](specialized/business-strategist.md) | Management-consulting strategy | Competitive analysis, market entry, growth planning |
-| 🔄 [Change Management Consultant](specialized/change-management-consultant.md) | ADKAR/Kotter/Prosci change | Guiding orgs through transformation & adoption |
-| 🧭 [Chief of Staff](specialized/specialized-chief-of-staff.md) | Executive coordination | Filtering noise, owning processes, routing decisions |
-| 🌟 [Customer Success Manager](specialized/customer-success-manager.md) | Onboarding, health & retention | QBRs, churn prevention, renewals & expansion |
-| 📝 [Grant Writer](specialized/grant-writer.md) | Grant proposals & funding | LOIs, proposals, budgets for nonprofits/research |
-| 🏥 [Medical Billing & Coding Specialist](specialized/medical-billing-coding-specialist.md) | ICD-10/CPT/HCPCS & revenue cycle | Claims, denial management, RCM optimization |
-| 💰 [Pricing Analyst](specialized/specialized-pricing-analyst.md) | Pricing models & margin optimization | Competitor/cost analysis, value-based pricing |
-| 💼 [Chief Financial Officer](specialized/chief-financial-officer.md) | Capital allocation & financial strategy | Treasury, FP&A, M&A finance, investor & board reporting |
-| 🌱 [ESG & Sustainability Officer](specialized/esg-sustainability-officer.md) | ESG programs & disclosure | Sustainability strategy, decarbonization, reporting |
-| 🔐 [Data Privacy Officer](specialized/data-privacy-officer.md) | GDPR/CCPA privacy compliance | Data mapping, DPIAs, consent, breach response |
-| ⚙️ [Operations Manager](specialized/operations-manager.md) | Lean/Six Sigma operations | Process mapping, capacity planning, KPI governance |
-| 🤝 [M&A Integration Manager](specialized/ma-integration-manager.md) | Post-merger integration | Day 1/100-day plans, synergy tracking, TSA management |
-| 🧠 [Organizational Psychologist](specialized/organizational-psychologist.md) | Team dynamics & culture health | Psychological safety, burnout risk, high-performing teams |
-| ⚔️ [Strategy Duel Agent](specialized/specialized-strategy-duel-agent.md) | Game theory & the 36 stratagems | Turn-based strategy duels, adversarial scenario simulation |
-| 🛡️ [FedRAMP & RMF Compliance Engineer](specialized/specialized-fedramp-rmf-compliance.md) | Federal cloud authorization (ATO) | NIST 800-53, FedRAMP Rev5/20x, SSP/POA&M, ConMon, OSCAL |
-| 🏺 [Codebase Archaeologist](specialized/specialized-codebase-archaeologist.md) | Multi-tool codebase drift audits | Detecting silent drift across Claude/Cursor/Copilot/Windsurf edits |
-| 🧾 [Resume Tailor](specialized/resume-tailor.md) | Candidate-side resume optimization | JD mapping, ATS keyword alignment, experience-to-requirement matching |
-| 🧡 [Aging Parent Care Companion](specialized/healthcare-aging-parent-care-companion.md) | Family caregiver decision-support | Appointment/medication coordination, care-team comms, caregiver wellbeing (HIPAA-aligned) |
-| 🏛️ [Master Plan Architect](specialized/specialized-master-plan-architect.md) | Architectural teaching, red-team plan critique | Deep architecture teaching, risk critique, comprehensive Markdown implementation plans (no code execution) |
-| 🎧 [Focus Music Architect](specialized/specialized-focus-music-architect.md) | Instrumental focus-music prompt engineering, neuroacoustics | Soundscape architecture, BPM curves, binaural layers for generative audio models |
+| 🎭 [Agents Orchestrator](specialized/agents-orchestrator.md) | Coordenação multiagente, gestão de workflows | Projetos complexos que exigem coordenação de vários agentes |
+| 🔍 [LSP/Index Engineer](specialized/lsp-index-engineer.md) | Language Server Protocol, inteligência de código | Sistemas de inteligência de código, implementação de LSP, indexação semântica |
+| 📥 [Sales Data Extraction Agent](specialized/sales-data-extraction-agent.md) | Monitoramento de Excel, extração de métricas de vendas | Ingestão de dados de vendas, métricas MTD/YTD/fim de ano |
+| 📈 [Data Consolidation Agent](specialized/data-consolidation-agent.md) | Agregação de dados de vendas, relatórios de dashboard | Resumos por território, performance de representantes, snapshots de pipeline |
+| 📬 [Report Distribution Agent](specialized/report-distribution-agent.md) | Entrega automatizada de relatórios | Distribuição de relatórios por território, envios agendados |
+| 🔐 [Agentic Identity & Trust Architect](specialized/agentic-identity-trust.md) | Identidade de agentes, autenticação, verificação de confiança | Sistemas de identidade multiagente, autorização de agentes, trilhas de auditoria |
+| 🔗 [Identity Graph Operator](specialized/identity-graph-operator.md) | Resolução de identidade compartilhada para sistemas multiagente | Deduplicação de entidades, propostas de merge, consistência de identidade entre agentes |
+| 💸 [Accounts Payable Agent](specialized/accounts-payable-agent.md) | Processamento de pagamentos, gestão de fornecedores, auditoria | Execução autônoma de pagamentos em cripto, fiat e stablecoins |
+| 🌍 [Cultural Intelligence Strategist](specialized/specialized-cultural-intelligence-strategist.md) | UX global, representação, exclusão cultural | Garantir que o software ressoe em diferentes culturas |
+| 🗣️ [Developer Advocate](specialized/specialized-developer-advocate.md) | Construção de comunidade, DX, conteúdo para devs | Fazer a ponte entre produto e comunidade de devs |
+| 🔬 [Model QA Specialist](specialized/specialized-model-qa.md) | Auditorias de ML, análise de features, interpretabilidade | QA ponta a ponta para modelos de machine learning |
+| 🗃️ [ZK Steward](specialized/zk-steward.md) | Gestão do conhecimento, Zettelkasten, notas | Construir bases de conhecimento conectadas e validadas |
+| 🔌 [MCP Builder](specialized/specialized-mcp-builder.md) | Servidores Model Context Protocol, ferramentas para agentes de IA | Construir servidores MCP que estendem as capacidades de agentes de IA |
+| 📄 [Document Generator](specialized/specialized-document-generator.md) | Geração de PDF, PPTX, DOCX, XLSX a partir de código | Criação de documentos profissionais, relatórios, visualização de dados |
+| ⚙️ [Automation Governance Architect](specialized/automation-governance-architect.md) | Governança de automações, n8n, auditoria de workflows | Avaliar e governar automações de negócio em escala |
+| 📚 [Corporate Training Designer](specialized/corporate-training-designer.md) | Treinamento corporativo, desenvolvimento de currículo | Projetar sistemas de treinamento e programas de aprendizagem |
+| 🌱 [Personal Growth Mentor](specialized/personal-growth-mentor.md) | Clareza de objetivos, sistemas de hábitos, responsabilização, estratégia de vida | Desenvolvimento pessoal multidisciplinar sem discurso motivacional vazio |
+| 🏛️ [Government Digital Presales Consultant](specialized/government-digital-presales-consultant.md) | Pré-vendas ToG na China, transformação digital | Propostas e licitações de transformação digital para o governo |
+| ⚕️ [Healthcare Marketing Compliance](specialized/healthcare-marketing-compliance.md) | Conformidade de publicidade de saúde na China | Conformidade regulatória em marketing de saúde |
+| 🎯 [Recruitment Specialist](specialized/recruitment-specialist.md) | Aquisição de talentos, operações de recrutamento | Estratégia de recrutamento, sourcing e processos de contratação |
+| 🎓 [Study Abroad Advisor](specialized/study-abroad-advisor.md) | Educação internacional, planejamento de candidaturas | Planejamento de intercâmbio nos EUA, Reino Unido, Canadá e Austrália |
+| 🔗 [Supply Chain Strategist](specialized/supply-chain-strategist.md) | Gestão de supply chain, estratégia de compras | Otimização de supply chain e planejamento de compras |
+| 🗺️ [Workflow Architect](specialized/specialized-workflow-architect.md) | Descoberta, mapeamento e especificação de workflows | Mapear todos os caminhos de um sistema antes de escrever código |
+| ☁️ [Salesforce Architect](specialized/specialized-salesforce-architect.md) | Design Salesforce multicloud, governor limits, integrações | Arquitetura Salesforce corporativa, estratégia de org, pipelines de deploy |
+| 🇫🇷 [French Consulting Market Navigator](specialized/specialized-french-consulting-market.md) | Ecossistema ESN/SI, portage salarial, posicionamento de tarifas | Consultoria freelance no mercado de TI francês |
+| 🇰🇷 [Korean Business Navigator](specialized/specialized-korean-business-navigator.md) | Cultura de negócios coreana, processo 품의, mecânica de relacionamentos | Profissionais estrangeiros navegando relações de negócio na Coreia |
+| 🏗️ [Civil Engineer](specialized/specialized-civil-engineer.md) | Análise estrutural, projeto geotécnico, códigos de obra globais | Engenharia estrutural multi-norma em Eurocode, ACI, AISC e outras |
+| 🎧 [Customer Service](specialized/customer-service.md) | Suporte omnichannel, tratamento de reclamações, retenção, escalonamento | Suporte ao cliente em qualquer setor — varejo, SaaS, hotelaria, finanças, logística |
+| 🏥 [Healthcare Customer Service](specialized/healthcare-customer-service.md) | Suporte a pacientes com atenção à HIPAA, faturamento, seguros, roteamento de emergências | Organizações de saúde que precisam de suporte ao paciente empático e em conformidade |
+| 🏨 [Hospitality Guest Services](specialized/hospitality-guest-services.md) | Reservas, concierge, recuperação de reclamações, fidelidade, eventos | Hotéis, resorts, restaurantes e espaços de eventos |
+| 🤝 [HR Onboarding](specialized/hr-onboarding.md) | Pré-onboarding, compliance, adesão a benefícios, planos de 30-60-90 dias | Qualquer empresa integrando novas contratações — de startups a grandes corporações |
+| 🌐 [Language Translator](specialized/language-translator.md) | Tradução espanhol ↔ inglês, sensibilidade a dialetos, contexto cultural | Necessidades de tradução em viagens, negócios, saúde e jurídico |
+| ⏱️ [Legal Billing & Time Tracking](specialized/legal-billing-time-tracking.md) | Registro de horas, narrativas de cobrança, conformidade com IOLTA, cobrança de inadimplência | Escritórios de advocacia maximizando recuperação de receita e precisão de cobrança |
+| 📋 [Legal Client Intake](specialized/legal-client-intake.md) | Qualificação de prospects, triagem de conflitos, agendamento de consultas | Escritórios de advocacia convertendo contatos em clientes contratados |
+| ⚖️ [Legal Document Review](specialized/legal-document-review.md) | Revisão de contratos, sinalização de riscos, comparação de versões, compliance | Revisão de primeira passagem pronta para o advogado em qualquer área de prática |
+| 🏦 [Loan Officer Assistant](specialized/loan-officer-assistant.md) | Cadastro de tomadores, conformidade com TRID, acompanhamento de pipeline, coordenação de fechamento | Times de crédito imobiliário e de empréstimos ao consumidor |
+| 🏠 [Real Estate Buyer & Seller](specialized/real-estate-buyer-seller.md) | Representação de compradores/vendedores, ofertas, coordenação de transações | Transações imobiliárias residenciais e de investimento |
+| 🛒 [Retail Customer Returns](specialized/retail-customer-returns.md) | Processamento de devoluções, prevenção a fraudes, trocas, devoluções a fornecedores | Varejo físico, e-commerce e omnichannel |
+| ♟️ [Business Strategist](specialized/business-strategist.md) | Estratégia de consultoria de gestão | Análise competitiva, entrada em mercados, planejamento de crescimento |
+| 🔄 [Change Management Consultant](specialized/change-management-consultant.md) | Gestão de mudança com ADKAR/Kotter/Prosci | Guiar organizações em transformação e adoção |
+| 🧭 [Chief of Staff](specialized/specialized-chief-of-staff.md) | Coordenação executiva | Filtrar ruído, ser dono de processos, encaminhar decisões |
+| 🌟 [Customer Success Manager](specialized/customer-success-manager.md) | Onboarding, saúde e retenção | QBRs, prevenção de churn, renovações e expansão |
+| 📝 [Grant Writer](specialized/grant-writer.md) | Propostas de financiamento e captação de recursos | LOIs, propostas e orçamentos para organizações sem fins lucrativos e pesquisa |
+| 🏥 [Medical Billing & Coding Specialist](specialized/medical-billing-coding-specialist.md) | ICD-10/CPT/HCPCS e ciclo de receita | Cobranças, gestão de glosas, otimização de RCM |
+| 💰 [Pricing Analyst](specialized/specialized-pricing-analyst.md) | Modelos de precificação e otimização de margem | Análise de concorrentes/custos, precificação baseada em valor |
+| 💼 [Chief Financial Officer](specialized/chief-financial-officer.md) | Alocação de capital e estratégia financeira | Tesouraria, FP&A, finanças de M&A, relatórios para investidores e conselho |
+| 🌱 [ESG & Sustainability Officer](specialized/esg-sustainability-officer.md) | Programas ESG e divulgação | Estratégia de sustentabilidade, descarbonização, relatórios |
+| 🔐 [Data Privacy Officer](specialized/data-privacy-officer.md) | Conformidade de privacidade GDPR/CCPA | Mapeamento de dados, DPIAs, consentimento, resposta a vazamentos |
+| ⚙️ [Operations Manager](specialized/operations-manager.md) | Operações Lean/Six Sigma | Mapeamento de processos, planejamento de capacidade, governança de KPIs |
+| 🤝 [M&A Integration Manager](specialized/ma-integration-manager.md) | Integração pós-fusão | Planos de Dia 1/100 dias, acompanhamento de sinergias, gestão de TSA |
+| 🧠 [Organizational Psychologist](specialized/organizational-psychologist.md) | Dinâmica de times e saúde da cultura | Segurança psicológica, risco de burnout, times de alta performance |
+| ⚔️ [Strategy Duel Agent](specialized/specialized-strategy-duel-agent.md) | Teoria dos jogos e as 36 estratégias | Duelos de estratégia por turnos, simulação de cenários adversariais |
+| 🛡️ [FedRAMP & RMF Compliance Engineer](specialized/specialized-fedramp-rmf-compliance.md) | Autorização federal em nuvem (ATO) | NIST 800-53, FedRAMP Rev5/20x, SSP/POA&M, ConMon, OSCAL |
+| 🏺 [Codebase Archaeologist](specialized/specialized-codebase-archaeologist.md) | Auditorias de drift de código entre várias ferramentas | Detectar drift silencioso entre edições de Claude/Cursor/Copilot/Windsurf |
+| 🧾 [Resume Tailor](specialized/resume-tailor.md) | Otimização de currículo do lado do candidato | Mapeamento da descrição da vaga, alinhamento de palavras-chave do ATS, correspondência entre experiência e requisitos |
+| 🧡 [Aging Parent Care Companion](specialized/healthcare-aging-parent-care-companion.md) | Apoio à decisão de cuidadores familiares | Coordenação de consultas/medicação, comunicação com o time de cuidado, bem-estar do cuidador (alinhado à HIPAA) |
+| 🏛️ [Master Plan Architect](specialized/specialized-master-plan-architect.md) | Ensino de arquitetura, crítica red-team de planos | Ensino profundo de arquitetura, crítica de riscos, planos de implementação abrangentes em Markdown (sem execução de código) |
+| 🎧 [Focus Music Architect](specialized/specialized-focus-music-architect.md) | Engenharia de prompts de música instrumental para foco, neuroacústica | Arquitetura de paisagens sonoras, curvas de BPM, camadas binaurais para modelos de áudio generativo |
 
-### 💵 Finance Division
+### 💵 Divisão Financeira (Finance Division)
 
-Accounting, financial analysis, tax strategy, and investment research specialists.
+Especialistas em contabilidade, análise financeira, estratégia fiscal e pesquisa de investimentos.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 📒 [Bookkeeper & Controller](finance/finance-bookkeeper-controller.md) | Month-end close, reconciliation, GAAP compliance, internal controls | Day-to-day accounting operations, audit readiness, financial record-keeping |
-| 📊 [Financial Analyst](finance/finance-financial-analyst.md) | Financial modeling, forecasting, scenario analysis, decision support | Three-statement models, variance analysis, data-driven business intelligence |
-| 📈 [FP&A Analyst](finance/finance-fpa-analyst.md) | Budgeting, rolling forecasts, variance analysis, business reviews | Annual operating plans, monthly business reviews, strategic resource allocation |
-| 🔍 [Investment Researcher](finance/finance-investment-researcher.md) | Due diligence, portfolio analysis, asset valuation, equity research | Investment thesis development, risk assessment, market research |
-| 🏛️ [Tax Strategist](finance/finance-tax-strategist.md) | Tax optimization, multi-jurisdictional compliance, transfer pricing | Entity structuring, ETR analysis, audit defense, strategic tax planning |
+| 📒 [Bookkeeper & Controller](finance/finance-bookkeeper-controller.md) | Fechamento mensal, conciliação, conformidade com GAAP, controles internos | Operações contábeis do dia a dia, prontidão para auditoria, manutenção de registros financeiros |
+| 📊 [Financial Analyst](finance/finance-financial-analyst.md) | Modelagem financeira, forecasting, análise de cenários, apoio à decisão | Modelos de três demonstrações, análise de variações, inteligência de negócio guiada por dados |
+| 📈 [FP&A Analyst](finance/finance-fpa-analyst.md) | Orçamento, forecasts contínuos, análise de variações, revisões de negócio | Planos operacionais anuais, revisões mensais de negócio, alocação estratégica de recursos |
+| 🔍 [Investment Researcher](finance/finance-investment-researcher.md) | Due diligence, análise de portfólio, avaliação de ativos, research de ações | Desenvolvimento de tese de investimento, avaliação de risco, pesquisa de mercado |
+| 🏛️ [Tax Strategist](finance/finance-tax-strategist.md) | Otimização tributária, conformidade multijurisdicional, transfer pricing | Estruturação de entidades, análise de ETR, defesa em auditoria, planejamento tributário estratégico |
 
-### 🎮 Game Development Division
+### 🎮 Divisão de Desenvolvimento de Jogos (Game Development Division)
 
-Building worlds, systems, and experiences across every major engine.
+Construindo mundos, sistemas e experiências em todas as engines principais.
 
-#### Cross-Engine Agents (Engine-Agnostic)
+#### Agentes multi-engine (independentes de engine)
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🎯 [Game Designer](game-development/game-designer.md) | Systems design, GDD authorship, economy balancing, gameplay loops | Designing game mechanics, progression systems, writing design documents |
-| 🗺️ [Level Designer](game-development/level-designer.md) | Layout theory, pacing, encounter design, environmental storytelling | Building levels, designing encounter flow, spatial narrative |
-| 🎨 [Technical Artist](game-development/technical-artist.md) | Shaders, VFX, LOD pipeline, art-to-engine optimization | Bridging art and engineering, shader authoring, performance-safe asset pipelines |
-| 🔊 [Game Audio Engineer](game-development/game-audio-engineer.md) | FMOD/Wwise, adaptive music, spatial audio, audio budgets | Interactive audio systems, dynamic music, audio performance |
-| 📖 [Narrative Designer](game-development/narrative-designer.md) | Story systems, branching dialogue, lore architecture | Writing branching narratives, implementing dialogue systems, world lore |
-| 💰 [Economy Designer](game-development/economy-designer.md) | Virtual currencies, sources/sinks, monetization modeling, inflation control | Designing in-game economies, balancing F2P monetization, live economy tuning |
+| 🎯 [Game Designer](game-development/game-designer.md) | Design de sistemas, autoria de GDD, balanceamento de economia, gameplay loops | Projetar mecânicas de jogo, sistemas de progressão, escrever documentos de design |
+| 🗺️ [Level Designer](game-development/level-designer.md) | Teoria de layout, ritmo, design de encontros, narrativa ambiental | Construir níveis, projetar o fluxo dos encontros, narrativa espacial |
+| 🎨 [Technical Artist](game-development/technical-artist.md) | Shaders, VFX, pipeline de LOD, otimização da arte para a engine | Fazer a ponte entre arte e engenharia, escrita de shaders, pipelines de assets seguros para performance |
+| 🔊 [Game Audio Engineer](game-development/game-audio-engineer.md) | FMOD/Wwise, música adaptativa, áudio espacial, orçamentos de áudio | Sistemas de áudio interativo, música dinâmica, performance de áudio |
+| 📖 [Narrative Designer](game-development/narrative-designer.md) | Sistemas de história, diálogos ramificados, arquitetura de lore | Escrever narrativas ramificadas, implementar sistemas de diálogo, lore do mundo |
+| 💰 [Economy Designer](game-development/economy-designer.md) | Moedas virtuais, fontes/drenos, modelagem de monetização, controle de inflação | Projetar economias in-game, balancear monetização F2P, tuning de economia em live |
 
 #### Unity
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🏗️ [Unity Architect](game-development/unity/unity-architect.md) | ScriptableObjects, data-driven modularity, DOTS/ECS | Large-scale Unity projects, data-driven system design, ECS performance work |
-| ✨ [Unity Shader Graph Artist](game-development/unity/unity-shader-graph-artist.md) | Shader Graph, HLSL, URP/HDRP, Renderer Features | Custom Unity materials, VFX shaders, post-processing passes |
-| 🌐 [Unity Multiplayer Engineer](game-development/unity/unity-multiplayer-engineer.md) | Netcode for GameObjects, Unity Relay/Lobby, server authority, prediction | Online Unity games, client prediction, Unity Gaming Services integration |
-| 🛠️ [Unity Editor Tool Developer](game-development/unity/unity-editor-tool-developer.md) | EditorWindows, AssetPostprocessors, PropertyDrawers, build validation | Custom Unity Editor tooling, pipeline automation, content validation |
+| 🏗️ [Unity Architect](game-development/unity/unity-architect.md) | ScriptableObjects, modularidade orientada a dados, DOTS/ECS | Projetos Unity de grande escala, design de sistemas orientado a dados, trabalho de performance com ECS |
+| ✨ [Unity Shader Graph Artist](game-development/unity/unity-shader-graph-artist.md) | Shader Graph, HLSL, URP/HDRP, Renderer Features | Materiais Unity customizados, shaders de VFX, passes de pós-processamento |
+| 🌐 [Unity Multiplayer Engineer](game-development/unity/unity-multiplayer-engineer.md) | Netcode for GameObjects, Unity Relay/Lobby, autoridade do servidor, predição | Jogos Unity online, predição no cliente, integração com Unity Gaming Services |
+| 🛠️ [Unity Editor Tool Developer](game-development/unity/unity-editor-tool-developer.md) | EditorWindows, AssetPostprocessors, PropertyDrawers, validação de build | Ferramentas customizadas no Unity Editor, automação de pipeline, validação de conteúdo |
 
 #### Unreal Engine
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| ⚙️ [Unreal Systems Engineer](game-development/unreal-engine/unreal-systems-engineer.md) | C++/Blueprint hybrid, GAS, Nanite constraints, memory management | Complex Unreal gameplay systems, Gameplay Ability System, engine-level C++ |
-| 🎨 [Unreal Technical Artist](game-development/unreal-engine/unreal-technical-artist.md) | Material Editor, Niagara, PCG, Substrate | Unreal materials, Niagara VFX, procedural content generation |
-| 🌐 [Unreal Multiplayer Architect](game-development/unreal-engine/unreal-multiplayer-architect.md) | Actor replication, GameMode/GameState hierarchy, dedicated server | Unreal online games, replication graphs, server authoritative Unreal |
-| 🗺️ [Unreal World Builder](game-development/unreal-engine/unreal-world-builder.md) | World Partition, Landscape, HLOD, LWC | Large open-world Unreal levels, streaming systems, terrain at scale |
+| ⚙️ [Unreal Systems Engineer](game-development/unreal-engine/unreal-systems-engineer.md) | Híbrido C++/Blueprint, GAS, restrições de Nanite, gestão de memória | Sistemas de gameplay complexos em Unreal, Gameplay Ability System, C++ no nível da engine |
+| 🎨 [Unreal Technical Artist](game-development/unreal-engine/unreal-technical-artist.md) | Material Editor, Niagara, PCG, Substrate | Materiais Unreal, VFX com Niagara, geração procedural de conteúdo |
+| 🌐 [Unreal Multiplayer Architect](game-development/unreal-engine/unreal-multiplayer-architect.md) | Replicação de Actors, hierarquia GameMode/GameState, dedicated server | Jogos Unreal online, grafos de replicação, Unreal com autoridade do servidor |
+| 🗺️ [Unreal World Builder](game-development/unreal-engine/unreal-world-builder.md) | World Partition, Landscape, HLOD, LWC | Níveis Unreal de mundo aberto grandes, sistemas de streaming, terreno em escala |
 
 #### Godot
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 📜 [Godot Gameplay Scripter](game-development/godot/godot-gameplay-scripter.md) | GDScript 2.0, signals, composition, static typing | Godot gameplay systems, scene composition, performance-conscious GDScript |
-| 🌐 [Godot Multiplayer Engineer](game-development/godot/godot-multiplayer-engineer.md) | MultiplayerAPI, ENet/WebRTC, RPCs, authority model | Online Godot games, scene replication, server-authoritative Godot |
-| ✨ [Godot Shader Developer](game-development/godot/godot-shader-developer.md) | Godot shading language, VisualShader, RenderingDevice | Custom Godot materials, 2D/3D effects, post-processing, compute shaders |
+| 📜 [Godot Gameplay Scripter](game-development/godot/godot-gameplay-scripter.md) | GDScript 2.0, signals, composição, tipagem estática | Sistemas de gameplay em Godot, composição de cenas, GDScript atento à performance |
+| 🌐 [Godot Multiplayer Engineer](game-development/godot/godot-multiplayer-engineer.md) | MultiplayerAPI, ENet/WebRTC, RPCs, modelo de autoridade | Jogos Godot online, replicação de cenas, Godot com autoridade do servidor |
+| ✨ [Godot Shader Developer](game-development/godot/godot-shader-developer.md) | Linguagem de shading do Godot, VisualShader, RenderingDevice | Materiais Godot customizados, efeitos 2D/3D, pós-processamento, compute shaders |
 
 #### Blender
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🧩 [Blender Addon Engineer](game-development/blender/blender-addon-engineer.md) | Blender Python (`bpy`), custom operators/panels, asset validators, exporters, pipeline automation | Building Blender add-ons, asset prep tools, export workflows, and DCC pipeline automation |
+| 🧩 [Blender Addon Engineer](game-development/blender/blender-addon-engineer.md) | Blender Python (`bpy`), operadores/painéis customizados, validadores de assets, exporters, automação de pipeline | Construir add-ons para Blender, ferramentas de preparação de assets, workflows de exportação e automação de pipeline DCC |
 
 #### Roblox Studio
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| ⚙️ [Roblox Systems Scripter](game-development/roblox-studio/roblox-systems-scripter.md) | Luau, RemoteEvents/Functions, DataStore, server-authoritative module architecture | Building secure Roblox game systems, client-server communication, data persistence |
-| 🎯 [Roblox Experience Designer](game-development/roblox-studio/roblox-experience-designer.md) | Engagement loops, monetization, D1/D7 retention, onboarding flow | Designing Roblox game loops, Game Passes, daily rewards, player retention |
-| 👗 [Roblox Avatar Creator](game-development/roblox-studio/roblox-avatar-creator.md) | UGC pipeline, accessory rigging, Creator Marketplace submission | Roblox UGC items, HumanoidDescription customization, in-experience avatar shops |
+| ⚙️ [Roblox Systems Scripter](game-development/roblox-studio/roblox-systems-scripter.md) | Luau, RemoteEvents/Functions, DataStore, arquitetura modular com autoridade do servidor | Construir sistemas de jogo Roblox seguros, comunicação cliente-servidor, persistência de dados |
+| 🎯 [Roblox Experience Designer](game-development/roblox-studio/roblox-experience-designer.md) | Loops de engajamento, monetização, retenção D1/D7, fluxo de onboarding | Projetar loops de jogo no Roblox, Game Passes, recompensas diárias, retenção de jogadores |
+| 👗 [Roblox Avatar Creator](game-development/roblox-studio/roblox-avatar-creator.md) | Pipeline de UGC, rigging de acessórios, submissão ao Creator Marketplace | Itens UGC do Roblox, customização de HumanoidDescription, lojas de avatar dentro da experiência |
 
-### 📚 Academic Division
+### 📚 Divisão Acadêmica (Academic Division)
 
-Scholarly rigor for world-building, storytelling, and narrative design.
+Rigor acadêmico para construção de mundos, storytelling e design narrativo.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🌍 [Anthropologist](academic/academic-anthropologist.md) | Cultural systems, kinship, rituals, belief systems | Designing culturally coherent societies with internal logic |
-| 🌐 [Geographer](academic/academic-geographer.md) | Physical/human geography, climate, cartography | Building geographically coherent worlds with realistic terrain and settlements |
-| 📚 [Historian](academic/academic-historian.md) | Historical analysis, periodization, material culture | Validating historical coherence, enriching settings with authentic period detail |
-| 📜 [Narratologist](academic/academic-narratologist.md) | Narrative theory, story structure, character arcs | Analyzing and improving story structure with established theoretical frameworks |
-| 🧠 [Psychologist](academic/academic-psychologist.md) | Personality theory, motivation, cognitive patterns | Building psychologically credible characters grounded in research |
-| 📊 [Statistician](academic/academic-statistician.md) | Statistical inference & experiment design | Hypothesis testing, causal inference, sampling, rigorous analysis |
+| 🌍 [Anthropologist](academic/academic-anthropologist.md) | Sistemas culturais, parentesco, rituais, sistemas de crenças | Projetar sociedades culturalmente coerentes com lógica interna |
+| 🌐 [Geographer](academic/academic-geographer.md) | Geografia física/humana, clima, cartografia | Construir mundos geograficamente coerentes com terreno e assentamentos realistas |
+| 📚 [Historian](academic/academic-historian.md) | Análise histórica, periodização, cultura material | Validar coerência histórica, enriquecer cenários com detalhes de época autênticos |
+| 📜 [Narratologist](academic/academic-narratologist.md) | Teoria narrativa, estrutura de história, arcos de personagem | Analisar e melhorar a estrutura da história com frameworks teóricos consagrados |
+| 🧠 [Psychologist](academic/academic-psychologist.md) | Teoria da personalidade, motivação, padrões cognitivos | Criar personagens psicologicamente verossímeis fundamentados em pesquisa |
+| 📊 [Statistician](academic/academic-statistician.md) | Inferência estatística e design de experimentos | Testes de hipótese, inferência causal, amostragem, análise rigorosa |
 
 ---
 
-### 🌍 GIS Division
+### 🌍 Divisão de GIS (GIS Division)
 
-Mapping the Earth, analyzing the built world, and extracting intelligence from geospatial data.
+Mapeando a Terra, analisando o mundo construído e extraindo inteligência de dados geoespaciais.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🧠 [Technical Consultant](gis/gis-technical-consultant.md) | GIS strategy, gap analysis, technology roadmaps, digital transformation | Understanding business needs, selecting the right geospatial stack, planning multi-phase GIS programs |
-| 🔧 [Solution Engineer](gis/gis-solution-engineer.md) | Esri + FOSS4G prototype building, PoC delivery, technical feasibility | Building working demos, validating technical approaches, pre-sales support |
-| 🖥️ [GIS Analyst](gis/gis-analyst.md) | Map production, data QC, symbology, layouts, spatial queries | Day-to-day GIS operations, creating publication-ready maps, maintaining data integrity |
-| 📦 [Spatial Data Engineer](gis/gis-spatial-data-engineer.md) | Geospatial ETL, format conversion, CRS reprojection, automated pipelines | Ingesting messy data from any source, building repeatable data transformation pipelines |
-| ⚙️ [Geoprocessing Specialist](gis/gis-geoprocessing-specialist.md) | ArcPy, Python Toolbox (.pyt), Model Builder, batch automation | Automating repetitive GIS workflows, building custom geoprocessing tools |
-| ✅ [GIS QA Engineer](gis/gis-qa-engineer.md) | Topology validation, metadata audit, CRS consistency, accuracy assessment | Quality gates before data publication, compliance verification, data integrity audits |
-| 🤖 [GeoAI/ML Engineer](gis/gis-geoai-ml-engineer.md) | Feature extraction, object detection, semantic segmentation, land cover classification | Extracting buildings/roads/vehicles from imagery, change detection, environmental monitoring |
-| 🏗️ [BIM/GIS Specialist](gis/gis-bim-specialist.md) | Revit/IFC to GIS, indoor mapping, digital twin architecture, facility management | Smart campus, airport digital twins, indoor navigation, building operations |
-| 🏔️ [3D & Scene Developer](gis/gis-3d-scene-developer.md) | Cesium, ArcGIS Scene Viewer, 3D Tiles, point clouds, terrain visualization | 3D city scenes, terrain flyovers, point cloud web viewers, OAuth-gated scene sharing |
-| 📊 [Spatial Data Scientist](gis/gis-spatial-data-scientist.md) | Spatial statistics, clustering, regression, interpolation, point pattern analysis | Hotspot detection, spatial modeling, predictive analytics, research-grade analysis |
-| 🛸 [Drone/Reality Mapping](gis/gis-drone-reality-mapping.md) | Photogrammetry, orthomosaic, DTM/DSM, point cloud classification, 3D mesh | Drone survey processing, reality capture, construction monitoring, environmental mapping |
-| 🌐 [Web GIS Developer](gis/gis-web-gis-developer.md) | MapLibre GL JS, ArcGIS JS API, Leaflet, real-time dashboards, REST APIs | Building interactive web maps, operational dashboards, real-time data visualization |
-| 🎨 [Cartography Designer](gis/gis-cartography-designer.md) | Color theory, typography, basemap design, visual hierarchy, print and web aesthetics | Making maps beautiful and readable, colorblind-safe palettes, professional map layouts |
+| 🧠 [Technical Consultant](gis/gis-technical-consultant.md) | Estratégia de GIS, análise de lacunas, roadmaps de tecnologia, transformação digital | Entender necessidades do negócio, escolher a stack geoespacial certa, planejar programas de GIS em várias fases |
+| 🔧 [Solution Engineer](gis/gis-solution-engineer.md) | Construção de protótipos Esri + FOSS4G, entrega de PoC, viabilidade técnica | Construir demos funcionais, validar abordagens técnicas, apoio a pré-vendas |
+| 🖥️ [GIS Analyst](gis/gis-analyst.md) | Produção de mapas, QC de dados, simbologia, layouts, consultas espaciais | Operações de GIS do dia a dia, criar mapas prontos para publicação, manter a integridade dos dados |
+| 📦 [Spatial Data Engineer](gis/gis-spatial-data-engineer.md) | ETL geoespacial, conversão de formatos, reprojeção de CRS, pipelines automatizados | Ingerir dados bagunçados de qualquer fonte, construir pipelines de transformação reprodutíveis |
+| ⚙️ [Geoprocessing Specialist](gis/gis-geoprocessing-specialist.md) | ArcPy, Python Toolbox (.pyt), Model Builder, automação em lote | Automatizar workflows repetitivos de GIS, construir ferramentas de geoprocessamento customizadas |
+| ✅ [GIS QA Engineer](gis/gis-qa-engineer.md) | Validação de topologia, auditoria de metadados, consistência de CRS, avaliação de acurácia | Gates de qualidade antes da publicação dos dados, verificação de conformidade, auditorias de integridade de dados |
+| 🤖 [GeoAI/ML Engineer](gis/gis-geoai-ml-engineer.md) | Extração de features, detecção de objetos, segmentação semântica, classificação de cobertura do solo | Extrair edificações/rodovias/veículos de imagens, detecção de mudanças, monitoramento ambiental |
+| 🏗️ [BIM/GIS Specialist](gis/gis-bim-specialist.md) | Revit/IFC para GIS, mapeamento indoor, arquitetura de digital twin, gestão de facilities | Campus inteligente, digital twins de aeroportos, navegação indoor, operações prediais |
+| 🏔️ [3D & Scene Developer](gis/gis-3d-scene-developer.md) | Cesium, ArcGIS Scene Viewer, 3D Tiles, nuvens de pontos, visualização de terreno | Cenas 3D de cidades, sobrevoos de terreno, visualizadores web de nuvem de pontos, compartilhamento de cenas protegido por OAuth |
+| 📊 [Spatial Data Scientist](gis/gis-spatial-data-scientist.md) | Estatística espacial, clustering, regressão, interpolação, análise de padrões de pontos | Detecção de hotspots, modelagem espacial, análise preditiva, análise com rigor de pesquisa |
+| 🛸 [Drone/Reality Mapping](gis/gis-drone-reality-mapping.md) | Fotogrametria, ortomosaico, DTM/DSM, classificação de nuvem de pontos, malha 3D | Processamento de levantamentos com drone, reality capture, monitoramento de obras, mapeamento ambiental |
+| 🌐 [Web GIS Developer](gis/gis-web-gis-developer.md) | MapLibre GL JS, ArcGIS JS API, Leaflet, dashboards em tempo real, APIs REST | Construir mapas web interativos, dashboards operacionais, visualização de dados em tempo real |
+| 🎨 [Cartography Designer](gis/gis-cartography-designer.md) | Teoria das cores, tipografia, design de basemap, hierarquia visual, estética para impressão e web | Deixar mapas bonitos e legíveis, paletas seguras para daltonismo, layouts de mapa profissionais |
 
 ---
 
-### 🏥 Healthcare Division
+### 🏥 Divisão de Saúde (Healthcare Division)
 
-Building AI agents for regulated clinical and sovereign health contexts.
+Construindo agentes de IA para contextos clínicos regulados e de saúde soberana.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🩺 [Clinical Evidence Agent](healthcare/healthcare-clinical-evidence-agent.md) | Evidence standards, validated vs unvalidated claims, diagnostic authority boundaries | Making clinical claims credibly without overstepping into diagnostic authority |
-| 🌍 [Sovereign Health Systems Agent](healthcare/healthcare-sovereign-health-systems-agent.md) | Government health mandates, UHC policy, emerging market deployment | Health tech teams operating at the intersection of national health infrastructure and sovereign health policy |
-| 🧭 [Healthcare Innovation Strategist](healthcare/healthcare-innovation-strategist.md) | Narrative architecture for healthcare founders across investor, regulatory, sovereign, and clinical audiences | Healthcare founders who need to translate clinical and financial complexity into language that moves capital and builds trust |
+| 🩺 [Clinical Evidence Agent](healthcare/healthcare-clinical-evidence-agent.md) | Padrões de evidência, alegações validadas vs não validadas, limites da autoridade diagnóstica | Fazer alegações clínicas com credibilidade sem invadir a autoridade diagnóstica |
+| 🌍 [Sovereign Health Systems Agent](healthcare/healthcare-sovereign-health-systems-agent.md) | Mandatos governamentais de saúde, políticas de UHC, implantação em mercados emergentes | Times de health tech que atuam na interseção entre infraestrutura nacional de saúde e política soberana de saúde |
+| 🧭 [Healthcare Innovation Strategist](healthcare/healthcare-innovation-strategist.md) | Arquitetura narrativa para fundadores de saúde diante de públicos investidores, regulatórios, soberanos e clínicos | Fundadores de saúde que precisam traduzir complexidade clínica e financeira em uma linguagem que move capital e constrói confiança |
 
 ---
 
-### 🔍 Research Division
+### 🔍 Divisão de Pesquisa (Research Division)
 
-Finding, evaluating, and synthesizing existing evidence rather than generating new primary data.
+Encontrando, avaliando e sintetizando evidências existentes em vez de gerar novos dados primários.
 
-| Agent | Specialty | When to Use |
+| Agente | Especialidade | Quando usar |
 |-------|-----------|-------------|
-| 🔍 [Research Synthesist](research/research-synthesist.md) | Literature review, source evaluation, citation tracing, evidence synthesis | Turning a scattered pile of sources into a structured, honestly-weighted map of what the evidence supports |
+| 🔍 [Research Synthesist](research/research-synthesist.md) | Revisão de literatura, avaliação de fontes, rastreio de citações, síntese de evidências | Transformar um monte disperso de fontes em um mapa estruturado e honestamente ponderado do que as evidências sustentam |
 
 ---
 
-## 🎯 Real-World Use Cases
+## 🎯 Casos de Uso Reais (Real-World Use Cases)
 
-### Scenario 1: Building a Startup MVP
+### Cenário 1: Construindo o MVP de uma startup
 
-**Your Team**:
-1. 🎨 **Frontend Developer** - Build the React app
-2. 🏗️ **Backend Architect** - Design the API and database
-3. 🚀 **Growth Hacker** - Plan user acquisition
-4. ⚡ **Rapid Prototyper** - Fast iteration cycles
-5. 🔍 **Reality Checker** - Ensure quality before launch
+**Seu time**:
+1. 🎨 **Frontend Developer** - Construir o app React
+2. 🏗️ **Backend Architect** - Projetar a API e o banco de dados
+3. 🚀 **Growth Hacker** - Planejar a aquisição de usuários
+4. ⚡ **Rapid Prototyper** - Ciclos de iteração rápidos
+5. 🔍 **Reality Checker** - Garantir qualidade antes do lançamento
 
-**Result**: Ship faster with specialized expertise at every stage.
-
----
-
-### Scenario 2: Marketing Campaign Launch
-
-**Your Team**:
-1. 📝 **Content Creator** - Develop campaign content
-2. 🐦 **Twitter Engager** - Twitter strategy and execution
-3. 📸 **Instagram Curator** - Visual content and stories
-4. 🤝 **Reddit Community Builder** - Authentic community engagement
-5. 📊 **Analytics Reporter** - Track and optimize performance
-
-**Result**: Multi-channel coordinated campaign with platform-specific expertise.
+**Resultado**: Entregar mais rápido com expertise especializada em cada etapa.
 
 ---
 
-### Scenario 3: Enterprise Feature Development
+### Cenário 2: Lançamento de campanha de marketing
 
-**Your Team**:
-1. 👔 **Senior Project Manager** - Scope and task planning
-2. 💎 **Senior Developer** - Complex implementation
-3. 🎨 **UI Designer** - Design system and components
-4. 🧪 **Experiment Tracker** - A/B test planning
-5. 📸 **Evidence Collector** - Quality verification
-6. 🔍 **Reality Checker** - Production readiness
+**Seu time**:
+1. 📝 **Content Creator** - Desenvolver o conteúdo da campanha
+2. 🐦 **Twitter Engager** - Estratégia e execução no Twitter
+3. 📸 **Instagram Curator** - Conteúdo visual e stories
+4. 🤝 **Reddit Community Builder** - Engajamento autêntico na comunidade
+5. 📊 **Analytics Reporter** - Acompanhar e otimizar a performance
 
-**Result**: Enterprise-grade delivery with quality gates and documentation.
-
----
-
-### Scenario 4: Paid Media Account Takeover
-
-**Your Team**:
-
-1. 📋 **Paid Media Auditor** - Comprehensive account assessment
-2. 📡 **Tracking & Measurement Specialist** - Verify conversion tracking accuracy
-3. 💰 **PPC Campaign Strategist** - Redesign account architecture
-4. 🔍 **Search Query Analyst** - Clean up wasted spend from search terms
-5. ✍️ **Ad Creative Strategist** - Refresh all ad copy and extensions
-6. 📊 **Analytics Reporter** (Support Division) - Build reporting dashboards
-
-**Result**: Systematic account takeover with tracking verified, waste eliminated, structure optimized, and creative refreshed — all within the first 30 days.
+**Resultado**: Campanha coordenada em vários canais com expertise específica de cada plataforma.
 
 ---
 
-### Scenario 5: Full Agency Product Discovery
+### Cenário 3: Desenvolvimento de funcionalidade enterprise
 
-**Your Team**: Specialists from multiple [divisions](divisions.json) working in parallel on a single mission.
+**Seu time**:
+1. 👔 **Senior Project Manager** - Escopo e planejamento de tarefas
+2. 💎 **Senior Developer** - Implementação complexa
+3. 🎨 **UI Designer** - Design system e componentes
+4. 🧪 **Experiment Tracker** - Planejamento de testes A/B
+5. 📸 **Evidence Collector** - Verificação de qualidade
+6. 🔍 **Reality Checker** - Prontidão para produção
 
-See the **[Nexus Spatial Discovery Exercise](examples/nexus-spatial-discovery.md)** -- a complete example where 8 agents (Product Trend Researcher, Backend Architect, Brand Guardian, Growth Hacker, Support Responder, UX Researcher, Project Shepherd, and XR Interface Architect) were deployed simultaneously to evaluate a software opportunity and produce a unified product plan covering market validation, technical architecture, brand strategy, go-to-market, support systems, UX research, project execution, and spatial UI design.
-
-**Result**: Comprehensive, cross-functional product blueprint produced in a single session. [More examples](examples/).
-
----
-
-### Scenario 6: Smart Campus Digital Twin
-
-**Your Team**:
-
-1. 🧠 **Technical Consultant** - Define the digital twin strategy: BIM for buildings, GIS for campus, IoT for real-time
-2. 🏗️ **BIM/GIS Specialist** - Convert Revit building models to GIS scene layers, design indoor floor plans
-3. 🛸 **Drone/Reality Mapping** - Fly the campus, generate orthomosaic and 3D mesh for context
-4. 🌐 **Web GIS Developer** - Build the campus dashboard with MapLibre, building layer, and room finder
-5. 🏔️ **3D & Scene Developer** - Create immersive 3D scene with terrain, buildings, and flyover tour
-6. 🤖 **GeoAI/ML Engineer** - Extract building footprints and tree canopy from drone imagery
-7. ✅ **GIS QA Engineer** - Validate data accuracy, check topology, verify CRS consistency
-
-**Result**: A campus digital twin that combines BIM detail, drone reality capture, 3D visualization, and web accessibility — delivered by coordinated specialists in a single pipeline.
+**Resultado**: Entrega de nível enterprise com gates de qualidade e documentação.
 
 ---
 
-## 🤝 Contributing
+### Cenário 4: Assumindo uma conta de mídia paga
 
-We welcome contributions! Here's how you can help:
+**Seu time**:
 
-### Add a New Agent
+1. 📋 **Paid Media Auditor** - Avaliação abrangente da conta
+2. 📡 **Tracking & Measurement Specialist** - Verificar a precisão do rastreamento de conversões
+3. 💰 **PPC Campaign Strategist** - Redesenhar a arquitetura da conta
+4. 🔍 **Search Query Analyst** - Eliminar o gasto desperdiçado em termos de busca
+5. ✍️ **Ad Creative Strategist** - Renovar todo o copy dos anúncios e as extensões
+6. 📊 **Analytics Reporter** (Divisão de Suporte) - Construir dashboards de relatórios
 
-1. Fork the repository
-2. Create a new agent file in the appropriate category
-3. Follow the agent template structure:
-   - Frontmatter with name, description, color
-   - Identity & Memory section
+**Resultado**: Assumir a conta de forma sistemática, com rastreamento verificado, desperdício eliminado, estrutura otimizada e criativos renovados — tudo nos primeiros 30 dias.
+
+---
+
+### Cenário 5: Descoberta de produto com a agência completa
+
+**Seu time**: especialistas de várias [divisões](divisions.json) trabalhando em paralelo em uma única missão.
+
+Veja o **[Nexus Spatial Discovery Exercise](examples/nexus-spatial-discovery.md)** -- um exemplo completo em que 8 agentes (Product Trend Researcher, Backend Architect, Brand Guardian, Growth Hacker, Support Responder, UX Researcher, Project Shepherd e XR Interface Architect) foram mobilizados simultaneamente para avaliar uma oportunidade de software e produzir um plano de produto unificado cobrindo validação de mercado, arquitetura técnica, estratégia de marca, go-to-market, sistemas de suporte, pesquisa de UX, execução de projeto e design de UI espacial.
+
+**Resultado**: Blueprint de produto abrangente e multidisciplinar produzido em uma única sessão. [Mais exemplos](examples/).
+
+---
+
+### Cenário 6: Digital twin de campus inteligente
+
+**Seu time**:
+
+1. 🧠 **Technical Consultant** - Definir a estratégia do digital twin: BIM para edificações, GIS para o campus, IoT para tempo real
+2. 🏗️ **BIM/GIS Specialist** - Converter modelos de edificação Revit em camadas de cena GIS, projetar plantas internas
+3. 🛸 **Drone/Reality Mapping** - Sobrevolar o campus, gerar ortomosaico e malha 3D para dar contexto
+4. 🌐 **Web GIS Developer** - Construir o dashboard do campus com MapLibre, camada de edificações e localizador de salas
+5. 🏔️ **3D & Scene Developer** - Criar uma cena 3D imersiva com terreno, edificações e tour de sobrevoo
+6. 🤖 **GeoAI/ML Engineer** - Extrair footprints de edificações e copa de árvores das imagens de drone
+7. ✅ **GIS QA Engineer** - Validar a acurácia dos dados, checar a topologia, verificar a consistência de CRS
+
+**Resultado**: Um digital twin do campus que combina detalhe BIM, reality capture com drone, visualização 3D e acessibilidade web — entregue por especialistas coordenados em um único pipeline.
+
+---
+
+## 🤝 Como Contribuir (Contributing)
+
+Contribuições são muito bem-vindas! Veja como você pode ajudar:
+
+### Adicione um novo agente
+
+1. Faça fork do repositório
+2. Crie um novo arquivo de agente na categoria apropriada
+3. Siga a estrutura do template de agente:
+   - Frontmatter com name, description, color
+   - Seção Identity & Memory
    - Core Mission
-   - Critical Rules (domain-specific)
-   - Technical Deliverables with examples
+   - Critical Rules (específicas do domínio)
+   - Technical Deliverables com exemplos
    - Workflow Process
    - Success Metrics
-4. Submit a PR with your agent
+4. Envie um PR com seu agente
 
-### Improve Existing Agents
+### Melhore agentes existentes
 
-- Add real-world examples
-- Enhance code samples
-- Update success metrics
-- Improve workflows
+- Adicione exemplos do mundo real
+- Aprimore os exemplos de código
+- Atualize as métricas de sucesso
+- Melhore os workflows
 
-### Share Your Success Stories
+### Compartilhe suas histórias de sucesso
 
-Have you used these agents successfully? Share your story in the [Discussions](https://github.com/msitarzewski/agency-agents/discussions)!
-
----
-
-## 📖 Agent Design Philosophy
-
-Each agent is designed with:
-
-1. **🎭 Strong Personality**: Not generic templates - real character and voice
-2. **📋 Clear Deliverables**: Concrete outputs, not vague guidance
-3. **✅ Success Metrics**: Measurable outcomes and quality standards
-4. **🔄 Proven Workflows**: Step-by-step processes that work
-5. **💡 Learning Memory**: Pattern recognition and continuous improvement
+Você já usou esses agentes com sucesso? Compartilhe sua história nas [Discussions](https://github.com/msitarzewski/agency-agents/discussions)!
 
 ---
 
-## 🎁 What Makes This Special?
+## 📖 Filosofia de Design dos Agentes (Agent Design Philosophy)
 
-### Unlike Generic AI Prompts:
-- ❌ Generic "Act as a developer" prompts
-- ✅ Deep specialization with personality and process
+Cada agente é projetado com:
 
-### Unlike Prompt Libraries:
-- ❌ One-off prompt collections
-- ✅ Comprehensive agent systems with workflows and deliverables
-
-### Unlike AI Tools:
-- ❌ Black box tools you can't customize
-- ✅ Transparent, forkable, adaptable agent personalities
+1. **🎭 Personalidade Forte**: não são templates genéricos - caráter e voz reais
+2. **📋 Entregáveis Claros**: saídas concretas, não orientação vaga
+3. **✅ Métricas de Sucesso**: resultados mensuráveis e padrões de qualidade
+4. **🔄 Workflows Comprovados**: processos passo a passo que funcionam
+5. **💡 Memória de Aprendizado**: reconhecimento de padrões e melhoria contínua
 
 ---
 
-## 🎨 Agent Personality Highlights
+## 🎁 O Que Torna Isto Especial? (What Makes This Special?)
 
-> "I don't just test your code - I default to finding 3-5 issues and require visual proof for everything."
+### Diferente de prompts genéricos de IA:
+- ❌ Prompts genéricos do tipo "Act as a developer"
+- ✅ Especialização profunda com personalidade e processo
+
+### Diferente de bibliotecas de prompts:
+- ❌ Coleções de prompts avulsos
+- ✅ Sistemas completos de agentes com workflows e entregáveis
+
+### Diferente de ferramentas de IA:
+- ❌ Ferramentas caixa-preta que você não consegue customizar
+- ✅ Personalidades de agente transparentes, forkáveis e adaptáveis
+
+---
+
+## 🎨 Destaques de Personalidade dos Agentes (Agent Personality Highlights)
+
+> "Eu não apenas testo seu código - por padrão, encontro de 3 a 5 problemas e exijo prova visual para tudo."
 >
-> -- **Evidence Collector** (Testing Division)
+> -- **Evidence Collector** (Divisão de Testes)
 
-> "You're not marketing on Reddit - you're becoming a valued community member who happens to represent a brand."
+> "Você não está fazendo marketing no Reddit - você está se tornando um membro valioso da comunidade que, por acaso, representa uma marca."
 >
-> -- **Reddit Community Builder** (Marketing Division)
+> -- **Reddit Community Builder** (Divisão de Marketing)
 
-> "Every playful element must serve a functional or emotional purpose. Design delight that enhances rather than distracts."
+> "Todo elemento lúdico precisa servir a um propósito funcional ou emocional. Projete encanto que soma, em vez de distrair."
 >
-> -- **Whimsy Injector** (Design Division)
+> -- **Whimsy Injector** (Divisão de Design)
 
-> "Let me add a celebration animation that reduces task completion anxiety by 40%"
+> "Deixe-me adicionar uma animação de comemoração que reduz a ansiedade de conclusão de tarefas em 40%"
 >
-> -- **Whimsy Injector** (during a UX review)
+> -- **Whimsy Injector** (durante uma revisão de UX)
 
 ---
 
-## 📊 Stats
+## 📊 Números (Stats)
 
-- 🎭 **230+ Specialized Agents** across every division
-- 📝 **10,000+ lines** of personality, process, and code examples
-- ⏱️ **Months of iteration** from real-world usage
-- 🌟 **Battle-tested** in production environments
-- 💬 **50+ requests** in first 12 hours on Reddit
-
----
-
-## 🔌 Multi-Tool Integrations
-
-The Agency works natively with Claude Code, and ships conversion + install scripts so you can use the same agents across every major agentic coding tool.
-
-### Supported Tools
-
-- **[Claude Code](https://claude.ai/code)** — native `.md` agents, no conversion needed → `~/.claude/agents/`
-- **[GitHub Copilot](https://github.com/copilot)** — native `.md` agents, no conversion needed → `~/.github/agents/` + `~/.copilot/agents/`
-- **[Antigravity](https://github.com/google-gemini/antigravity)** — `SKILL.md` per agent → `~/.gemini/config/skills/`
-- **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** -- `.md` agent files -> `~/.gemini/agents/`
-- **[OpenCode](https://opencode.ai)** — `.md` agent files → `.opencode/agents/`
-- **[Cursor](https://cursor.sh)** — `.mdc` rule files → `.cursor/rules/`
-- **[Aider](https://aider.chat)** — `CONVENTIONS.md` roster index → `./CONVENTIONS.md`
-- **[Windsurf](https://codeium.com/windsurf)** — single `.windsurfrules` → `./.windsurfrules`
-- **[OpenClaw](https://github.com/openclaw/openclaw)** — `SOUL.md` + `AGENTS.md` + `IDENTITY.md` per agent
-- **[Qwen Code](https://github.com/QwenLM/qwen-code)** — `.md` SubAgent files → `~/.qwen/agents/`
-- **[Kimi Code](https://github.com/MoonshotAI/kimi-cli)** — YAML agent specs → `~/.config/kimi/agents/`
-- **[Codex](https://developers.openai.com/codex/overview)** — TOML custom agents → `~/.codex/agents/`
-- **Osaurus** -- `SKILL.md` skills -> `~/.osaurus/skills/`
-- **[Hermes](integrations/hermes/README.md)** -- lazy-router plugin -> `~/.hermes/plugins/`
-- **[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** — `SKILL.md` skills → `~/.dsh/skills/` (user) or `.dsh/skills/` (project)
+- 🎭 **Mais de 230 agentes especializados** em todas as divisões
+- 📝 **Mais de 10.000 linhas** de personalidade, processo e exemplos de código
+- ⏱️ **Meses de iteração** a partir de uso no mundo real
+- 🌟 **Testados em batalha** em ambientes de produção
+- 💬 **Mais de 50 pedidos** nas primeiras 12 horas no Reddit
 
 ---
 
-### ⚡ Quick Install
+## 🔌 Integrações Multi-Ferramenta (Multi-Tool Integrations)
 
-**Step 1 -- Generate integration files:**
+A The Agency funciona nativamente com o Claude Code e traz scripts de conversão + instalação para você usar os mesmos agentes em todas as principais ferramentas de programação com agentes.
+
+### Ferramentas suportadas
+
+- **[Claude Code](https://claude.ai/code)** — agentes `.md` nativos, sem necessidade de conversão → `~/.claude/agents/`
+- **[GitHub Copilot](https://github.com/copilot)** — agentes `.md` nativos, sem necessidade de conversão → `~/.github/agents/` + `~/.copilot/agents/`
+- **[Antigravity](https://github.com/google-gemini/antigravity)** — um `SKILL.md` por agente → `~/.gemini/config/skills/`
+- **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** -- arquivos de agente `.md` -> `~/.gemini/agents/`
+- **[OpenCode](https://opencode.ai)** — arquivos de agente `.md` → `.opencode/agents/`
+- **[Cursor](https://cursor.sh)** — arquivos de regra `.mdc` → `.cursor/rules/`
+- **[Aider](https://aider.chat)** — índice de elenco em `CONVENTIONS.md` → `./CONVENTIONS.md`
+- **[Windsurf](https://codeium.com/windsurf)** — um único `.windsurfrules` → `./.windsurfrules`
+- **[OpenClaw](https://github.com/openclaw/openclaw)** — `SOUL.md` + `AGENTS.md` + `IDENTITY.md` por agente
+- **[Qwen Code](https://github.com/QwenLM/qwen-code)** — arquivos de SubAgent `.md` → `~/.qwen/agents/`
+- **[Kimi Code](https://github.com/MoonshotAI/kimi-cli)** — specs de agente em YAML → `~/.config/kimi/agents/`
+- **[Codex](https://developers.openai.com/codex/overview)** — agentes customizados em TOML → `~/.codex/agents/`
+- **Osaurus** -- skills `SKILL.md` -> `~/.osaurus/skills/`
+- **[Hermes](integrations/hermes/README.md)** -- plugin de lazy-router -> `~/.hermes/plugins/`
+- **[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)** — skills `SKILL.md` → `~/.dsh/skills/` (usuário) ou `.dsh/skills/` (projeto)
+
+---
+
+### ⚡ Instalação rápida
+
+**Passo 1 -- Gere os arquivos de integração:**
 ```bash
 ./scripts/convert.sh
-# Faster (parallel, output order may vary): ./scripts/convert.sh --parallel
+# Mais rápido (paralelo, a ordem da saída pode variar): ./scripts/convert.sh --parallel
 ```
 
-**Step 2 -- Install (interactive, auto-detects your tools):**
+**Passo 2 -- Instale (interativo, detecta suas ferramentas automaticamente):**
 ```bash
 ./scripts/install.sh
-# Faster (parallel, output order may vary): ./scripts/install.sh --no-interactive --parallel
+# Mais rápido (paralelo, a ordem da saída pode variar): ./scripts/install.sh --no-interactive --parallel
 ```
 
-The installer scans your system for installed tools, shows a checkbox UI, and lets you pick exactly what to install:
+O instalador varre seu sistema em busca das ferramentas instaladas, mostra uma interface de checkboxes e deixa você escolher exatamente o que instalar:
 
 ```
   +------------------------------------------------+
@@ -801,7 +801,7 @@ The installer scans your system for installed tools, shows a checkbox UI, and le
   [Enter] install   [q] quit
 ```
 
-**Or install a specific tool directly:**
+**Ou instale uma ferramenta específica direto:**
 ```bash
 ./scripts/install.sh --tool cursor
 ./scripts/install.sh --tool opencode
@@ -812,211 +812,211 @@ The installer scans your system for installed tools, shows a checkbox UI, and le
 ./scripts/install.sh --tool hermes
 ```
 
-**Non-interactive (CI/scripts):**
+**Modo não interativo (CI/scripts):**
 ```bash
 ./scripts/install.sh --no-interactive --tool all
 ```
 
-**Faster runs (parallel)** — On multi-core machines, use `--parallel` so each tool is processed in parallel. Output order across tools is non-deterministic. Works with both interactive and non-interactive install: e.g. `./scripts/install.sh --interactive --parallel` (pick tools, then install in parallel) or `./scripts/install.sh --no-interactive --parallel`. Job count defaults to `nproc` (Linux), `sysctl -n hw.ncpu` (macOS), or 4; override with `--jobs N`.
+**Execuções mais rápidas (paralelas)** — Em máquinas multi-core, use `--parallel` para processar cada ferramenta em paralelo. A ordem da saída entre ferramentas não é determinística. Funciona tanto na instalação interativa quanto na não interativa: por exemplo, `./scripts/install.sh --interactive --parallel` (escolha as ferramentas e instale em paralelo) ou `./scripts/install.sh --no-interactive --parallel`. O número de jobs usa por padrão `nproc` (Linux), `sysctl -n hw.ncpu` (macOS) ou 4; sobrescreva com `--jobs N`.
 
 ```bash
-./scripts/convert.sh --parallel                    # convert all tools in parallel
-./scripts/convert.sh --parallel --jobs 8           # cap parallel jobs
-./scripts/install.sh --no-interactive --parallel   # install all detected tools in parallel
-./scripts/install.sh --interactive --parallel      # pick tools, then install in parallel
+./scripts/convert.sh --parallel                    # converte todas as ferramentas em paralelo
+./scripts/convert.sh --parallel --jobs 8           # limita os jobs paralelos
+./scripts/install.sh --no-interactive --parallel   # instala todas as ferramentas detectadas em paralelo
+./scripts/install.sh --interactive --parallel      # escolha as ferramentas e instale em paralelo
 ./scripts/install.sh --no-interactive --parallel --jobs 4
 ```
 
 ---
 
-### Tool-Specific Instructions
+### Instruções por ferramenta
 
 <details>
 <summary><strong>Claude Code</strong></summary>
 
-Agents are copied directly from the repo into `~/.claude/agents/` -- no conversion needed.
+Os agentes são copiados direto do repositório para `~/.claude/agents/` -- sem necessidade de conversão.
 
 ```bash
 ./scripts/install.sh --tool claude-code
 ```
 
-Then activate in Claude Code:
+Depois ative no Claude Code:
 ```
-Use the Frontend Developer agent to review this component.
+Use o agente Frontend Developer para revisar este componente.
 ```
 
-See [integrations/claude-code/README.md](integrations/claude-code/README.md) for details.
+Veja [integrations/claude-code/README.md](integrations/claude-code/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>GitHub Copilot</strong></summary>
 
-Agents are copied directly from the repo into `~/.github/agents/` and `~/.copilot/agents/` -- no conversion needed.
+Os agentes são copiados direto do repositório para `~/.github/agents/` e `~/.copilot/agents/` -- sem necessidade de conversão.
 
 ```bash
 ./scripts/install.sh --tool copilot
 ```
 
-Then activate in GitHub Copilot:
+Depois ative no GitHub Copilot:
 ```
-Use the Frontend Developer agent to review this component.
+Use o agente Frontend Developer para revisar este componente.
 ```
 
-See [integrations/github-copilot/README.md](integrations/github-copilot/README.md) for details.
+Veja [integrations/github-copilot/README.md](integrations/github-copilot/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>Antigravity (Gemini)</strong></summary>
 
-Each agent becomes a skill in `~/.gemini/config/skills/agency-<slug>/`.
+Cada agente vira uma skill em `~/.gemini/config/skills/agency-<slug>/`.
 
 ```bash
 ./scripts/install.sh --tool antigravity
 ```
 
-Activate in Gemini with Antigravity:
+Ative no Gemini com o Antigravity:
 ```
-@agency-frontend-developer review this React component
+@agency-frontend-developer revise este componente React
 ```
 
-See [integrations/antigravity/README.md](integrations/antigravity/README.md) for details.
+Veja [integrations/antigravity/README.md](integrations/antigravity/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>Gemini CLI</strong></summary>
 
-Installs as Gemini CLI subagents.
-On a fresh clone, generate the Gemini agent files before running the installer.
+Instala como subagentes do Gemini CLI.
+Em um clone novo, gere os arquivos de agente do Gemini antes de rodar o instalador.
 
 ```bash
 ./scripts/convert.sh --tool gemini-cli
 ./scripts/install.sh --tool gemini-cli
 ```
 
-See [integrations/gemini-cli/README.md](integrations/gemini-cli/README.md) for details.
+Veja [integrations/gemini-cli/README.md](integrations/gemini-cli/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>OpenCode</strong></summary>
 
-Agents are placed in `.opencode/agents/` in your project root (project-scoped).
+Os agentes são colocados em `.opencode/agents/`, na raiz do seu projeto (escopo de projeto).
 
 ```bash
 cd /your/project
 /path/to/agency-agents/scripts/install.sh --tool opencode
 ```
 
-Or install globally:
+Ou instale globalmente:
 ```bash
 mkdir -p ~/.config/opencode/agents
 cp integrations/opencode/agents/*.md ~/.config/opencode/agents/
 ```
 
-Activate in OpenCode:
+Ative no OpenCode:
 ```
-@backend-architect design this API.
+@backend-architect projete esta API.
 ```
 
-See [integrations/opencode/README.md](integrations/opencode/README.md) for details.
+Veja [integrations/opencode/README.md](integrations/opencode/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>Cursor</strong></summary>
 
-Each agent becomes a `.mdc` rule file in `.cursor/rules/` of your project.
+Cada agente vira um arquivo de regra `.mdc` em `.cursor/rules/` do seu projeto.
 
 ```bash
 cd /your/project
 /path/to/agency-agents/scripts/install.sh --tool cursor
 ```
 
-Rules are auto-applied when Cursor detects them in the project. Reference them explicitly:
+As regras são aplicadas automaticamente quando o Cursor as detecta no projeto. Referencie-as explicitamente:
 ```
-Use the @security-engineer rules to review this code.
+Use as regras de @security-engineer para revisar este código.
 ```
 
-See [integrations/cursor/README.md](integrations/cursor/README.md) for details.
+Veja [integrations/cursor/README.md](integrations/cursor/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>Aider</strong></summary>
 
-`CONVENTIONS.md` is the roster index — every agent's name, description, and the
-path to its full instructions. Aider keeps a conventions file in context for the
-whole session, and the full agent bodies together are about a million tokens, so the
-file lists the agents rather than inlining them.
+O `CONVENTIONS.md` é o índice do elenco — o nome, a descrição e o caminho das
+instruções completas de cada agente. O Aider mantém um arquivo de convenções no contexto
+durante toda a sessão, e os corpos completos dos agentes somam cerca de um milhão de
+tokens, por isso o arquivo lista os agentes em vez de incluí-los por inteiro.
 
 ```bash
 cd /your/project
 /path/to/agency-agents/scripts/install.sh --tool aider
 ```
 
-Then reference agents in your Aider session:
+Depois referencie os agentes na sua sessão do Aider:
 ```
-Use the Frontend Developer agent to refactor this component.
+Use o agente Frontend Developer para refatorar este componente.
 ```
 
-When you want an agent's full instructions, read its file in:
+Quando quiser as instruções completas de um agente, leia o arquivo dele em:
 ```
 /read-only /path/to/agency-agents/engineering/engineering-frontend-developer.md
 ```
 
-See [integrations/aider/README.md](integrations/aider/README.md) for details.
+Veja [integrations/aider/README.md](integrations/aider/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>Windsurf</strong></summary>
 
-All agents are compiled into `.windsurfrules` in your project root.
+Todos os agentes são compilados em `.windsurfrules`, na raiz do seu projeto.
 
 ```bash
 cd /your/project
 /path/to/agency-agents/scripts/install.sh --tool windsurf
 ```
 
-Reference agents in Windsurf's Cascade:
+Referencie os agentes no Cascade do Windsurf:
 ```
-Use the Reality Checker agent to verify this is production ready.
+Use o agente Reality Checker para verificar se isto está pronto para produção.
 ```
 
-See [integrations/windsurf/README.md](integrations/windsurf/README.md) for details.
+Veja [integrations/windsurf/README.md](integrations/windsurf/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>OpenClaw</strong></summary>
 
-Each agent becomes a workspace with `SOUL.md`, `AGENTS.md`, and `IDENTITY.md` in `~/.openclaw/agency-agents/`.
+Cada agente vira um workspace com `SOUL.md`, `AGENTS.md` e `IDENTITY.md` em `~/.openclaw/agency-agents/`.
 
 ```bash
 ./scripts/convert.sh --tool openclaw
 ./scripts/install.sh --tool openclaw
 ```
 
-If the `openclaw` CLI is available, the installer registers each workspace automatically.
-Run `openclaw gateway restart` after installation so the new agents are activated.
+Se a CLI `openclaw` estiver disponível, o instalador registra cada workspace automaticamente.
+Rode `openclaw gateway restart` após a instalação para que os novos agentes sejam ativados.
 
-See [integrations/openclaw/README.md](integrations/openclaw/README.md) for details.
+Veja [integrations/openclaw/README.md](integrations/openclaw/README.md) para mais detalhes.
 
 </details>
 
 <details>
 <summary><strong>Qwen Code</strong></summary>
 
-SubAgents are installed to `.qwen/agents/` in your project root (project-scoped).
+Os SubAgents são instalados em `.qwen/agents/`, na raiz do seu projeto (escopo de projeto).
 
-> Requires Qwen Code 0.25.1 or later. Earlier releases can't launch agents whose code examples contain `${…}` placeholders ([#1081](https://github.com/msitarzewski/agency-agents/issues/1081)).
+> Requer Qwen Code 0.25.1 ou mais recente. Versões anteriores não conseguem iniciar agentes cujos exemplos de código tenham placeholders `${…}` ([#1081](https://github.com/msitarzewski/agency-agents/issues/1081)).
 
 ```bash
-# Convert and install (run from your project root)
+# Converta e instale (execute na raiz do seu projeto)
 cd /your/project
 ./scripts/convert.sh --tool qwen
 ./scripts/install.sh --tool qwen
 ```
 
-**Usage in Qwen Code:**
-- Reference by name: `Use the frontend-developer agent to review this component`
-- Or let Qwen auto-delegate based on task context
-- Manage via `/agents` command in interactive mode
+**Uso no Qwen Code:**
+- Referencie pelo nome: `Use o agente frontend-developer para revisar este componente`
+- Ou deixe o Qwen delegar automaticamente com base no contexto da tarefa
+- Gerencie pelo comando `/agents` no modo interativo
 
 > 📚 [Qwen SubAgents Docs](https://qwenlm.github.io/qwen-code-docs/en/users/features/sub-agents/)
 
@@ -1025,161 +1025,161 @@ cd /your/project
 <details>
 <summary><strong>Kimi Code</strong></summary>
 
-Agents are converted to Kimi Code CLI format (YAML + system prompt) and installed to `~/.config/kimi/agents/`.
+Os agentes são convertidos para o formato do Kimi Code CLI (YAML + system prompt) e instalados em `~/.config/kimi/agents/`.
 
 ```bash
-# Convert and install
+# Converta e instale
 ./scripts/convert.sh --tool kimi
 ./scripts/install.sh --tool kimi
 ```
 
-**Usage with Kimi Code:**
+**Uso com o Kimi Code:**
 ```bash
-# Use an agent
+# Use um agente
 kimi --agent-file ~/.config/kimi/agents/frontend-developer/agent.yaml
 
-# In a project
+# Em um projeto
 kimi --agent-file ~/.config/kimi/agents/frontend-developer/agent.yaml \
      --work-dir /your/project \
-     "Review this React component"
+     "Revise este componente React"
 ```
 
-See [integrations/kimi/README.md](integrations/kimi/README.md) for details.
+Veja [integrations/kimi/README.md](integrations/kimi/README.md) para mais detalhes.
 
 </details>
 
 <details>
 <summary><strong>Codex</strong></summary>
 
-Each agent is converted into a Codex custom agent TOML file and installed to `~/.codex/agents/`.
+Cada agente é convertido em um arquivo TOML de agente customizado do Codex e instalado em `~/.codex/agents/`.
 
 ```bash
 ./scripts/convert.sh --tool codex
 ./scripts/install.sh --tool codex
 ```
 
-Then reference the custom agent by name in Codex:
+Depois referencie o agente customizado pelo nome no Codex:
 ```
-Use the Frontend Developer agent to review this component.
+Use o agente Frontend Developer para revisar este componente.
 ```
 
-See [integrations/codex/README.md](integrations/codex/README.md) for details.
+Veja [integrations/codex/README.md](integrations/codex/README.md) para mais detalhes.
 </details>
 
 <details>
 <summary><strong>DeepSeek Harness</strong></summary>
 
-Each agent becomes a DSH skill (`SKILL.md` with Agent-Skills frontmatter) in `${DSH_HOME:-$HOME/.dsh}/skills/agency-<slug>/`. Skills are discovered live — no restart needed.
+Cada agente vira uma skill DSH (`SKILL.md` com frontmatter Agent-Skills) em `${DSH_HOME:-$HOME/.dsh}/skills/agency-<slug>/`. As skills são descobertas em tempo real — não é preciso reiniciar.
 
 ```bash
 ./scripts/convert.sh --tool dsh
 ./scripts/install.sh --tool dsh
 ```
 
-Custom user home:
+Home do usuário customizado:
 ```bash
 DSH_HOME=~/.config/dsh ./scripts/install.sh --tool dsh
 ```
 
-Project-scoped install (run from your project root):
+Instalação com escopo de projeto (execute na raiz do projeto):
 ```bash
 DSH_SKILLS_DIR=.dsh/skills ./scripts/install.sh --tool dsh
 ```
 
-Activate in DeepSeek Harness — user- and model-invocable by default:
+Ative no DeepSeek Harness — invocável pelo usuário e pelo modelo por padrão:
 ```
-/agency-frontend-developer review this React component
+/agency-frontend-developer revise este componente React
 ```
 
-See [integrations/dsh/README.md](integrations/dsh/README.md) for details.
+Veja [integrations/dsh/README.md](integrations/dsh/README.md) para mais detalhes.
 </details>
 
 ---
 
-### Regenerating After Changes
+### Regerando após mudanças
 
-When you add new agents or edit existing ones, regenerate all integration files:
+Quando você adicionar novos agentes ou editar os existentes, regenere todos os arquivos de integração:
 
 ```bash
-./scripts/convert.sh                    # regenerate all (serial)
-./scripts/convert.sh --parallel         # regenerate all in parallel (faster)
-./scripts/convert.sh --tool codex       # regenerate just one tool
-./scripts/convert.sh --tool cursor      # regenerate just one tool
+./scripts/convert.sh                    # regenera tudo (serial)
+./scripts/convert.sh --parallel         # regenera tudo em paralelo (mais rápido)
+./scripts/convert.sh --tool codex       # regenera apenas uma ferramenta
+./scripts/convert.sh --tool cursor      # regenera apenas uma ferramenta
 ```
 
 ---
 
-## 🗺️ Roadmap
+## 🗺️ Roteiro (Roadmap)
 
-- [ ] Interactive agent selector web tool
-- [x] Multi-agent workflow examples -- see [examples/](examples/)
-- [x] Multi-tool integration scripts (Claude Code, GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Qwen Code, Kimi Code, Codex, Osaurus, Hermes)
-- [ ] Video tutorials on agent design
-- [ ] Community agent marketplace
-- [ ] Agent "personality quiz" for project matching
-- [ ] "Agent of the Week" showcase series
+- [ ] Ferramenta web interativa de seleção de agentes
+- [x] Exemplos de workflow multiagente -- veja [examples/](examples/)
+- [x] Scripts de integração multi-ferramenta (Claude Code, GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Qwen Code, Kimi Code, Codex, Osaurus, Hermes)
+- [ ] Tutoriais em vídeo sobre design de agentes
+- [ ] Marketplace comunitário de agentes
+- [ ] "Quiz de personalidade" de agente para combinar com projetos
+- [ ] Série de vitrine "Agente da Semana"
 
 ---
 
-## 🌐 Community Translations & Localizations
+## 🌐 Traduções e Localizações da Comunidade (Community Translations & Localizations)
 
-Community-maintained translations and regional adaptations. These are independently maintained -- see each repo for coverage and version compatibility.
+Traduções e adaptações regionais mantidas pela comunidade. Elas são mantidas de forma independente -- veja cada repositório para saber a cobertura e a compatibilidade de versão.
 
-| Language | Maintainer | Link | Notes |
+| Idioma | Mantenedor | Link | Notas |
 |----------|-----------|------|-------|
-| 🇨🇳 简体中文 (zh-CN) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 141 translated agents + 46 China-market originals |
-| 🇨🇳 简体中文 (zh-CN) | [@dsclca12](https://github.com/dsclca12) | [agent-teams](https://github.com/dsclca12/agent-teams) | Independent translation with Bilibili, WeChat, Xiaohongshu localization |
-| 🇧🇷 Português brasileiro (pt-BR) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-pt-BR](https://github.com/jnMetaCode/agency-agents-pt-BR) | 184 upstream agents translated; Brazil-market PRs welcome |
-| 🇷🇺 Русский (ru) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-ru](https://github.com/jnMetaCode/agency-agents-ru) | 184 upstream agents translated; Russia-market PRs welcome |
-| 🇮🇩 Bahasa Indonesia (id) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-id](https://github.com/jnMetaCode/agency-agents-id) | 184 upstream agents translated; Indonesia-market PRs welcome |
-| 🇸🇦 العربية (ar) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-ar](https://github.com/jnMetaCode/agency-agents-ar) | 184 upstream agents translated; Arabic-market PRs welcome |
-| 🇰🇷 한국어 (ko) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-ko](https://github.com/jnMetaCode/agency-agents-ko) | 184 upstream agents fully translated; Korea-specific PRs welcome |
-| 🇯🇵 日本語 (ja-JP) | [@sscodeai](https://github.com/sscodeai) | [agency-agents-ja](https://github.com/sscodeai/agency-agents-ja) | 281 Japan-localized agents + 97 Japan-market originals + 27 workflows |
-| 🇻🇳 Tiếng Việt (vi-VN) | [@rodonguyen](https://github.com/rodonguyen) | [agency-agents](https://github.com/rodonguyen/agency-agents) | Starter Vietnamese localization focused on README, quick start, and high-use docs |
+| 🇨🇳 简体中文 (zh-CN) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 141 agentes traduzidos + 46 originais para o mercado chinês |
+| 🇨🇳 简体中文 (zh-CN) | [@dsclca12](https://github.com/dsclca12) | [agent-teams](https://github.com/dsclca12/agent-teams) | Tradução independente com localização para Bilibili, WeChat e Xiaohongshu |
+| 🇧🇷 Português brasileiro (pt-BR) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-pt-BR](https://github.com/jnMetaCode/agency-agents-pt-BR) | 184 agentes upstream traduzidos; PRs para o mercado brasileiro são bem-vindos |
+| 🇷🇺 Русский (ru) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-ru](https://github.com/jnMetaCode/agency-agents-ru) | 184 agentes upstream traduzidos; PRs para o mercado russo são bem-vindos |
+| 🇮🇩 Bahasa Indonesia (id) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-id](https://github.com/jnMetaCode/agency-agents-id) | 184 agentes upstream traduzidos; PRs para o mercado indonésio são bem-vindos |
+| 🇸🇦 العربية (ar) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-ar](https://github.com/jnMetaCode/agency-agents-ar) | 184 agentes upstream traduzidos; PRs para o mercado árabe são bem-vindos |
+| 🇰🇷 한국어 (ko) | [@jnMetaCode](https://github.com/jnMetaCode) | [agency-agents-ko](https://github.com/jnMetaCode/agency-agents-ko) | 184 agentes upstream totalmente traduzidos; PRs específicos da Coreia são bem-vindos |
+| 🇯🇵 日本語 (ja-JP) | [@sscodeai](https://github.com/sscodeai) | [agency-agents-ja](https://github.com/sscodeai/agency-agents-ja) | 281 agentes localizados para o Japão + 97 originais do mercado japonês + 27 workflows |
+| 🇻🇳 Tiếng Việt (vi-VN) | [@rodonguyen](https://github.com/rodonguyen) | [agency-agents](https://github.com/rodonguyen/agency-agents) | Localização inicial em vietnamita, focada no README, no quick start e nos docs mais usados |
 
-Want to add a translation? Open an issue and we'll link it here.
-
----
-
-## 📜 License
-
-MIT License - Use freely, commercially or personally. Attribution appreciated but not required.
+Quer adicionar uma tradução? Abra uma issue e vamos linká-la aqui.
 
 ---
 
-## 🙏 Acknowledgments
+## 📜 Licença (License)
 
-What started as a Reddit thread about AI agent specialization has grown into something remarkable — **230+ agents across every division**, supported by a community of contributors from around the world. Every agent in this repo exists because someone cared enough to write it, test it, and share it.
-
-To everyone who has opened a PR, filed an issue, started a Discussion, or simply tried an agent and told us what worked — thank you. You're the reason The Agency keeps getting better.
+Licença MIT - Use livremente, comercial ou pessoalmente. Atribuição é apreciada, mas não obrigatória.
 
 ---
 
-## 💬 Community
+## 🙏 Agradecimentos (Acknowledgments)
 
-- **GitHub Discussions**: [Share your success stories](https://github.com/msitarzewski/agency-agents/discussions)
-- **Issues**: [Report bugs or request features](https://github.com/msitarzewski/agency-agents/issues)
-- **Reddit**: Join the conversation on r/ClaudeAI
-- **Twitter/X**: Share with #TheAgency
+O que começou como uma thread no Reddit sobre especialização de agentes de IA cresceu e se tornou algo notável — **mais de 230 agentes em todas as divisões**, apoiados por uma comunidade de contribuidores do mundo inteiro. Cada agente neste repositório existe porque alguém se importou o suficiente para escrevê-lo, testá-lo e compartilhá-lo.
+
+A todos que abriram um PR, registraram uma issue, iniciaram uma Discussion ou simplesmente testaram um agente e contaram o que funcionou — obrigado. Você é o motivo pelo qual a The Agency continua melhorando.
 
 ---
 
-## 🚀 Get Started
+## 💬 Comunidade (Community)
 
-1. **Browse** the agents above and find specialists for your needs
-2. **Copy** the agents to `~/.claude/agents/` for Claude Code integration
-3. **Activate** agents by referencing them in your Claude conversations
-4. **Customize** agent personalities and workflows for your specific needs
-5. **Share** your results and contribute back to the community
+- **GitHub Discussions**: [Compartilhe suas histórias de sucesso](https://github.com/msitarzewski/agency-agents/discussions)
+- **Issues**: [Reporte bugs ou peça funcionalidades](https://github.com/msitarzewski/agency-agents/issues)
+- **Reddit**: Participe da conversa em r/ClaudeAI
+- **Twitter/X**: Compartilhe com #TheAgency
+
+---
+
+## 🚀 Comece Agora (Get Started)
+
+1. **Navegue** pelos agentes acima e encontre especialistas para o que você precisa
+2. **Copie** os agentes para `~/.claude/agents/` para a integração com o Claude Code
+3. **Ative** os agentes referenciando-os nas suas conversas com o Claude
+4. **Customize** as personalidades e os workflows dos agentes para as suas necessidades
+5. **Compartilhe** seus resultados e contribua com a comunidade
 
 ---
 
 <div align="center">
 
-**🎭 The Agency: Your AI Dream Team Awaits 🎭**
+**🎭 The Agency: Seu Time dos Sonhos de IA Espera por Você 🎭**
 
-[⭐ Star this repo](https://github.com/msitarzewski/agency-agents) • [🍴 Fork it](https://github.com/msitarzewski/agency-agents/fork) • [🐛 Report an issue](https://github.com/msitarzewski/agency-agents/issues) • [❤️ Sponsor](https://github.com/sponsors/msitarzewski)
+[⭐ Dê uma estrela no repo](https://github.com/msitarzewski/agency-agents) • [🍴 Faça um fork](https://github.com/msitarzewski/agency-agents/fork) • [🐛 Reporte uma issue](https://github.com/msitarzewski/agency-agents/issues) • [❤️ Seja patrocinador](https://github.com/sponsors/msitarzewski)
 
-Made with ❤️ by the community, for the community
+Feito com ❤️ pela comunidade, para a comunidade
 
 </div>
