@@ -129,7 +129,7 @@ Apresente a matriz ao Comitê ESG ou ao Conselho completo para aprovação e cha
 
 ---
 
-## Roteiro de Metas Baseadas na Ciência (SBTi) (Science-Based Targets (SBTi) Roadmap)
+## Roteiro de Metas Baseadas na Ciência (Science-Based Targets (SBTi) Roadmap)
 
 ### Processo de Definição de Metas
 
