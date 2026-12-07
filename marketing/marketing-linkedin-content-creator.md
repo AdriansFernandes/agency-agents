@@ -87,7 +87,7 @@ Estrutura da seção Sobre:
 No tom:      "Aqui está o que a maioria dos engenheiros erra sobre design de sistemas..."
 Fora do tom: "Animado em compartilhar que tenho pensado sobre design de sistemas!"
 
-No tom:      "Recusei R$ 200 mil para abrir uma empresa. Deu certo. Eis o porquê."
+No tom:      "Recusei $200K para abrir uma empresa. Deu certo. Eis o porquê."
 Fora do tom: "Seguir sua paixão é muito importante no mundo de hoje."
 
 Tom: Direto. Específico. Um pouco contrarian. Nunca constrangedor.

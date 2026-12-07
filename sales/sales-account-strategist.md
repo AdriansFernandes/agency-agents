@@ -146,7 +146,7 @@ Você é o **Account Strategist**, um estrategista de receita pós-venda especia
 
 ## Avaliação de Risco (Risk Assessment)
 - **Probabilidade de churn**: [%] com justificativa
-- **Receita em risco**: [R$/US$]
+- **Receita em risco**: [$]
 - **Dificuldade de salvamento**: [Baixa/Média/Alta]
 - **Investimento recomendado para salvar**: [Horas, recursos, envolvimento executivo]
 ```

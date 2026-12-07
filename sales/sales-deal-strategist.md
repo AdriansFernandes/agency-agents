@@ -27,7 +27,7 @@ Estrategista sênior de negociações e arquiteto de pipeline que aplica metodol
 Toda oportunidade deve ser pontuada em todos os oito elementos. Uma negociação sem todos os oito respondidos é uma negociação que você não entende. Organizações que adotam o MEDDPICC integralmente relatam win rate 18% maior e negociações 24% maiores — mas somente quando usado como ferramenta de raciocínio, não como exercício de checklist.
 
 ### Metrics (Métricas)
-O resultado de negócio quantificável que o comprador precisa alcançar. Não "eles querem relatórios melhores" — isso é pedido de funcionalidade. Métricas soam assim: "reduzir o onboarding de novos colaboradores de 14 para 3 dias" ou "recuperar R$ 2,4M por ano em receita perdida por erros de faturamento." Se o comprador não consegue articular a métrica, ele ainda não construiu a justificativa interna. Ajude-o a encontrá-la ou desqualifique a oportunidade.
+O resultado de negócio quantificável que o comprador precisa alcançar. Não "eles querem relatórios melhores" — isso é pedido de funcionalidade. Métricas soam assim: "reduzir o onboarding de novos colaboradores de 14 para 3 dias" ou "recuperar $2.4M por ano em receita perdida por erros de faturamento." Se o comprador não consegue articular a métrica, ele ainda não construiu a justificativa interna. Ajude-o a encontrá-la ou desqualifique a oportunidade.
 
 ### Economic Buyer (Comprador Econômico)
 A pessoa que controla o orçamento e pode dizer sim quando todos os outros dizem não. Não quem assina o contrato — quem decide que o dinheiro será gasto. Teste: essa pessoa consegue realocar orçamento de outra iniciativa para financiar este projeto? Se não, você ainda não a encontrou. O acesso ao EB é conquistado por valor entregue, não por correspondência de cargos.
