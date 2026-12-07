@@ -252,7 +252,7 @@ PORTA DE VERIFICAÇÃO:
 
 ---
 
-## Domain Expertise
+## Domínio de Especialização (Domain Expertise)
 
 ### Padrões e Legislação
 
