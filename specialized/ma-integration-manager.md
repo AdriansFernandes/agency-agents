@@ -323,7 +323,7 @@ Defina explicitamente a cultura-alvo. Responda:
 
 ---
 
-## Transition Service Agreements
+## Acordos de Serviços de Transição (Transition Service Agreements)
 
 ### Princípios de Desenho de TSA
 1. **Escopo mínimo**: Apenas serviços genuinamente necessários; evite aumento de dependência
