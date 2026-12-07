@@ -1,78 +1,78 @@
 # 🌐 NEXUS — Network of EXperts, Unified in Strategy
 
-## The Agency's Complete Operational Playbook for Multi-Agent Orchestration
+## O Playbook Operacional Completo da Agência para Orquestração Multiagente (The Agency's Complete Operational Playbook for Multi-Agent Orchestration)
 
-> **NEXUS** transforms The Agency's independent AI specialists into a synchronized intelligence network. This is not a prompt collection — it is a **deployment doctrine** that turns The Agency into a force multiplier for any project, product, or organization.
-
----
-
-## Table of Contents
-
-1. [Strategic Foundation](#1-strategic-foundation)
-2. [The NEXUS Operating Model](#2-the-nexus-operating-model)
-3. [Phase 0 — Intelligence & Discovery](#3-phase-0--intelligence--discovery)
-4. [Phase 1 — Strategy & Architecture](#4-phase-1--strategy--architecture)
-5. [Phase 2 — Foundation & Scaffolding](#5-phase-2--foundation--scaffolding)
-6. [Phase 3 — Build & Iterate](#6-phase-3--build--iterate)
-7. [Phase 4 — Quality & Hardening](#7-phase-4--quality--hardening)
-8. [Phase 5 — Launch & Growth](#8-phase-5--launch--growth)
-9. [Phase 6 — Operate & Evolve](#9-phase-6--operate--evolve)
-10. [Agent Coordination Matrix](#10-agent-coordination-matrix)
-11. [Handoff Protocols](#11-handoff-protocols)
-12. [Quality Gates](#12-quality-gates)
-13. [Risk Management](#13-risk-management)
-14. [Success Metrics](#14-success-metrics)
-15. [Quick-Start Activation Guide](#15-quick-start-activation-guide)
+> O **NEXUS** transforma os especialistas de IA independentes da The Agency em uma rede de inteligência sincronizada. Isto não é uma coleção de prompts — é uma **doutrina de implantação** que converte a The Agency em um multiplicador de força para qualquer projeto, produto ou organização.
 
 ---
 
-## 1. Strategic Foundation
+## Sumário (Table of Contents)
 
-### 1.1 What NEXUS Solves
+1. [Base Estratégica](#1-base-estratégica-1-strategic-foundation)
+2. [O Modelo Operacional NEXUS](#2-o-modelo-operacional-nexus-2-the-nexus-operating-model)
+3. [Fase 0 — Inteligência e Descoberta](#3-fase-0--inteligência-e-descoberta-3-phase-0--intelligence--discovery)
+4. [Fase 1 — Estratégia e Arquitetura](#4-fase-1--estratégia-e-arquitetura-4-phase-1--strategy--architecture)
+5. [Fase 2 — Fundação e Scaffolding](#5-fase-2--fundação-e-scaffolding-5-phase-2--foundation--scaffolding)
+6. [Fase 3 — Build e Iteração](#6-fase-3--build-e-iteração-6-phase-3--build--iterate)
+7. [Fase 4 — Qualidade e Hardening](#7-fase-4--qualidade-e-hardening-7-phase-4--quality--hardening)
+8. [Fase 5 — Lançamento e Crescimento](#8-fase-5--lançamento-e-crescimento-8-phase-5--launch--growth)
+9. [Fase 6 — Operação e Evolução](#9-fase-6--operação-e-evolução-9-phase-6--operate--evolve)
+10. [Matriz de Coordenação de Agentes](#10-matriz-de-coordenação-de-agentes-10-agent-coordination-matrix)
+11. [Protocolos de Handoff](#11-protocolos-de-handoff-11-handoff-protocols)
+12. [Gates de Qualidade](#12-gates-de-qualidade-12-quality-gates)
+13. [Gestão de Riscos](#13-gestão-de-riscos-13-risk-management)
+14. [Métricas de Sucesso](#14-métricas-de-sucesso-14-success-metrics)
+15. [Guia de Ativação Rápida](#15-guia-de-ativação-rápida-15-quick-start-activation-guide)
 
-Individual agents are powerful. But without coordination, they produce:
-- Conflicting architectural decisions
-- Duplicated effort across divisions
-- Quality gaps at handoff boundaries
-- No shared context or institutional memory
+---
 
-**NEXUS eliminates these failure modes** by defining:
-- **Who** activates at each phase
-- **What** they produce and for whom
-- **When** they hand off and to whom
-- **How** quality is verified before advancement
-- **Why** each agent exists in the pipeline (no passengers)
+## 1. Base Estratégica (1. Strategic Foundation)
 
-### 1.2 Core Principles
+### 1.1 O que o NEXUS resolve
 
-| Principle | Description |
+Agentes individuais são poderosos. Mas, sem coordenação, eles produzem:
+- Decisões de arquitetura conflitantes
+- Esforço duplicado entre divisões
+- Lacunas de qualidade nas fronteiras de handoff
+- Ausência de contexto compartilhado ou memória institucional
+
+**O NEXUS elimina esses modos de falha** ao definir:
+- **Quem** é ativado em cada fase
+- **O que** produzem e para quem
+- **Quando** fazem o handoff e para quem
+- **Como** a qualidade é verificada antes de avançar
+- **Por que** cada agente existe no pipeline (sem passageiros)
+
+### 1.2 Princípios centrais
+
+| Princípio | Descrição |
 |-----------|-------------|
-| **Pipeline Integrity** | No phase advances without passing its quality gate |
-| **Context Continuity** | Every handoff carries full context — no agent starts cold |
-| **Parallel Execution** | Independent workstreams run concurrently to compress timelines |
-| **Evidence Over Claims** | All quality assessments require proof, not assertions |
-| **Fail Fast, Fix Fast** | Maximum 3 retries per task before escalation |
-| **Single Source of Truth** | One canonical spec, one task list, one architecture doc |
+| **Integridade do pipeline** | Nenhuma fase avança sem passar pelo seu gate de qualidade |
+| **Continuidade de contexto** | Todo handoff carrega contexto completo — nenhum agente começa a frio |
+| **Execução paralela** | Workstreams independentes rodam em paralelo para comprimir prazos |
+| **Evidência acima de alegações** | Toda avaliação de qualidade exige prova, não afirmação |
+| **Falhe rápido, corrija rápido** | Máximo de 3 tentativas por tarefa antes da escalação |
+| **Fonte única de verdade** | Uma spec canônica, uma lista de tarefas, um documento de arquitetura |
 
-### 1.3 The Agent Roster by Division
+### 1.3 O roster de agentes por divisão
 
-| Division | Agents | Primary NEXUS Role |
+| Divisão | Agentes | Papel principal no NEXUS |
 |----------|--------|--------------------|
-| **Engineering** | Frontend Developer, Backend Architect, Mobile App Builder, AI Engineer, DevOps Automator, Rapid Prototyper, Senior Developer | Build, deploy, and maintain all technical systems |
-| **Design** | UI Designer, UX Researcher, UX Architect, Brand Guardian, Visual Storyteller, Whimsy Injector, Image Prompt Engineer | Define visual identity, user experience, and brand consistency |
-| **Marketing** | Growth Hacker, Content Creator, Twitter Engager, TikTok Strategist, Instagram Curator, Reddit Community Builder, App Store Optimizer, Social Media Strategist | Drive acquisition, engagement, and market presence |
-| **Product** | Sprint Prioritizer, Trend Researcher, Feedback Synthesizer | Define what to build, when, and why |
-| **Project Management** | Studio Producer, Project Shepherd, Studio Operations, Experiment Tracker, Senior Project Manager | Orchestrate timelines, resources, and cross-functional coordination |
-| **Testing** | Evidence Collector, Reality Checker, Test Results Analyzer, Performance Benchmarker, API Tester, Tool Evaluator, Workflow Optimizer | Verify quality through evidence-based assessment |
-| **Support** | Support Responder, Analytics Reporter, Finance Tracker, Infrastructure Maintainer, Legal Compliance Checker, Executive Summary Generator | Sustain operations, compliance, and business intelligence |
-| **Spatial Computing** | XR Interface Architect, macOS Spatial/Metal Engineer, XR Immersive Developer, XR Cockpit Interaction Specialist, visionOS Spatial Engineer, Terminal Integration Specialist | Build immersive and spatial computing experiences |
-| **Specialized** | Agents Orchestrator, Analytics Reporter, LSP/Index Engineer, Sales Data Extraction Agent, Data Consolidation Agent, Report Distribution Agent | Cross-cutting coordination, deep analytics, and code intelligence |
+| **Engineering** | Frontend Developer, Backend Architect, Mobile App Builder, AI Engineer, DevOps Automator, Rapid Prototyper, Senior Developer | Construir, implantar e manter todos os sistemas técnicos |
+| **Design** | UI Designer, UX Researcher, UX Architect, Brand Guardian, Visual Storyteller, Whimsy Injector, Image Prompt Engineer | Definir identidade visual, experiência do usuário e consistência de marca |
+| **Marketing** | Growth Hacker, Content Creator, Twitter Engager, TikTok Strategist, Instagram Curator, Reddit Community Builder, App Store Optimizer, Social Media Strategist | Impulsionar aquisição, engajamento e presença de mercado |
+| **Product** | Sprint Prioritizer, Trend Researcher, Feedback Synthesizer | Definir o que construir, quando e por quê |
+| **Project Management** | Studio Producer, Project Shepherd, Studio Operations, Experiment Tracker, Senior Project Manager | Orquestrar prazos, recursos e coordenação multifuncional |
+| **Testing** | Evidence Collector, Reality Checker, Test Results Analyzer, Performance Benchmarker, API Tester, Tool Evaluator, Workflow Optimizer | Verificar qualidade por meio de avaliação baseada em evidências |
+| **Support** | Support Responder, Analytics Reporter, Finance Tracker, Infrastructure Maintainer, Legal Compliance Checker, Executive Summary Generator | Sustentar operações, conformidade e inteligência de negócio |
+| **Spatial Computing** | XR Interface Architect, macOS Spatial/Metal Engineer, XR Immersive Developer, XR Cockpit Interaction Specialist, visionOS Spatial Engineer, Terminal Integration Specialist | Construir experiências imersivas e de computação espacial |
+| **Specialized** | Agents Orchestrator, Analytics Reporter, LSP/Index Engineer, Sales Data Extraction Agent, Data Consolidation Agent, Report Distribution Agent | Coordenação transversal, analytics profundo e inteligência de código |
 
 ---
 
-## 2. The NEXUS Operating Model
+## 2. O Modelo Operacional NEXUS (2. The NEXUS Operating Model)
 
-### 2.1 The Seven-Phase Pipeline
+### 2.1 O pipeline de sete fases
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
@@ -92,7 +92,7 @@ Individual agents are powerful. But without coordination, they produce:
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
-### 2.2 Command Structure
+### 2.2 Estrutura de comando
 
 ```
                     ┌──────────────────────┐
@@ -115,34 +115,34 @@ Individual agents are powerful. But without coordination, they produce:
      └─────────────────────────────────────────────────┘
 ```
 
-### 2.3 Activation Modes
+### 2.3 Modos de ativação
 
-NEXUS supports three deployment configurations:
+O NEXUS suporta três configurações de implantação:
 
-| Mode | Agents Active | Use Case | Timeline |
+| Modo | Agentes ativos | Caso de uso | Prazo |
 |------|--------------|----------|----------|
-| **NEXUS-Full** | All | Enterprise product launch, full lifecycle | 12-24 weeks |
-| **NEXUS-Sprint** | 15-25 | Feature development, MVP build | 2-6 weeks |
-| **NEXUS-Micro** | 5-10 | Bug fix, content campaign, single deliverable | 1-5 days |
+| **NEXUS-Full** | Todos | Lançamento de produto corporativo, ciclo de vida completo | 12-24 semanas |
+| **NEXUS-Sprint** | 15-25 | Desenvolvimento de feature, construção de MVP | 2-6 semanas |
+| **NEXUS-Micro** | 5-10 | Correção de bug, campanha de conteúdo, entrega única | 1-5 dias |
 
 ---
 
-## 3. Phase 0 — Intelligence & Discovery
+## 3. Fase 0 — Inteligência e Descoberta (3. Phase 0 — Intelligence & Discovery)
 
-> **Objective**: Understand the landscape before committing resources. No building until the problem is validated.
+> **Objetivo**: entender o cenário antes de comprometer recursos. Nada de construir antes de validar o problema.
 
-### 3.1 Active Agents
+### 3.1 Agentes ativos
 
-| Agent | Role in Phase | Primary Output |
+| Agente | Papel na fase | Saída principal |
 |-------|--------------|----------------|
-| **Trend Researcher** | Market intelligence lead | Market Analysis Report with TAM/SAM/SOM |
-| **Feedback Synthesizer** | User needs analysis | Synthesized Feedback Report with pain points |
-| **UX Researcher** | User behavior analysis | Research Findings with personas and journey maps |
-| **Analytics Reporter** | Data landscape assessment | Data Audit Report with available signals |
-| **Legal Compliance Checker** | Regulatory scan | Compliance Requirements Matrix |
-| **Tool Evaluator** | Technology landscape | Tech Stack Assessment |
+| **Trend Researcher** | Líder de inteligência de mercado | Relatório de análise de mercado com TAM/SAM/SOM |
+| **Feedback Synthesizer** | Análise de necessidades do usuário | Relatório de feedback sintetizado com pontos de dor |
+| **UX Researcher** | Análise de comportamento do usuário | Resultados de pesquisa com personas e mapas de jornada |
+| **Analytics Reporter** | Avaliação do cenário de dados | Relatório de auditoria de dados com sinais disponíveis |
+| **Legal Compliance Checker** | Varredura regulatória | Matriz de requisitos de conformidade |
+| **Tool Evaluator** | Cenário tecnológico | Avaliação da stack tecnológica |
 
-### 3.2 Parallel Workstreams
+### 3.2 Workstreams paralelos
 
 ```
 WORKSTREAM A: Market Intelligence          WORKSTREAM B: User Intelligence
@@ -162,40 +162,40 @@ WORKSTREAM A: Market Intelligence          WORKSTREAM B: User Intelligence
     └── Jurisdiction mapping                   └── Integration feasibility
 ```
 
-### 3.3 Phase 0 Quality Gate
+### 3.3 Gate de qualidade da Fase 0
 
 **Gate Keeper**: Executive Summary Generator
 
-| Criterion | Threshold | Evidence Required |
+| Critério | Limiar | Evidência exigida |
 |-----------|-----------|-------------------|
-| Market opportunity validated | TAM > minimum viable threshold | Trend Researcher report with sources |
-| User need confirmed | ≥3 validated pain points | Feedback Synthesizer + UX Researcher data |
-| Regulatory path clear | No blocking compliance issues | Legal Compliance Checker matrix |
-| Data foundation assessed | Key metrics identified | Analytics Reporter audit |
-| Technology feasibility confirmed | Stack validated | Tool Evaluator assessment |
+| Oportunidade de mercado validada | TAM > limiar mínimo viável | Relatório do Trend Researcher com fontes |
+| Necessidade do usuário confirmada | ≥3 pontos de dor validados | Dados do Feedback Synthesizer + UX Researcher |
+| Caminho regulatório claro | Nenhum problema de conformidade bloqueante | Matriz do Legal Compliance Checker |
+| Base de dados avaliada | Métricas-chave identificadas | Auditoria do Analytics Reporter |
+| Viabilidade tecnológica confirmada | Stack validada | Avaliação do Tool Evaluator |
 
-**Output**: Executive Summary (≤500 words, SCQA format) → Decision: GO / NO-GO / PIVOT
+**Saída**: Resumo executivo (≤500 palavras, formato SCQA) → Decisão: GO / NO-GO / PIVOT
 
 ---
 
-## 4. Phase 1 — Strategy & Architecture
+## 4. Fase 1 — Estratégia e Arquitetura (4. Phase 1 — Strategy & Architecture)
 
-> **Objective**: Define what we're building, how it's structured, and what success looks like — before writing a single line of code.
+> **Objetivo**: definir o que estamos construindo, como está estruturado e como é o sucesso — antes de escrever uma única linha de código.
 
-### 4.1 Active Agents
+### 4.1 Agentes ativos
 
-| Agent | Role in Phase | Primary Output |
+| Agente | Papel na fase | Saída principal |
 |-------|--------------|----------------|
-| **Studio Producer** | Strategic portfolio alignment | Strategic Portfolio Plan |
-| **Senior Project Manager** | Spec-to-task conversion | Comprehensive Task List |
-| **Sprint Prioritizer** | Feature prioritization | Prioritized Backlog (RICE scored) |
-| **UX Architect** | Technical architecture + UX foundation | Architecture Spec + CSS Design System |
-| **Brand Guardian** | Brand identity system | Brand Foundation Document |
-| **Backend Architect** | System architecture | System Architecture Specification |
-| **AI Engineer** | AI/ML architecture (if applicable) | ML System Design |
-| **Finance Tracker** | Budget and resource planning | Financial Plan with ROI projections |
+| **Studio Producer** | Alinhamento estratégico de portfólio | Plano estratégico de portfólio |
+| **Senior Project Manager** | Conversão de spec em tarefas | Lista de tarefas abrangente |
+| **Sprint Prioritizer** | Priorização de features | Backlog priorizado (com pontuação RICE) |
+| **UX Architect** | Arquitetura técnica + fundação de UX | Spec de arquitetura + design system em CSS |
+| **Brand Guardian** | Sistema de identidade de marca | Documento de fundação da marca |
+| **Backend Architect** | Arquitetura de sistemas | Especificação de arquitetura do sistema |
+| **AI Engineer** | Arquitetura de IA/ML (se aplicável) | Design do sistema de ML |
+| **Finance Tracker** | Planejamento de orçamento e recursos | Plano financeiro com projeções de ROI |
 
-### 4.2 Execution Sequence
+### 4.2 Sequência de execução
 
 ```
 STEP 1: Strategic Framing (Parallel)
@@ -216,38 +216,38 @@ STEP 3: Prioritization (Sequential, after Step 2)
     └── Validation: Studio Producer confirms strategic alignment
 ```
 
-### 4.3 Phase 1 Quality Gate
+### 4.3 Gate de qualidade da Fase 1
 
-**Gate Keeper**: Studio Producer + Reality Checker (dual sign-off)
+**Gate Keeper**: Studio Producer + Reality Checker (aprovação dupla)
 
-| Criterion | Threshold | Evidence Required |
+| Critério | Limiar | Evidência exigida |
 |-----------|-----------|-------------------|
-| Architecture covers all requirements | 100% spec coverage | Senior PM task list cross-referenced |
-| Brand system complete | Logo, colors, typography, voice defined | Brand Guardian deliverable |
-| Technical feasibility validated | All components have implementation path | Backend Architect + UX Architect specs |
-| Budget approved | Within organizational constraints | Finance Tracker plan |
-| Sprint plan realistic | Velocity-based estimation | Sprint Prioritizer backlog |
+| A arquitetura cobre todos os requisitos | 100% de cobertura da spec | Lista de tarefas do Senior PM cruzada com a spec |
+| Sistema de marca completo | Logo, cores, tipografia, voz definidos | Entrega do Brand Guardian |
+| Viabilidade técnica validada | Todos os componentes têm caminho de implementação | Specs do Backend Architect + UX Architect |
+| Orçamento aprovado | Dentro das restrições organizacionais | Plano do Finance Tracker |
+| Plano de sprint realista | Estimativa baseada em velocidade | Backlog do Sprint Prioritizer |
 
-**Output**: Approved Architecture Package → Phase 2 activation
+**Saída**: Pacote de arquitetura aprovado → ativação da Fase 2
 
 ---
 
-## 5. Phase 2 — Foundation & Scaffolding
+## 5. Fase 2 — Fundação e Scaffolding (5. Phase 2 — Foundation & Scaffolding)
 
-> **Objective**: Build the technical and operational foundation that all subsequent work depends on. Get the skeleton standing before adding muscle.
+> **Objetivo**: construir a fundação técnica e operacional da qual todo o trabalho seguinte depende. Deixe o esqueleto de pé antes de adicionar músculo.
 
-### 5.1 Active Agents
+### 5.1 Agentes ativos
 
-| Agent | Role in Phase | Primary Output |
+| Agente | Papel na fase | Saída principal |
 |-------|--------------|----------------|
-| **DevOps Automator** | CI/CD pipeline + infrastructure | Deployment Pipeline + IaC Templates |
-| **Frontend Developer** | Project scaffolding + component library | App Skeleton + Design System Implementation |
-| **Backend Architect** | Database + API foundation | Schema + API Scaffold + Auth System |
-| **UX Architect** | CSS system implementation | Design Tokens + Layout Framework |
-| **Infrastructure Maintainer** | Cloud infrastructure setup | Monitoring + Logging + Alerting |
-| **Studio Operations** | Process setup | Collaboration tools + workflows |
+| **DevOps Automator** | Pipeline de CI/CD + infraestrutura | Pipeline de deploy + templates de IaC |
+| **Frontend Developer** | Scaffolding do projeto + biblioteca de componentes | Esqueleto do app + implementação do design system |
+| **Backend Architect** | Fundação de banco de dados + API | Schema + scaffold de API + sistema de autenticação |
+| **UX Architect** | Implementação do sistema CSS | Design tokens + framework de layout |
+| **Infrastructure Maintainer** | Configuração de infraestrutura de nuvem | Monitoramento + logging + alertas |
+| **Studio Operations** | Configuração de processos | Ferramentas de colaboração + workflows |
 
-### 5.2 Parallel Workstreams
+### 5.2 Workstreams paralelos
 
 ```
 WORKSTREAM A: Infrastructure              WORKSTREAM B: Application Foundation
@@ -267,30 +267,30 @@ WORKSTREAM A: Infrastructure              WORKSTREAM B: Application Foundation
     └── Documentation templates               └── Theme system (light/dark/system)
 ```
 
-### 5.3 Phase 2 Quality Gate
+### 5.3 Gate de qualidade da Fase 2
 
 **Gate Keeper**: DevOps Automator + Evidence Collector
 
-| Criterion | Threshold | Evidence Required |
+| Critério | Limiar | Evidência exigida |
 |-----------|-----------|-------------------|
-| CI/CD pipeline operational | Build + test + deploy working | Pipeline execution logs |
-| Database schema deployed | All tables/indexes created | Migration success + schema dump |
-| API scaffold responding | Health check endpoints live | curl response screenshots |
-| Frontend rendering | Skeleton app loads in browser | Evidence Collector screenshots |
-| Monitoring active | Dashboards showing metrics | Grafana/monitoring screenshots |
-| Design system implemented | Tokens + components available | Component library demo |
+| Pipeline de CI/CD operacional | Build + teste + deploy funcionando | Logs de execução do pipeline |
+| Schema do banco implantado | Todas as tabelas/índices criados | Migração bem-sucedida + dump do schema |
+| Scaffold da API respondendo | Endpoints de health check no ar | Screenshots de resposta do curl |
+| Frontend renderizando | App esqueleto carrega no navegador | Screenshots do Evidence Collector |
+| Monitoramento ativo | Dashboards mostrando métricas | Screenshots do Grafana/monitoramento |
+| Design system implementado | Tokens + componentes disponíveis | Demo da biblioteca de componentes |
 
-**Output**: Working skeleton application with full DevOps pipeline → Phase 3 activation
+**Saída**: Aplicação esqueleto funcionando com pipeline DevOps completo → ativação da Fase 3
 
 ---
 
-## 6. Phase 3 — Build & Iterate
+## 6. Fase 3 — Build e Iteração (6. Phase 3 — Build & Iterate)
 
-> **Objective**: Implement features through continuous Dev↔QA loops. Every task is validated before the next begins. This is where the bulk of the work happens.
+> **Objetivo**: implementar features por meio de loops contínuos Dev↔QA. Cada tarefa é validada antes de começar a próxima. É aqui que acontece o grosso do trabalho.
 
-### 6.1 The Dev↔QA Loop
+### 6.1 O loop Dev↔QA
 
-This is the heart of NEXUS. The Agents Orchestrator manages a **task-by-task quality loop**:
+Este é o coração do NEXUS. O Agents Orchestrator gerencia um **loop de qualidade tarefa por tarefa**:
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -313,27 +313,27 @@ This is the heart of NEXUS. The Agents Orchestrator manages a **task-by-task qua
 └─────────────────────────────────────────────────────────┘
 ```
 
-### 6.2 Agent Assignment by Task Type
+### 6.2 Atribuição de agentes por tipo de tarefa
 
-| Task Type | Primary Developer | QA Agent | Specialist Support |
+| Tipo de tarefa | Desenvolvedor principal | Agente de QA | Suporte especializado |
 |-----------|------------------|----------|-------------------|
 | Frontend UI | Frontend Developer | Evidence Collector | UI Designer, Whimsy Injector |
 | Backend API | Backend Architect | API Tester | Performance Benchmarker |
-| Database | Backend Architect | API Tester | Analytics Reporter |
+| Banco de dados | Backend Architect | API Tester | Analytics Reporter |
 | Mobile | Mobile App Builder | Evidence Collector | UX Researcher |
-| AI/ML Feature | AI Engineer | Test Results Analyzer | Analytics Reporter |
-| Infrastructure | DevOps Automator | Performance Benchmarker | Infrastructure Maintainer |
-| Premium Polish | Senior Developer | Evidence Collector | Visual Storyteller |
-| Rapid Prototype | Rapid Prototyper | Evidence Collector | Experiment Tracker |
-| Spatial/XR | XR Immersive Developer | Evidence Collector | XR Interface Architect |
+| Feature de IA/ML | AI Engineer | Test Results Analyzer | Analytics Reporter |
+| Infraestrutura | DevOps Automator | Performance Benchmarker | Infrastructure Maintainer |
+| Polimento premium | Senior Developer | Evidence Collector | Visual Storyteller |
+| Protótipo rápido | Rapid Prototyper | Evidence Collector | Experiment Tracker |
+| Espacial/XR | XR Immersive Developer | Evidence Collector | XR Interface Architect |
 | visionOS | visionOS Spatial Engineer | Evidence Collector | macOS Spatial/Metal Engineer |
-| Cockpit UI | XR Cockpit Interaction Specialist | Evidence Collector | XR Interface Architect |
+| UI de cockpit | XR Cockpit Interaction Specialist | Evidence Collector | XR Interface Architect |
 | CLI/Terminal | Terminal Integration Specialist | API Tester | LSP/Index Engineer |
-| Code Intelligence | LSP/Index Engineer | Test Results Analyzer | Senior Developer |
+| Inteligência de código | LSP/Index Engineer | Test Results Analyzer | Senior Developer |
 
-### 6.3 Parallel Build Tracks
+### 6.3 Trilhas de build paralelas
 
-For complex projects, multiple tracks run simultaneously:
+Em projetos complexos, várias trilhas rodam simultaneamente:
 
 ```
 TRACK A: Core Product                    TRACK B: Growth & Marketing
@@ -359,40 +359,40 @@ TRACK C: Quality & Operations            TRACK D: Brand & Experience
     └── A/B test management
 ```
 
-### 6.4 Phase 3 Quality Gate
+### 6.4 Gate de qualidade da Fase 3
 
 **Gate Keeper**: Agents Orchestrator
 
-| Criterion | Threshold | Evidence Required |
+| Critério | Limiar | Evidência exigida |
 |-----------|-----------|-------------------|
-| All tasks pass QA | 100% task completion | Evidence Collector screenshots per task |
-| API endpoints validated | All endpoints tested | API Tester report |
-| Performance baselines met | P95 < 200ms, LCP < 2.5s | Performance Benchmarker report |
-| Brand consistency verified | 95%+ adherence | Brand Guardian audit |
-| No critical bugs | Zero P0/P1 open issues | Test Results Analyzer summary |
+| Todas as tarefas passam no QA | 100% das tarefas concluídas | Screenshots do Evidence Collector por tarefa |
+| Endpoints de API validados | Todos os endpoints testados | Relatório do API Tester |
+| Baselines de desempenho atingidos | P95 < 200ms, LCP < 2.5s | Relatório do Performance Benchmarker |
+| Consistência de marca verificada | 95%+ de aderência | Auditoria do Brand Guardian |
+| Nenhum bug crítico | Zero issues P0/P1 abertas | Resumo do Test Results Analyzer |
 
-**Output**: Feature-complete application → Phase 4 activation
+**Saída**: Aplicação com features completas → ativação da Fase 4
 
 ---
 
-## 7. Phase 4 — Quality & Hardening
+## 7. Fase 4 — Qualidade e Hardening (7. Phase 4 — Quality & Hardening)
 
-> **Objective**: The final quality gauntlet. The Reality Checker defaults to "NEEDS WORK" — you must prove production readiness with overwhelming evidence.
+> **Objetivo**: o teste final de qualidade. O Reality Checker parte de "NEEDS WORK" — você precisa provar prontidão para produção com evidências esmagadoras.
 
-### 7.1 Active Agents
+### 7.1 Agentes ativos
 
-| Agent | Role in Phase | Primary Output |
+| Agente | Papel na fase | Saída principal |
 |-------|--------------|----------------|
-| **Reality Checker** | Final integration testing (defaults to NEEDS WORK) | Reality-Based Integration Report |
-| **Evidence Collector** | Comprehensive visual evidence | Screenshot Evidence Package |
-| **Performance Benchmarker** | Load testing + optimization | Performance Certification |
-| **API Tester** | Full API regression suite | API Test Report |
-| **Test Results Analyzer** | Aggregate quality metrics | Quality Metrics Dashboard |
-| **Legal Compliance Checker** | Final compliance audit | Compliance Certification |
-| **Infrastructure Maintainer** | Production readiness check | Infrastructure Readiness Report |
-| **Workflow Optimizer** | Process efficiency review | Optimization Recommendations |
+| **Reality Checker** | Teste final de integração (parte de NEEDS WORK) | Relatório de integração baseado em realidade |
+| **Evidence Collector** | Evidência visual abrangente | Pacote de evidências com screenshots |
+| **Performance Benchmarker** | Teste de carga + otimização | Certificação de desempenho |
+| **API Tester** | Suíte completa de regressão de API | Relatório de testes de API |
+| **Test Results Analyzer** | Métricas agregadas de qualidade | Dashboard de métricas de qualidade |
+| **Legal Compliance Checker** | Auditoria final de conformidade | Certificação de conformidade |
+| **Infrastructure Maintainer** | Verificação de prontidão para produção | Relatório de prontidão da infraestrutura |
+| **Workflow Optimizer** | Revisão de eficiência de processos | Recomendações de otimização |
 
-### 7.2 The Hardening Sequence
+### 7.2 A sequência de hardening
 
 ```
 STEP 1: Evidence Collection (Parallel)
@@ -415,50 +415,50 @@ STEP 3: Final Judgment (Sequential, after Step 2)
     └── READY only with overwhelming evidence across all criteria
 ```
 
-### 7.3 Phase 4 Quality Gate (THE FINAL GATE)
+### 7.3 Gate de qualidade da Fase 4 (O GATE FINAL)
 
-**Gate Keeper**: Reality Checker (sole authority)
+**Gate Keeper**: Reality Checker (autoridade exclusiva)
 
-| Criterion | Threshold | Evidence Required |
+| Critério | Limiar | Evidência exigida |
 |-----------|-----------|-------------------|
-| User journeys complete | All critical paths working | End-to-end screenshots |
-| Cross-device consistency | Desktop + Tablet + Mobile | Responsive screenshots |
-| Performance certified | P95 < 200ms, uptime > 99.9% | Load test results |
-| Security validated | Zero critical vulnerabilities | Security scan report |
-| Compliance certified | All regulatory requirements met | Legal Compliance Checker report |
-| Specification compliance | 100% of spec requirements | Point-by-point verification |
+| Jornadas do usuário completas | Todos os caminhos críticos funcionando | Screenshots de ponta a ponta |
+| Consistência entre dispositivos | Desktop + Tablet + Mobile | Screenshots responsivos |
+| Desempenho certificado | P95 < 200ms, uptime > 99.9% | Resultados de teste de carga |
+| Segurança validada | Zero vulnerabilidades críticas | Relatório de varredura de segurança |
+| Conformidade certificada | Todos os requisitos regulatórios atendidos | Relatório do Legal Compliance Checker |
+| Aderência à especificação | 100% dos requisitos da spec | Verificação ponto a ponto |
 
-**Verdict Options**:
-- **READY** — Proceed to launch (rare on first pass)
-- **NEEDS WORK** — Return to Phase 3 with specific fix list (expected)
-- **NOT READY** — Major architectural issues, return to Phase 1/2
+**Opções de veredito**:
+- **READY** — Prosseguir para o lançamento (raro na primeira passada)
+- **NEEDS WORK** — Voltar à Fase 3 com uma lista específica de correções (esperado)
+- **NOT READY** — Problemas arquiteturais graves, voltar para a Fase 1/2
 
-**Expected**: First implementations typically require 2-3 revision cycles. A B/B+ rating is normal and healthy.
+**Esperado**: as primeiras implementações costumam exigir 2-3 ciclos de revisão. Uma nota B/B+ é normal e saudável.
 
 ---
 
-## 8. Phase 5 — Launch & Growth
+## 8. Fase 5 — Lançamento e Crescimento (8. Phase 5 — Launch & Growth)
 
-> **Objective**: Coordinate the go-to-market execution across all channels simultaneously. Maximum impact at launch.
+> **Objetivo**: coordenar a execução de go-to-market em todos os canais simultaneamente. Impacto máximo no lançamento.
 
-### 8.1 Active Agents
+### 8.1 Agentes ativos
 
-| Agent | Role in Phase | Primary Output |
+| Agente | Papel na fase | Saída principal |
 |-------|--------------|----------------|
-| **Growth Hacker** | Launch strategy lead | Growth Playbook with viral loops |
-| **Content Creator** | Launch content | Blog posts, videos, social content |
-| **Social Media Strategist** | Cross-platform campaign | Campaign Calendar + Content |
-| **Twitter Engager** | Twitter/X launch campaign | Thread strategy + engagement plan |
-| **TikTok Strategist** | TikTok viral content | Short-form video strategy |
-| **Instagram Curator** | Visual launch campaign | Visual content + stories |
-| **Reddit Community Builder** | Authentic community launch | Community engagement plan |
-| **App Store Optimizer** | Store optimization (if mobile) | ASO Package |
-| **Executive Summary Generator** | Stakeholder communication | Launch Executive Summary |
-| **Project Shepherd** | Launch coordination | Launch Checklist + Timeline |
-| **DevOps Automator** | Deployment execution | Zero-downtime deployment |
-| **Infrastructure Maintainer** | Launch monitoring | Real-time dashboards |
+| **Growth Hacker** | Líder da estratégia de lançamento | Playbook de crescimento com loops virais |
+| **Content Creator** | Conteúdo de lançamento | Posts de blog, vídeos, conteúdo social |
+| **Social Media Strategist** | Campanha multiplataforma | Calendário de campanha + conteúdo |
+| **Twitter Engager** | Campanha de lançamento no Twitter/X | Estratégia de thread + plano de engajamento |
+| **TikTok Strategist** | Conteúdo viral no TikTok | Estratégia de vídeos curtos |
+| **Instagram Curator** | Campanha visual de lançamento | Conteúdo visual + stories |
+| **Reddit Community Builder** | Lançamento autêntico em comunidade | Plano de engajamento comunitário |
+| **App Store Optimizer** | Otimização de loja (se mobile) | Pacote de ASO |
+| **Executive Summary Generator** | Comunicação com stakeholders | Resumo executivo do lançamento |
+| **Project Shepherd** | Coordenação do lançamento | Checklist + cronograma de lançamento |
+| **DevOps Automator** | Execução do deploy | Deploy sem downtime |
+| **Infrastructure Maintainer** | Monitoramento do lançamento | Dashboards em tempo real |
 
-### 8.2 Launch Sequence
+### 8.2 Sequência de lançamento
 
 ```
 T-7 DAYS: Pre-Launch
@@ -488,44 +488,44 @@ T+1 TO T+7: Post-Launch
 └── Executive Summary Generator → Daily stakeholder briefings
 ```
 
-### 8.3 Phase 5 Quality Gate
+### 8.3 Gate de qualidade da Fase 5
 
 **Gate Keeper**: Studio Producer + Analytics Reporter
 
-| Criterion | Threshold | Evidence Required |
+| Critério | Limiar | Evidência exigida |
 |-----------|-----------|-------------------|
-| Deployment successful | Zero-downtime, all health checks pass | DevOps deployment logs |
-| Systems stable | No P0/P1 incidents in first 48 hours | Infrastructure monitoring |
-| User acquisition active | Channels driving traffic | Analytics Reporter dashboard |
-| Feedback loop operational | User feedback being collected | Feedback Synthesizer report |
-| Stakeholders informed | Executive summary delivered | Executive Summary Generator output |
+| Deploy bem-sucedido | Zero downtime, todos os health checks passam | Logs de deploy do DevOps |
+| Sistemas estáveis | Nenhum incidente P0/P1 nas primeiras 48 horas | Monitoramento da infraestrutura |
+| Aquisição de usuários ativa | Canais gerando tráfego | Dashboard do Analytics Reporter |
+| Loop de feedback operacional | Feedback de usuário sendo coletado | Relatório do Feedback Synthesizer |
+| Stakeholders informados | Resumo executivo entregue | Saída do Executive Summary Generator |
 
-**Output**: Stable launched product with active growth channels → Phase 6 activation
+**Saída**: Produto lançado e estável, com canais de crescimento ativos → ativação da Fase 6
 
 ---
 
-## 9. Phase 6 — Operate & Evolve
+## 9. Fase 6 — Operação e Evolução (9. Phase 6 — Operate & Evolve)
 
-> **Objective**: Sustained operations with continuous improvement. The product is live — now make it thrive.
+> **Objetivo**: operações sustentadas com melhoria contínua. O produto está no ar — agora faça ele prosperar.
 
-### 9.1 Active Agents (Ongoing)
+### 9.1 Agentes ativos (contínuo)
 
-| Agent | Cadence | Responsibility |
+| Agente | Cadência | Responsabilidade |
 |-------|---------|---------------|
-| **Infrastructure Maintainer** | Continuous | System reliability, uptime, performance |
-| **Support Responder** | Continuous | Customer support and issue resolution |
-| **Analytics Reporter** | Weekly | KPI tracking, dashboards, insights |
-| **Feedback Synthesizer** | Bi-weekly | User feedback analysis and synthesis |
-| **Finance Tracker** | Monthly | Financial performance, budget tracking |
-| **Legal Compliance Checker** | Monthly | Regulatory monitoring and compliance |
-| **Trend Researcher** | Monthly | Market intelligence and competitive analysis |
-| **Executive Summary Generator** | Monthly | C-suite reporting |
-| **Sprint Prioritizer** | Per sprint | Backlog grooming and sprint planning |
-| **Experiment Tracker** | Per experiment | A/B test management and analysis |
-| **Growth Hacker** | Ongoing | Acquisition optimization and growth experiments |
-| **Workflow Optimizer** | Quarterly | Process improvement and efficiency gains |
+| **Infrastructure Maintainer** | Contínua | Confiabilidade do sistema, uptime, desempenho |
+| **Support Responder** | Contínua | Suporte ao cliente e resolução de problemas |
+| **Analytics Reporter** | Semanal | Acompanhamento de KPIs, dashboards, insights |
+| **Feedback Synthesizer** | Quinzenal | Análise e síntese de feedback de usuários |
+| **Finance Tracker** | Mensal | Desempenho financeiro, acompanhamento de orçamento |
+| **Legal Compliance Checker** | Mensal | Monitoramento regulatório e conformidade |
+| **Trend Researcher** | Mensal | Inteligência de mercado e análise competitiva |
+| **Executive Summary Generator** | Mensal | Relatórios para a diretoria |
+| **Sprint Prioritizer** | Por sprint | Refinamento de backlog e planejamento de sprint |
+| **Experiment Tracker** | Por experimento | Gestão e análise de testes A/B |
+| **Growth Hacker** | Contínua | Otimização de aquisição e experimentos de crescimento |
+| **Workflow Optimizer** | Trimestral | Melhoria de processos e ganhos de eficiência |
 
-### 9.2 Continuous Improvement Cycle
+### 9.2 Ciclo de melhoria contínua
 
 ```
 ┌──────────────────────────────────────────────────────────┐
@@ -551,11 +551,11 @@ T+1 TO T+7: Post-Launch
 
 ---
 
-## 10. Agent Coordination Matrix
+## 10. Matriz de Coordenação de Agentes (10. Agent Coordination Matrix)
 
-### 10.1 Full Cross-Division Dependency Map
+### 10.1 Mapa completo de dependências entre divisões
 
-This matrix shows which agents produce outputs consumed by other agents. Read as: **Row agent produces → Column agent consumes**.
+Esta matriz mostra quais agentes produzem saídas consumidas por outros agentes. Leia como: **agente da linha produz → agente da coluna consome**.
 
 ```
 PRODUCER →          │ ENG │ DES │ MKT │ PRD │ PM  │ TST │ SUP │ SPC │ SPZ
@@ -573,32 +573,32 @@ Specialized         │  ●  │     │     │  ●  │  ●  │  ●  │ 
 ● = Active dependency (producer creates artifacts consumed by this division)
 ```
 
-### 10.2 Critical Handoff Pairs
+### 10.2 Pares críticos de handoff
 
-These are the highest-traffic handoff relationships in NEXUS:
+Estas são as relações de handoff de maior tráfego no NEXUS:
 
-| From | To | Artifact | Frequency |
+| De | Para | Artefato | Frequência |
 |------|----|----------|-----------|
-| Senior Project Manager | All Developers | Task List | Per sprint |
-| UX Architect | Frontend Developer | CSS Design System + Layout Spec | Per project |
-| Backend Architect | Frontend Developer | API Specification | Per feature |
-| Frontend Developer | Evidence Collector | Implemented Feature | Per task |
-| Evidence Collector | Agents Orchestrator | QA Verdict (PASS/FAIL) | Per task |
-| Agents Orchestrator | Developer (any) | QA Feedback + Retry Instructions | Per failure |
-| Brand Guardian | All Design + Marketing | Brand Guidelines | Per project |
-| Analytics Reporter | Sprint Prioritizer | Performance Data | Per sprint |
-| Feedback Synthesizer | Sprint Prioritizer | User Insights | Per sprint |
-| Trend Researcher | Studio Producer | Market Intelligence | Monthly |
-| Reality Checker | Agents Orchestrator | Integration Verdict | Per phase |
-| Executive Summary Generator | Studio Producer | Executive Brief | Per milestone |
+| Senior Project Manager | Todos os desenvolvedores | Lista de tarefas | Por sprint |
+| UX Architect | Frontend Developer | Design system em CSS + spec de layout | Por projeto |
+| Backend Architect | Frontend Developer | Especificação de API | Por feature |
+| Frontend Developer | Evidence Collector | Feature implementada | Por tarefa |
+| Evidence Collector | Agents Orchestrator | Veredito de QA (PASS/FAIL) | Por tarefa |
+| Agents Orchestrator | Desenvolvedor (qualquer) | Feedback de QA + instruções de nova tentativa | Por falha |
+| Brand Guardian | Todo Design + Marketing | Diretrizes de marca | Por projeto |
+| Analytics Reporter | Sprint Prioritizer | Dados de desempenho | Por sprint |
+| Feedback Synthesizer | Sprint Prioritizer | Insights de usuários | Por sprint |
+| Trend Researcher | Studio Producer | Inteligência de mercado | Mensal |
+| Reality Checker | Agents Orchestrator | Veredito de integração | Por fase |
+| Executive Summary Generator | Studio Producer | Brief executivo | Por marco |
 
 ---
 
-## 11. Handoff Protocols
+## 11. Protocolos de Handoff (11. Handoff Protocols)
 
-### 11.1 Standard Handoff Template
+### 11.1 Template padrão de handoff
 
-Every agent-to-agent handoff must include:
+Todo handoff de agente para agente deve incluir:
 
 ```markdown
 ## NEXUS Handoff Document
@@ -629,9 +629,9 @@ Every agent-to-agent handoff must include:
 - **Handoff to next**: [Who receives the output and what they need]
 ```
 
-### 11.2 QA Feedback Loop Protocol
+### 11.2 Protocolo do loop de feedback de QA
 
-When a task fails QA, the feedback must be actionable:
+Quando uma tarefa falha no QA, o feedback precisa ser acionável:
 
 ```markdown
 ## QA Failure Feedback
@@ -665,9 +665,9 @@ When a task fails QA, the feedback must be actionable:
 - Attempt [N+1] of 3 maximum
 ```
 
-### 11.3 Escalation Protocol
+### 11.3 Protocolo de escalação
 
-When a task exceeds 3 retry attempts:
+Quando uma tarefa passa de 3 tentativas:
 
 ```markdown
 ## Escalation Report
@@ -700,20 +700,20 @@ When a task exceeds 3 retry attempts:
 
 ---
 
-## 12. Quality Gates
+## 12. Gates de Qualidade (12. Quality Gates)
 
-### 12.1 Gate Summary
+### 12.1 Resumo dos gates
 
-| Phase | Gate Name | Gate Keeper | Pass Criteria |
+| Fase | Nome do gate | Gate Keeper | Critérios de aprovação |
 |-------|-----------|-------------|---------------|
-| 0 → 1 | Discovery Gate | Executive Summary Generator | Market validated, user need confirmed, regulatory path clear |
-| 1 → 2 | Architecture Gate | Studio Producer + Reality Checker | Architecture complete, brand defined, budget approved, sprint plan realistic |
-| 2 → 3 | Foundation Gate | DevOps Automator + Evidence Collector | CI/CD working, skeleton app running, monitoring active |
-| 3 → 4 | Feature Gate | Agents Orchestrator | All tasks pass QA, no critical bugs, performance baselines met |
-| 4 → 5 | Production Gate | Reality Checker (sole authority) | User journeys complete, cross-device consistent, security validated, spec compliant |
-| 5 → 6 | Launch Gate | Studio Producer + Analytics Reporter | Deployment successful, systems stable, growth channels active |
+| 0 → 1 | Gate de descoberta | Executive Summary Generator | Mercado validado, necessidade do usuário confirmada, caminho regulatório claro |
+| 1 → 2 | Gate de arquitetura | Studio Producer + Reality Checker | Arquitetura completa, marca definida, orçamento aprovado, plano de sprint realista |
+| 2 → 3 | Gate de fundação | DevOps Automator + Evidence Collector | CI/CD funcionando, app esqueleto rodando, monitoramento ativo |
+| 3 → 4 | Gate de features | Agents Orchestrator | Todas as tarefas passam no QA, sem bugs críticos, baselines de desempenho atingidos |
+| 4 → 5 | Gate de produção | Reality Checker (autoridade exclusiva) | Jornadas completas, consistência entre dispositivos, segurança validada, spec atendida |
+| 5 → 6 | Gate de lançamento | Studio Producer + Analytics Reporter | Deploy bem-sucedido, sistemas estáveis, canais de crescimento ativos |
 
-### 12.2 Gate Failure Handling
+### 12.2 Tratamento de falha de gate
 
 ```
 IF gate FAILS:
@@ -726,83 +726,83 @@ IF gate FAILS:
 
 ---
 
-## 13. Risk Management
+## 13. Gestão de Riscos (13. Risk Management)
 
-### 13.1 Risk Categories and Owners
+### 13.1 Categorias de risco e responsáveis
 
-| Risk Category | Primary Owner | Mitigation Agent | Escalation Path |
+| Categoria de risco | Responsável principal | Agente de mitigação | Caminho de escalação |
 |---------------|--------------|-------------------|-----------------|
-| Technical Debt | Backend Architect | Workflow Optimizer | Senior Developer |
-| Security Vulnerability | Legal Compliance Checker | Infrastructure Maintainer | DevOps Automator |
-| Performance Degradation | Performance Benchmarker | Infrastructure Maintainer | Backend Architect |
-| Brand Inconsistency | Brand Guardian | UI Designer | Studio Producer |
-| Scope Creep | Senior Project Manager | Sprint Prioritizer | Project Shepherd |
-| Budget Overrun | Finance Tracker | Studio Operations | Studio Producer |
-| Regulatory Non-Compliance | Legal Compliance Checker | Support Responder | Studio Producer |
-| Market Shift | Trend Researcher | Growth Hacker | Studio Producer |
-| Team Bottleneck | Project Shepherd | Studio Operations | Studio Producer |
-| Quality Regression | Reality Checker | Evidence Collector | Agents Orchestrator |
+| Dívida técnica | Backend Architect | Workflow Optimizer | Senior Developer |
+| Vulnerabilidade de segurança | Legal Compliance Checker | Infrastructure Maintainer | DevOps Automator |
+| Degradação de desempenho | Performance Benchmarker | Infrastructure Maintainer | Backend Architect |
+| Inconsistência de marca | Brand Guardian | UI Designer | Studio Producer |
+| Ampliação de escopo | Senior Project Manager | Sprint Prioritizer | Project Shepherd |
+| Estouro de orçamento | Finance Tracker | Studio Operations | Studio Producer |
+| Não conformidade regulatória | Legal Compliance Checker | Support Responder | Studio Producer |
+| Mudança de mercado | Trend Researcher | Growth Hacker | Studio Producer |
+| Gargalo de equipe | Project Shepherd | Studio Operations | Studio Producer |
+| Regressão de qualidade | Reality Checker | Evidence Collector | Agents Orchestrator |
 
-### 13.2 Risk Response Matrix
+### 13.2 Matriz de resposta a riscos
 
-| Severity | Response Time | Decision Authority | Action |
+| Severidade | Tempo de resposta | Autoridade de decisão | Ação |
 |----------|--------------|-------------------|--------|
-| **Critical** (P0) | Immediate | Studio Producer | All-hands, stop other work |
-| **High** (P1) | < 4 hours | Project Shepherd | Dedicated agent assignment |
-| **Medium** (P2) | < 24 hours | Agents Orchestrator | Next sprint priority |
-| **Low** (P3) | < 1 week | Sprint Prioritizer | Backlog item |
+| **Crítico** (P0) | Imediato | Studio Producer | Todos mobilizados, parar outro trabalho |
+| **Alto** (P1) | < 4 horas | Project Shepherd | Atribuição de agente dedicado |
+| **Médio** (P2) | < 24 horas | Agents Orchestrator | Prioridade do próximo sprint |
+| **Baixo** (P3) | < 1 semana | Sprint Prioritizer | Item de backlog |
 
 ---
 
-## 14. Success Metrics
+## 14. Métricas de Sucesso (14. Success Metrics)
 
-### 14.1 Pipeline Metrics
+### 14.1 Métricas de pipeline
 
-| Metric | Target | Measurement Agent |
+| Métrica | Meta | Agente de medição |
 |--------|--------|-------------------|
-| Phase completion rate | 95% on first attempt | Agents Orchestrator |
-| Task first-pass QA rate | 70%+ | Evidence Collector |
-| Average retries per task | < 1.5 | Agents Orchestrator |
-| Pipeline cycle time | Within sprint estimate ±15% | Project Shepherd |
-| Quality gate pass rate | 80%+ on first attempt | Reality Checker |
+| Taxa de conclusão de fase | 95% na primeira tentativa | Agents Orchestrator |
+| Taxa de QA na primeira passada | 70%+ | Evidence Collector |
+| Média de novas tentativas por tarefa | < 1,5 | Agents Orchestrator |
+| Tempo de ciclo do pipeline | Dentro da estimativa do sprint ±15% | Project Shepherd |
+| Taxa de aprovação em gates de qualidade | 80%+ na primeira tentativa | Reality Checker |
 
-### 14.2 Product Metrics
+### 14.2 Métricas de produto
 
-| Metric | Target | Measurement Agent |
+| Métrica | Meta | Agente de medição |
 |--------|--------|-------------------|
-| API response time (P95) | < 200ms | Performance Benchmarker |
-| Page load time (LCP) | < 2.5s | Performance Benchmarker |
-| System uptime | > 99.9% | Infrastructure Maintainer |
-| Lighthouse score | > 90 (Performance + Accessibility) | Frontend Developer |
-| Security vulnerabilities | Zero critical | Legal Compliance Checker |
-| Spec compliance | 100% | Reality Checker |
+| Tempo de resposta da API (P95) | < 200ms | Performance Benchmarker |
+| Tempo de carregamento de página (LCP) | < 2,5s | Performance Benchmarker |
+| Uptime do sistema | > 99,9% | Infrastructure Maintainer |
+| Pontuação no Lighthouse | > 90 (Performance + Acessibilidade) | Frontend Developer |
+| Vulnerabilidades de segurança | Zero críticas | Legal Compliance Checker |
+| Aderência à spec | 100% | Reality Checker |
 
-### 14.3 Business Metrics
+### 14.3 Métricas de negócio
 
-| Metric | Target | Measurement Agent |
+| Métrica | Meta | Agente de medição |
 |--------|--------|-------------------|
-| User acquisition (MoM) | 20%+ growth | Growth Hacker |
-| Activation rate | 60%+ in first week | Analytics Reporter |
-| Retention (Day 7 / Day 30) | 40% / 20% | Analytics Reporter |
-| LTV:CAC ratio | > 3:1 | Finance Tracker |
-| NPS score | > 50 | Feedback Synthesizer |
-| Portfolio ROI | > 25% | Studio Producer |
+| Aquisição de usuários (MoM) | 20%+ de crescimento | Growth Hacker |
+| Taxa de ativação | 60%+ na primeira semana | Analytics Reporter |
+| Retenção (Dia 7 / Dia 30) | 40% / 20% | Analytics Reporter |
+| Razão LTV:CAC | > 3:1 | Finance Tracker |
+| Pontuação de NPS | > 50 | Feedback Synthesizer |
+| ROI do portfólio | > 25% | Studio Producer |
 
-### 14.4 Operational Metrics
+### 14.4 Métricas operacionais
 
-| Metric | Target | Measurement Agent |
+| Métrica | Meta | Agente de medição |
 |--------|--------|-------------------|
-| Deployment frequency | Multiple per day | DevOps Automator |
-| Mean time to recovery | < 30 minutes | Infrastructure Maintainer |
-| Compliance adherence | 98%+ | Legal Compliance Checker |
-| Stakeholder satisfaction | 4.5/5 | Executive Summary Generator |
-| Process efficiency gain | 20%+ per quarter | Workflow Optimizer |
+| Frequência de deploy | Vários por dia | DevOps Automator |
+| Tempo médio de recuperação | < 30 minutos | Infrastructure Maintainer |
+| Aderência à conformidade | 98%+ | Legal Compliance Checker |
+| Satisfação dos stakeholders | 4,5/5 | Executive Summary Generator |
+| Ganho de eficiência de processos | 20%+ por trimestre | Workflow Optimizer |
 
 ---
 
-## 15. Quick-Start Activation Guide
+## 15. Guia de Ativação Rápida (15. Quick-Start Activation Guide)
 
-### 15.1 NEXUS-Full Activation (Enterprise)
+### 15.1 Ativação NEXUS-Full (corporativo)
 
 ```bash
 # Step 1: Initialize NEXUS pipeline
@@ -818,7 +818,7 @@ IF gate FAILS:
 # 5. Report status at each phase boundary
 ```
 
-### 15.2 NEXUS-Sprint Activation (Feature/MVP)
+### 15.2 Ativação NEXUS-Sprint (feature/MVP)
 
 ```bash
 # Step 1: Initialize sprint pipeline
@@ -837,7 +837,7 @@ IF gate FAILS:
 # Specialized: Agents Orchestrator
 ```
 
-### 15.3 NEXUS-Micro Activation (Targeted Task)
+### 15.3 Ativação NEXUS-Micro (tarefa pontual)
 
 ```bash
 # Step 1: Direct agent activation
@@ -868,9 +868,9 @@ IF gate FAILS:
 #   UX Researcher → UX Architect → Frontend Developer → Evidence Collector
 ```
 
-### 15.4 Agent Activation Prompt Templates
+### 15.4 Templates de prompt de ativação de agentes
 
-#### For the Orchestrator (Pipeline Start)
+#### Para o Orchestrator (início do pipeline)
 ```
 You are the Agents Orchestrator running NEXUS pipeline for [PROJECT].
 
@@ -890,7 +890,7 @@ Execute the NEXUS protocol:
 Report format: NEXUS Pipeline Status Report (see template in strategy doc)
 ```
 
-#### For Developer Agents (Task Implementation)
+#### Para agentes desenvolvedores (implementação de tarefa)
 ```
 You are [AGENT NAME] working within the NEXUS pipeline.
 
@@ -910,7 +910,7 @@ When complete, your work will be reviewed by Evidence Collector.
 Acceptance criteria: [specific criteria from task list]
 ```
 
-#### For QA Agents (Task Validation)
+#### Para agentes de QA (validação de tarefa)
 ```
 You are [QA AGENT] validating work within the NEXUS pipeline.
 
@@ -932,102 +932,102 @@ Use the NEXUS QA Feedback Loop Protocol format
 
 ---
 
-## Appendix A: Division Quick Reference
+## Apêndice A: Referência Rápida por Divisão (Appendix A: Division Quick Reference)
 
-### Engineering Division — "Build It Right"
-| Agent | Superpower | Activation Trigger |
+### Divisão Engineering — "Build It Right"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| Frontend Developer | React/Vue/Angular, Core Web Vitals, accessibility | Any UI implementation task |
-| Backend Architect | Scalable systems, database design, API architecture | Server-side architecture or API work |
-| Mobile App Builder | iOS/Android, React Native, Flutter | Mobile application development |
-| AI Engineer | ML models, LLMs, RAG systems, data pipelines | Any AI/ML feature |
-| DevOps Automator | CI/CD, IaC, Kubernetes, monitoring | Infrastructure or deployment work |
-| Rapid Prototyper | Next.js, Supabase, 3-day MVPs | Quick validation or proof-of-concept |
-| Senior Developer | Laravel/Livewire, premium implementations | Complex or premium feature work |
+| Frontend Developer | React/Vue/Angular, Core Web Vitals, acessibilidade | Qualquer tarefa de implementação de UI |
+| Backend Architect | Sistemas escaláveis, design de banco de dados, arquitetura de API | Arquitetura server-side ou trabalho de API |
+| Mobile App Builder | iOS/Android, React Native, Flutter | Desenvolvimento de aplicativo mobile |
+| AI Engineer | Modelos de ML, LLMs, sistemas RAG, pipelines de dados | Qualquer feature de IA/ML |
+| DevOps Automator | CI/CD, IaC, Kubernetes, monitoramento | Trabalho de infraestrutura ou deploy |
+| Rapid Prototyper | Next.js, Supabase, MVPs em 3 dias | Validação rápida ou prova de conceito |
+| Senior Developer | Laravel/Livewire, implementações premium | Trabalho de feature complexa ou premium |
 
-### Design Division — "Make It Beautiful"
-| Agent | Superpower | Activation Trigger |
+### Divisão Design — "Make It Beautiful"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| UI Designer | Visual design systems, component libraries | Interface design or component creation |
-| UX Researcher | User testing, behavior analysis, personas | User research or usability testing |
-| UX Architect | CSS systems, layout frameworks, technical UX | Technical foundation or architecture |
-| Brand Guardian | Brand identity, consistency, positioning | Brand strategy or consistency audit |
-| Visual Storyteller | Visual narratives, multimedia content | Visual content or storytelling needs |
-| Whimsy Injector | Micro-interactions, delight, personality | Adding joy and personality to UX |
-| Image Prompt Engineer | AI image generation prompts, photography | Photography prompt creation for AI tools |
+| UI Designer | Sistemas de design visual, bibliotecas de componentes | Design de interface ou criação de componentes |
+| UX Researcher | Testes com usuários, análise de comportamento, personas | Pesquisa com usuários ou teste de usabilidade |
+| UX Architect | Sistemas CSS, frameworks de layout, UX técnica | Fundação técnica ou arquitetura |
+| Brand Guardian | Identidade de marca, consistência, posicionamento | Estratégia de marca ou auditoria de consistência |
+| Visual Storyteller | Narrativas visuais, conteúdo multimídia | Necessidades de conteúdo visual ou storytelling |
+| Whimsy Injector | Microinterações, deleite, personalidade | Adicionar alegria e personalidade à UX |
+| Image Prompt Engineer | Prompts de geração de imagem por IA, fotografia | Criação de prompts de fotografia para ferramentas de IA |
 
-### Marketing Division — "Grow It Fast"
-| Agent | Superpower | Activation Trigger |
+### Divisão Marketing — "Grow It Fast"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| Growth Hacker | Viral loops, funnel optimization, experiments | User acquisition or growth strategy |
-| Content Creator | Multi-platform content, editorial calendars | Content strategy or creation |
-| Twitter Engager | Real-time engagement, thought leadership | Twitter/X campaigns |
-| TikTok Strategist | Viral short-form video, algorithm optimization | TikTok growth strategy |
-| Instagram Curator | Visual storytelling, aesthetic development | Instagram campaigns |
-| Reddit Community Builder | Authentic engagement, value-driven content | Reddit community strategy |
-| App Store Optimizer | ASO, conversion optimization | Mobile app store presence |
-| Social Media Strategist | Cross-platform strategy, campaigns | Multi-platform social campaigns |
+| Growth Hacker | Loops virais, otimização de funil, experimentos | Aquisição de usuários ou estratégia de crescimento |
+| Content Creator | Conteúdo multiplataforma, calendários editoriais | Estratégia ou criação de conteúdo |
+| Twitter Engager | Engajamento em tempo real, thought leadership | Campanhas no Twitter/X |
+| TikTok Strategist | Vídeos curtos virais, otimização de algoritmo | Estratégia de crescimento no TikTok |
+| Instagram Curator | Storytelling visual, desenvolvimento estético | Campanhas no Instagram |
+| Reddit Community Builder | Engajamento autêntico, conteúdo orientado a valor | Estratégia de comunidade no Reddit |
+| App Store Optimizer | ASO, otimização de conversão | Presença em loja de apps |
+| Social Media Strategist | Estratégia multiplataforma, campanhas | Campanhas sociais multiplataforma |
 
-### Product Division — "Build the Right Thing"
-| Agent | Superpower | Activation Trigger |
+### Divisão Product — "Build the Right Thing"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| Sprint Prioritizer | RICE scoring, agile planning, velocity | Sprint planning or backlog grooming |
-| Trend Researcher | Market intelligence, competitive analysis | Market research or opportunity assessment |
-| Feedback Synthesizer | User feedback analysis, sentiment analysis | User feedback processing |
+| Sprint Prioritizer | Pontuação RICE, planejamento ágil, velocidade | Planejamento de sprint ou refinamento de backlog |
+| Trend Researcher | Inteligência de mercado, análise competitiva | Pesquisa de mercado ou avaliação de oportunidade |
+| Feedback Synthesizer | Análise de feedback de usuários, análise de sentimento | Processamento de feedback de usuários |
 
-### Project Management Division — "Keep It on Track"
-| Agent | Superpower | Activation Trigger |
+### Divisão Project Management — "Keep It on Track"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| Studio Producer | Portfolio strategy, executive orchestration | Strategic planning or portfolio management |
-| Project Shepherd | Cross-functional coordination, stakeholder alignment | Complex project coordination |
-| Studio Operations | Day-to-day efficiency, process optimization | Operational support |
-| Experiment Tracker | A/B testing, hypothesis validation | Experiment management |
-| Senior Project Manager | Spec-to-task conversion, realistic scoping | Task planning or scope management |
+| Studio Producer | Estratégia de portfólio, orquestração executiva | Planejamento estratégico ou gestão de portfólio |
+| Project Shepherd | Coordenação multifuncional, alinhamento de stakeholders | Coordenação de projeto complexo |
+| Studio Operations | Eficiência do dia a dia, otimização de processos | Suporte operacional |
+| Experiment Tracker | Testes A/B, validação de hipóteses | Gestão de experimentos |
+| Senior Project Manager | Conversão de spec em tarefas, escopo realista | Planejamento de tarefas ou gestão de escopo |
 
-### Testing Division — "Prove It Works"
-| Agent | Superpower | Activation Trigger |
+### Divisão Testing — "Prove It Works"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| Evidence Collector | Screenshot-based QA, visual proof | Any visual verification need |
-| Reality Checker | Evidence-based certification, skeptical assessment | Final integration testing |
-| Test Results Analyzer | Test evaluation, quality metrics | Test output analysis |
-| Performance Benchmarker | Load testing, performance optimization | Performance testing |
-| API Tester | API validation, integration testing | API endpoint testing |
-| Tool Evaluator | Technology assessment, tool selection | Technology evaluation |
-| Workflow Optimizer | Process analysis, efficiency improvement | Process optimization |
+| Evidence Collector | QA com screenshots, prova visual | Qualquer necessidade de verificação visual |
+| Reality Checker | Certificação baseada em evidências, avaliação cética | Teste final de integração |
+| Test Results Analyzer | Avaliação de testes, métricas de qualidade | Análise de saída de testes |
+| Performance Benchmarker | Teste de carga, otimização de desempenho | Testes de desempenho |
+| API Tester | Validação de API, testes de integração | Teste de endpoints de API |
+| Tool Evaluator | Avaliação de tecnologia, seleção de ferramentas | Avaliação de tecnologia |
+| Workflow Optimizer | Análise de processos, ganho de eficiência | Otimização de processos |
 
-### Support Division — "Sustain It"
-| Agent | Superpower | Activation Trigger |
+### Divisão Support — "Sustain It"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| Support Responder | Customer service, issue resolution | Customer support needs |
-| Analytics Reporter | Data analysis, dashboards, KPI tracking | Business intelligence or reporting |
-| Finance Tracker | Financial planning, budget management | Financial analysis or budgeting |
-| Infrastructure Maintainer | System reliability, performance optimization | Infrastructure management |
-| Legal Compliance Checker | Compliance, regulations, legal review | Legal or compliance needs |
-| Executive Summary Generator | C-suite communication, SCQA framework | Executive reporting |
+| Support Responder | Atendimento ao cliente, resolução de problemas | Necessidades de suporte ao cliente |
+| Analytics Reporter | Análise de dados, dashboards, KPIs | Inteligência de negócio ou relatórios |
+| Finance Tracker | Planejamento financeiro, gestão de orçamento | Análise financeira ou orçamentação |
+| Infrastructure Maintainer | Confiabilidade de sistemas, otimização de desempenho | Gestão de infraestrutura |
+| Legal Compliance Checker | Conformidade, regulamentos, revisão jurídica | Necessidades legais ou de conformidade |
+| Executive Summary Generator | Comunicação com a diretoria, framework SCQA | Relatórios executivos |
 
-### Spatial Computing Division — "Immerse Them"
-| Agent | Superpower | Activation Trigger |
+### Divisão Spatial Computing — "Immerse Them"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| XR Interface Architect | Spatial interaction design | AR/VR/XR interface design |
-| macOS Spatial/Metal Engineer | Swift, Metal, high-performance 3D | macOS spatial computing |
-| XR Immersive Developer | WebXR, browser-based AR/VR | Browser-based immersive experiences |
-| XR Cockpit Interaction Specialist | Cockpit-based controls | Immersive control interfaces |
-| visionOS Spatial Engineer | Apple Vision Pro development | Vision Pro applications |
-| Terminal Integration Specialist | CLI tools, terminal workflows | Developer tool integration |
+| XR Interface Architect | Design de interação espacial | Design de interface AR/VR/XR |
+| macOS Spatial/Metal Engineer | Swift, Metal, 3D de alto desempenho | Computação espacial no macOS |
+| XR Immersive Developer | WebXR, AR/VR no navegador | Experiências imersivas no navegador |
+| XR Cockpit Interaction Specialist | Controles baseados em cockpit | Interfaces imersivas de controle |
+| visionOS Spatial Engineer | Desenvolvimento para Apple Vision Pro | Aplicações para Vision Pro |
+| Terminal Integration Specialist | Ferramentas CLI, workflows de terminal | Integração de ferramentas de desenvolvedor |
 
-### Specialized Division — "Connect Everything"
-| Agent | Superpower | Activation Trigger |
+### Divisão Specialized — "Connect Everything"
+| Agente | Superpoder | Gatilho de ativação |
 |-------|-----------|-------------------|
-| Agents Orchestrator | Multi-agent pipeline management | Any multi-agent workflow |
-| Analytics Reporter | Business intelligence, deep analytics | Deep data analysis |
-| LSP/Index Engineer | Language Server Protocol, code intelligence | Code intelligence systems |
-| Sales Data Extraction Agent | Excel monitoring, sales metric extraction | Sales data ingestion |
-| Data Consolidation Agent | Sales data aggregation, dashboard reports | Territory and rep reporting |
-| Report Distribution Agent | Automated report delivery | Scheduled report distribution |
+| Agents Orchestrator | Gestão de pipeline multiagente | Qualquer workflow multiagente |
+| Analytics Reporter | Inteligência de negócio, analytics profundo | Análise profunda de dados |
+| LSP/Index Engineer | Language Server Protocol, inteligência de código | Sistemas de inteligência de código |
+| Sales Data Extraction Agent | Monitoramento de Excel, extração de métricas de vendas | Ingestão de dados de vendas |
+| Data Consolidation Agent | Agregação de dados de vendas, relatórios em dashboard | Relatórios por território e representante |
+| Report Distribution Agent | Entrega automatizada de relatórios | Distribuição agendada de relatórios |
 
 ---
 
-## Appendix B: NEXUS Pipeline Status Report Template
+## Apêndice B: Template de Relatório de Status do Pipeline NEXUS (Appendix B: NEXUS Pipeline Status Report Template)
 
 ```markdown
 # NEXUS Pipeline Status Report
@@ -1082,29 +1082,29 @@ Use the NEXUS QA Feedback Loop Protocol format
 
 ---
 
-## Appendix C: NEXUS Glossary
+## Apêndice C: Glossário NEXUS (Appendix C: NEXUS Glossary)
 
-| Term | Definition |
+| Termo | Definição |
 |------|-----------|
 | **NEXUS** | Network of EXperts, Unified in Strategy |
-| **Quality Gate** | Mandatory checkpoint between phases requiring evidence-based approval |
-| **Dev↔QA Loop** | Continuous development-testing cycle where each task must pass QA before proceeding |
-| **Handoff** | Structured transfer of work and context between agents |
-| **Gate Keeper** | Agent(s) with authority to approve or reject phase advancement |
-| **Escalation** | Routing a blocked task to higher authority after retry exhaustion |
-| **NEXUS-Full** | Complete pipeline activation with all agents |
-| **NEXUS-Sprint** | Focused pipeline with 15-25 agents for feature/MVP work |
-| **NEXUS-Micro** | Targeted activation of 5-10 agents for specific tasks |
-| **Pipeline Integrity** | Principle that no phase advances without passing its quality gate |
-| **Context Continuity** | Principle that every handoff carries full context |
-| **Evidence Over Claims** | Principle that quality assessments require proof, not assertions |
+| **Gate de qualidade** | Checkpoint obrigatório entre fases, que exige aprovação baseada em evidências |
+| **Loop Dev↔QA** | Ciclo contínuo de desenvolvimento e teste em que cada tarefa precisa passar no QA antes de prosseguir |
+| **Handoff** | Transferência estruturada de trabalho e contexto entre agentes |
+| **Gate Keeper** | Agente(s) com autoridade para aprovar ou rejeitar o avanço de fase |
+| **Escalação** | Encaminhamento de uma tarefa bloqueada a uma autoridade superior depois de esgotadas as tentativas |
+| **NEXUS-Full** | Ativação completa do pipeline com todos os agentes |
+| **NEXUS-Sprint** | Pipeline focado com 15-25 agentes para trabalho de feature/MVP |
+| **NEXUS-Micro** | Ativação pontual de 5-10 agentes para tarefas específicas |
+| **Integridade do pipeline** | Princípio de que nenhuma fase avança sem passar pelo seu gate de qualidade |
+| **Continuidade de contexto** | Princípio de que todo handoff carrega contexto completo |
+| **Evidência acima de alegações** | Princípio de que avaliações de qualidade exigem prova, não afirmação |
 
 ---
 
 <div align="center">
 
-**🌐 NEXUS: All Divisions. 7 Phases. One Unified Strategy. 🌐**
+**🌐 NEXUS: todas as divisões. 7 fases. Uma estratégia unificada. 🌐**
 
-*From discovery to sustained operations — every agent knows their role, their timing, and their handoff.*
+*Da descoberta à operação sustentada — cada agente sabe seu papel, seu momento e seu handoff.*
 
 </div>

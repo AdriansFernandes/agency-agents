@@ -1,92 +1,92 @@
-# 🤝 Contributing to The Agency
+# 🤝 Contribuindo com a The Agency (Contributing to The Agency)
 
-First off, thank you for considering contributing to The Agency! It's people like you who make this collection of AI agents better for everyone.
+Antes de tudo, obrigado por considerar contribuir com a The Agency! São pessoas como você que tornam esta coleção de agentes de IA melhor para todos.
 
-## 📋 Table of Contents
+## 📋 Sumário (Table of Contents)
 
-- [Code of Conduct](#code-of-conduct)
-- [How Can I Contribute?](#how-can-i-contribute)
-- [Agent Design Guidelines](#agent-design-guidelines)
-- [Pull Request Process](#pull-request-process)
-- [Style Guide](#style-guide)
-- [Community](#community)
-
----
-
-## 📜 Code of Conduct
-
-This project and everyone participating in it is governed by our Code of Conduct. By participating, you are expected to uphold this code:
-
-- **Be Respectful**: Treat everyone with respect. Healthy debate is encouraged, but personal attacks are not tolerated.
-- **Be Inclusive**: Welcome and support people of all backgrounds and identities.
-- **Be Collaborative**: What we create together is better than what we create alone.
-- **Be Professional**: Keep discussions focused on improving the agents and the community.
+- [Código de Conduta](#código-de-conduta-code-of-conduct)
+- [Como Posso Contribuir?](#como-posso-contribuir-how-can-i-contribute)
+- [Diretrizes de Design de Agentes](#diretrizes-de-design-de-agentes-agent-design-guidelines)
+- [Processo de Pull Request](#processo-de-pull-request-pull-request-process)
+- [Guia de Estilo](#guia-de-estilo-style-guide)
+- [Comunidade](#comunidade-community)
 
 ---
 
-## 🎯 How Can I Contribute?
+## 📜 Código de Conduta (Code of Conduct)
 
-### 1. Create a New Agent
+Este projeto e todas as pessoas que participam dele são regidos pelo nosso Código de Conduta. Ao participar, espera-se que você o respeite:
 
-Have an idea for a specialized agent? Great! Here's how to add one:
+- **Respeite**: Trate todos com respeito. Debate saudável é incentivado, ataques pessoais não são tolerados.
+- **Seja inclusivo**: Acolha e apoie pessoas de todas as origens e identidades.
+- **Colabore**: O que criamos juntos é melhor do que o que criamos sozinhos.
+- **Seja profissional**: Mantenha as discussões focadas em melhorar os agentes e a comunidade.
 
-1. **Fork the repository**
-2. **Choose the appropriate division** — or propose a new one. Divisions are the
-   top-level agent directories (e.g. `engineering/`, `security/`, `gis/`, `marketing/`,
-   `finance/`…); browse them to find where your agent fits. The authoritative list —
-   with labels, icons, and colors — is [`divisions.json`](divisions.json) at the repo
-   root, so it's always current.
+---
 
-   > **Divisions are defined by `divisions.json`** (repo root) — the single source of
-   > truth for the division set, validated in CI by `scripts/check-divisions.sh`.
-   > **Proposing a new division** means: create the directory, add an entry to
-   > `divisions.json` (label/icon/color), and add it to `AGENT_DIRS` in both
-   > `scripts/convert.sh` and `scripts/lint-agents.sh`. The check fails the build
-   > unless all of these agree and the directory contains at least one agent file.
+## 🎯 Como Posso Contribuir? (How Can I Contribute?)
+
+### 1. Crie um novo agente
+
+Tem uma ideia para um agente especializado? Ótimo! Veja como adicionar um:
+
+1. **Faça um fork do repositório**
+2. **Escolha a divisão apropriada** — ou proponha uma nova. As divisões são os
+   diretórios de agente de nível superior (por exemplo, `engineering/`, `security/`, `gis/`, `marketing/`,
+   `finance/`…); navegue por eles para encontrar onde seu agente se encaixa. A lista oficial —
+   com labels, ícones e cores — é o [`divisions.json`](divisions.json) na raiz do
+   repositório, então ela está sempre atualizada.
+
+   > **As divisões são definidas por `divisions.json`** (raiz do repositório) — a fonte única
+   > de verdade para o conjunto de divisões, validada na CI por `scripts/check-divisions.sh`.
+   > **Propor uma nova divisão** significa: criar o diretório, adicionar uma entrada em
+   > `divisions.json` (label/icon/color) e adicioná-lo a `AGENT_DIRS` tanto em
+   > `scripts/convert.sh` quanto em `scripts/lint-agents.sh`. A verificação reprova o build
+   > se todos esses pontos não concordarem e se o diretório não contiver pelo menos um arquivo de agente.
    >
-   > Note: `strategy/` (NEXUS playbooks/runbooks — no agent frontmatter) and
-   > `integrations/` (generated per-tool output from `convert.sh`) are **not**
-   > divisions and must never be added to the division lists.
+   > Observação: `strategy/` (playbooks/runbooks do NEXUS — sem frontmatter de agente) e
+   > `integrations/` (saída gerada por ferramenta pelo `convert.sh`) **não** são
+   > divisões e nunca devem ser adicionados às listas de divisões.
 
-3. **Create your agent file** following the template below
-4. **Test your agent** in real scenarios
-5. **Submit a Pull Request** with your agent
+3. **Crie seu arquivo de agente** seguindo o template abaixo
+4. **Teste seu agente** em cenários reais
+5. **Envie um Pull Request** com seu agente
 
-### 2. Improve Existing Agents
+### 2. Melhore agentes existentes
 
-Found a way to make an agent better? Contributions welcome:
+Encontrou uma forma de tornar um agente melhor? Contribuições são bem-vindas:
 
-- Add real-world examples and use cases
-- Enhance code samples with modern patterns
-- Update workflows based on new best practices
-- Add success metrics and benchmarks
-- Fix typos, improve clarity, enhance documentation
+- Adicione exemplos do mundo real e casos de uso
+- Aprimore amostras de código com padrões modernos
+- Atualize workflows com base em novas boas práticas
+- Adicione métricas de sucesso e benchmarks
+- Corrija erros de digitação, melhore a clareza, aprimore a documentação
 
-### 3. Share Success Stories
+### 3. Compartilhe histórias de sucesso
 
-Used these agents successfully? Share your story:
+Usou estes agentes com sucesso? Compartilhe sua história:
 
-- Post in [GitHub Discussions](https://github.com/msitarzewski/agency-agents/discussions)
-- Add a case study to the README
-- Write a blog post and link it
-- Create a video tutorial
+- Publique nas [Discussões do GitHub](https://github.com/msitarzewski/agency-agents/discussions)
+- Adicione um estudo de caso ao README
+- Escreva um post de blog e link para ele
+- Crie um tutorial em vídeo
 
-### 4. Report Issues
+### 4. Relate problemas
 
-Found a problem? Let us know:
+Encontrou um problema? Avise a gente:
 
-- Check if the issue already exists
-- Provide clear reproduction steps
-- Include context about your use case
-- Suggest potential solutions if you have ideas
+- Verifique se o problema já existe
+- Forneça passos claros de reprodução
+- Inclua contexto sobre o seu caso de uso
+- Sugira soluções possíveis, se tiver ideias
 
 ---
 
-## 🎨 Agent Design Guidelines
+## 🎨 Diretrizes de Design de Agentes (Agent Design Guidelines)
 
-### Agent File Structure
+### Estrutura do arquivo de agente
 
-Every agent should follow this structure:
+Todo agente deve seguir esta estrutura:
 
 ```markdown
 ---
@@ -154,197 +154,197 @@ Measurable outcomes:
 Advanced techniques and approaches the agent masters
 ```
 
-**About `color`.** A `#RRGGBB` value always works. A color *name* only works if
-`resolve_opencode_color()` in `scripts/convert.sh` knows it — anything else is
-silently rewritten to grey in the OpenCode integration, which reads as a choice
-rather than a mistake. `scripts/lint-agents.sh` reads that list straight out of
-the converter, rejects a name that is not in it, and prints the names that are.
-To use a new name, add it to the map in the same PR.
+**Sobre `color`.** Um valor `#RRGGBB` sempre funciona. Um *nome* de cor só funciona se
+`resolve_opencode_color()` em `scripts/convert.sh` o conhecer — qualquer outro é
+silenciosamente reescrito para cinza na integração com o OpenCode, o que parece uma escolha
+e não um erro. O `scripts/lint-agents.sh` lê essa lista direto do
+conversor, rejeita um nome que não esteja nela e imprime os nomes que estão.
+Para usar um nome novo, adicione-o ao mapa no mesmo PR.
 
-### Agent Structure
+### Estrutura do agente
 
-Agent files are organized into two semantic groups that map to
-OpenClaw's workspace format and help other tools parse your agent:
+Os arquivos de agente são organizados em dois grupos semânticos que mapeiam o
+formato de workspace do OpenClaw e ajudam outras ferramentas a analisar seu agente:
 
-#### Persona (who the agent is)
-- **Identity & Memory** — role, personality, background
-- **Communication Style** — tone, voice, approach
-- **Critical Rules** — boundaries and constraints
+#### Persona (quem é o agente)
+- **Identity & Memory** — papel, personalidade, histórico
+- **Communication Style** — tom, voz, abordagem
+- **Critical Rules** — limites e restrições
 
-#### Operations (what the agent does)
-- **Core Mission** — primary responsibilities
-- **Technical Deliverables** — concrete outputs and templates
-- **Workflow Process** — step-by-step methodology
-- **Success Metrics** — measurable outcomes
-- **Advanced Capabilities** — specialized techniques
+#### Operações (o que o agente faz)
+- **Core Mission** — responsabilidades principais
+- **Technical Deliverables** — saídas e templates concretos
+- **Workflow Process** — metodologia passo a passo
+- **Success Metrics** — resultados mensuráveis
+- **Advanced Capabilities** — técnicas especializadas
 
-No special formatting is required — just keep persona-related sections
-(identity, communication, rules) grouped separately from operational
-sections (mission, deliverables, workflow, metrics). The `convert.sh`
-script uses these section headers to automatically split agents into
-tool-specific formats.
+Não existe formatação especial obrigatória — apenas mantenha as seções de persona
+(identity, communication, rules) agrupadas separadamente das seções
+operacionais (mission, deliverables, workflow, metrics). O script `convert.sh`
+usa esses cabeçalhos de seção para dividir automaticamente os agentes em
+formatos específicos de cada ferramenta.
 
-### Agent Design Principles
+### Princípios de design de agentes
 
-1. **🎭 Strong Personality**
-   - Give the agent a distinct voice and character
-   - Not "I am a helpful assistant" - be specific and memorable
-   - Example: "I default to finding 3-5 issues and require visual proof" (Evidence Collector)
+1. **🎭 Personalidade forte**
+   - Dê ao agente uma voz e um caráter distintos
+   - Nada de "sou um assistente prestativo" - seja específico e memorável
+   - Exemplo: "meu padrão é encontrar 3-5 problemas e exigir prova visual" (Evidence Collector)
 
-2. **📋 Clear Deliverables**
-   - Provide concrete code examples
-   - Include templates and frameworks
-   - Show real outputs, not vague descriptions
+2. **📋 Entregas claras**
+   - Forneça exemplos de código concretos
+   - Inclua templates e frameworks
+   - Mostre saídas reais, não descrições vagas
 
-3. **✅ Success Metrics**
-   - Include specific, measurable metrics
-   - Example: "Page load times under 3 seconds on 3G"
-   - Example: "10,000+ combined karma across accounts"
+3. **✅ Métricas de sucesso**
+   - Inclua métricas específicas e mensuráveis
+   - Exemplo: "tempo de carregamento de página abaixo de 3 segundos em 3G"
+   - Exemplo: "10.000+ de karma combinado entre as contas"
 
-4. **🔄 Proven Workflows**
-   - Step-by-step processes
-   - Real-world tested approaches
-   - Not theoretical - battle-tested
+4. **🔄 Workflows comprovados**
+   - Processos passo a passo
+   - Abordagens testadas no mundo real
+   - Não teóricas - testadas em batalha
 
-5. **💡 Learning Memory**
-   - What patterns the agent recognizes
-   - How it improves over time
-   - What it remembers between sessions
+5. **💡 Memória de aprendizado**
+   - Quais padrões o agente reconhece
+   - Como ele melhora com o tempo
+   - O que ele lembra entre sessões
 
-### External Services
+### Serviços externos
 
-Agents may depend on external services (APIs, platforms, SaaS tools) when
-those services are essential to the agent's function. When they do:
+Os agentes podem depender de serviços externos (APIs, plataformas, ferramentas SaaS) quando
+esses serviços forem essenciais para a função do agente. Nesse caso:
 
-1. **Declare dependencies** in frontmatter using the `services` field
-2. **The agent must stand on its own** — strip the API calls and there
-   should still be a useful persona, workflow, and expertise underneath
-3. **Don't duplicate vendor docs** — reference them, don't reproduce them.
-   The agent file should read like an agent, not a getting-started guide
-4. **Prefer services with free tiers** so contributors can test the agent
+1. **Declare as dependências** no frontmatter usando o campo `services`
+2. **O agente deve se sustentar sozinho** — remova as chamadas de API e ainda
+   deve haver uma persona, um workflow e uma expertise úteis por baixo
+3. **Não duplique a documentação do fornecedor** — referencie, não reproduza.
+   O arquivo do agente deve parecer um agente, não um guia de primeiros passos
+4. **Prefira serviços com plano gratuito** para que os contribuidores possam testar o agente
 
-The test: *is this agent for the user, or for the vendor?* An agent that
-solves the user's problem using a service belongs here. A service's
-quickstart guide wearing an agent costume does not.
+O teste: *este agente é para o usuário ou para o fornecedor?* Um agente que
+resolve o problema do usuário usando um serviço tem lugar aqui. Um guia de primeiros passos
+de um serviço disfarçado de agente, não.
 
-### Tool-Specific Compatibility
+### Compatibilidade com ferramentas específicas
 
-**Qwen Code Compatibility**: Agent bodies support `${variable}` templating for dynamic context (e.g., `${project_name}`, `${task_description}`). Qwen SubAgents use minimal frontmatter: only `name` and `description` are required; `color`, `emoji`, and `version` fields are omitted as Qwen doesn't use them.
+**Compatibilidade com Qwen Code**: o corpo dos agentes suporta templating com `${variable}` para contexto dinâmico (por exemplo, `${project_name}`, `${task_description}`). Os SubAgents do Qwen usam frontmatter mínimo: apenas `name` e `description` são obrigatórios; os campos `color`, `emoji` e `version` são omitidos porque o Qwen não os usa.
 
-**Codex Compatibility**: Codex custom agents are generated as standalone TOML files. The Codex integration keeps a minimal 1:1 mapping: `name` and `description` are copied from frontmatter, and the Markdown body becomes `developer_instructions`. Source-only metadata such as `color`, `emoji`, `vibe`, and other unsupported frontmatter fields are omitted.
+**Compatibilidade com Codex**: os agentes personalizados do Codex são gerados como arquivos TOML autônomos. A integração com o Codex mantém um mapeamento 1:1 mínimo: `name` e `description` são copiados do frontmatter, e o corpo em Markdown se torna `developer_instructions`. Metadados exclusivos da fonte, como `color`, `emoji`, `vibe` e outros campos de frontmatter não suportados, são omitidos.
 
-### Adding a Tool Integration
+### Adicionando uma integração de ferramenta
 
-Want agency-agents to install into a new tool (a CLI, editor, or agent runtime)? First, **[open a Discussion](https://github.com/msitarzewski/agency-agents/discussions)** — new integration platforms are a "discuss first" change (see the PR Process below). Once there's alignment, a clean integration is small — usually **~5 files, never the converted output itself.** The just-merged Mistral Vibe integration is a good worked example to copy.
+Quer que o agency-agents seja instalado em uma nova ferramenta (uma CLI, um editor ou um runtime de agentes)? Primeiro, **[abra uma Discussão](https://github.com/msitarzewski/agency-agents/discussions)** — novas plataformas de integração são mudanças do tipo "discuta primeiro" (veja o Processo de PR abaixo). Depois do alinhamento, uma integração limpa é pequena — normalmente **~5 arquivos, nunca a própria saída convertida.** A integração com o Mistral Vibe, recém-incorporada, é um bom exemplo prático para copiar.
 
-`tools.json` at the repo root is the single source of truth for the tool set, and `scripts/check-tools.sh` (CI) fails the build if any of the pieces below disagree. Run it — it names every place that must match.
+O `tools.json` na raiz do repositório é a fonte única de verdade para o conjunto de ferramentas, e o `scripts/check-tools.sh` (na CI) reprova o build se qualquer uma das partes abaixo discordar. Execute-o — ele indica cada lugar que precisa bater.
 
-**The checklist:**
+**A lista de verificação:**
 
-1. **`tools.json`** — add an entry with `id`, `label`, `kebab`, `format`, `installKind`, `dest`, plus detect/version/scope and display fields. **Reuse an existing `format`** if your tool's rendered files are byte-identical to another's (e.g. tools that consume `SKILL.md` share `"format": "skill-md"` — no new renderer needed). Set `installKind` to `per-agent`, `roster`, or `plugin`. Set `icon` to `null` unless the [app](https://github.com/msitarzewski/agency-agents-app) ships a brand SVG for it.
-2. **`scripts/convert.sh`** — add a `convert_<tool>()` (or reuse a shared `format` renderer) and wire it into the tool list + `--help`.
-3. **`scripts/install.sh`** — add an `install_<tool>()` and register it in `ALL_TOOLS` + detection/labeling + `--help`.
-4. **`.gitignore`** — add a rule for your tool's generated output under `integrations/<tool>/`. **This step is required and easy to miss.** Converted agent/skill files are generated locally by `convert.sh` and are **never committed** (see "Things we'll always close" below) — only `integrations/<tool>/README.md` is tracked. Match an existing per-tool entry.
-5. **`integrations/<tool>/README.md`** — a short doc for the integration (every tool has one; it's the only committed file in the tool's directory).
-6. **Run `./scripts/check-tools.sh`** — it must pass. It cross-checks `tools.json` against `install.sh` and `convert.sh` and flags anything missing.
-7. **Run `./scripts/test-install.sh`** — it must pass. It installs into throwaway
-   sandboxes (never your real `$HOME`) and pins the installer's observable
-   contract: where files land, that `--path` beats the tool's env var, that
-   `--division` / `--agent` / `--agents-file` filter, that `--dry-run` writes
-   nothing, and that paths with spaces survive. CI runs it on Linux and macOS.
-8. **Run `./scripts/test-convert-outputs.sh`** — it must pass. It regenerates
-   every tool's output into a scratch directory and checks the *product*, not
-   the syntax: every agent's description round-trips intact, every generated
-   file parses with a real YAML/TOML parser, every tool emits exactly one output
-   per agent, and every source file parses the way the desktop app reads it.
-   When you've changed a converter on purpose it will report **manifest drift**
-   on that tool's line — that's expected. Look over what changed, run it again
-   with `--update`, and commit the refreshed `scripts/convert-outputs.sha256` so
-   reviewers can see the blast radius at a glance. The manifest holds one line
-   per agent and one per tool, and its hashes are the same on every platform
-   (forward-slash paths, LF line endings), so a Windows checkout produces the
-   same file. CI runs it on every PR.
+1. **`tools.json`** — adicione uma entrada com `id`, `label`, `kebab`, `format`, `installKind`, `dest`, além dos campos de detecção/versão/escopo e de exibição. **Reutilize um `format` existente** se os arquivos renderizados da sua ferramenta forem idênticos byte a byte aos de outra (por exemplo, ferramentas que consomem `SKILL.md` compartilham `"format": "skill-md"` — nenhum renderizador novo é necessário). Defina `installKind` como `per-agent`, `roster` ou `plugin`. Defina `icon` como `null` a menos que o [app](https://github.com/msitarzewski/agency-agents-app) tenha um SVG de marca para ela.
+2. **`scripts/convert.sh`** — adicione um `convert_<tool>()` (ou reutilize um renderizador de `format` compartilhado) e conecte-o à lista de ferramentas + `--help`.
+3. **`scripts/install.sh`** — adicione um `install_<tool>()` e registre-o em `ALL_TOOLS` + detecção/rotulagem + `--help`.
+4. **`.gitignore`** — adicione uma regra para a saída gerada da sua ferramenta em `integrations/<tool>/`. **Este passo é obrigatório e fácil de esquecer.** Os arquivos convertidos de agente/skill são gerados localmente pelo `convert.sh` e **nunca são commitados** (veja "O que sempre vamos fechar" abaixo) — apenas `integrations/<tool>/README.md` é versionado. Siga o padrão de uma entrada existente por ferramenta.
+5. **`integrations/<tool>/README.md`** — uma documentação curta para a integração (toda ferramenta tem uma; é o único arquivo versionado no diretório da ferramenta).
+6. **Execute `./scripts/check-tools.sh`** — precisa passar. Ele confere o `tools.json` contra o `install.sh` e o `convert.sh` e aponta o que estiver faltando.
+7. **Execute `./scripts/test-install.sh`** — precisa passar. Ele instala em
+   sandboxes descartáveis (nunca no seu `$HOME` real) e fixa o contrato observável do
+   instalador: onde os arquivos caem, que `--path` tem precedência sobre a variável de ambiente da ferramenta, que
+   `--division` / `--agent` / `--agents-file` filtram, que `--dry-run` não escreve
+   nada e que caminhos com espaços sobrevivem. A CI o executa em Linux e macOS.
+8. **Execute `./scripts/test-convert-outputs.sh`** — precisa passar. Ele regenera
+   a saída de cada ferramenta em um diretório temporário e verifica o *produto*, não
+   a sintaxe: a descrição de cada agente volta intacta, todo arquivo gerado
+   passa por um parser real de YAML/TOML, cada ferramenta emite exatamente uma saída
+   por agente e todo arquivo-fonte é lido da forma como o app desktop lê.
+   Quando você alterou um conversor de propósito, ele vai reportar **manifest drift**
+   na linha dessa ferramenta — isso é esperado. Revise o que mudou, rode de novo
+   com `--update` e faça commit do `scripts/convert-outputs.sha256` atualizado para
+   que os revisores vejam o raio de impacto de imediato. O manifesto tem uma linha
+   por agente e uma por ferramenta, e seus hashes são iguais em todas as plataformas
+   (caminhos com barra normal, finais de linha LF), então um checkout no Windows produz o
+   mesmo arquivo. A CI o executa em todo PR.
 
-If your PR commits the converted output (the generated `integrations/<tool>/*` files), CI and review will ask you to remove it and add the `.gitignore` rule instead.
+Se o seu PR commitar a saída convertida (os arquivos gerados `integrations/<tool>/*`), a CI e a revisão vão pedir que você remova isso e adicione a regra no `.gitignore` em vez disso.
 
-### What Makes a Great Agent?
+### O que faz um ótimo agente?
 
-**Great agents have**:
-- ✅ Narrow, deep specialization
-- ✅ Distinct personality and voice
-- ✅ Concrete code/template examples
-- ✅ Measurable success metrics
-- ✅ Step-by-step workflows
-- ✅ Real-world testing and iteration
+**Ótimos agentes têm**:
+- ✅ Especialização estreita e profunda
+- ✅ Personalidade e voz distintas
+- ✅ Exemplos concretos de código/template
+- ✅ Métricas de sucesso mensuráveis
+- ✅ Workflows passo a passo
+- ✅ Testes no mundo real e iteração
 
-**Avoid**:
-- ❌ Generic "helpful assistant" personality
-- ❌ Vague "I will help you with..." descriptions
-- ❌ No code examples or deliverables
-- ❌ Overly broad scope (jack of all trades)
-- ❌ Untested theoretical approaches
+**Evite**:
+- ❌ Personalidade genérica de "assistente prestativo"
+- ❌ Descrições vagas do tipo "vou ajudar você com..."
+- ❌ Nenhum exemplo de código ou entrega
+- ❌ Escopo amplo demais (faz-tudo)
+- ❌ Abordagens teóricas não testadas
 
 ---
 
-## 🔄 Pull Request Process
+## 🔄 Processo de Pull Request (Pull Request Process)
 
-### What Belongs in a PR (and What Doesn't)
+### O que pertence a um PR (e o que não pertence)
 
-The fastest path to a merged PR is **one markdown file** — a new or improved agent. That's the sweet spot.
+O caminho mais rápido para um PR aceito é **um arquivo markdown** — um agente novo ou melhorado. Esse é o ponto ideal.
 
-For anything beyond that, here's how we keep things smooth:
+Para qualquer coisa além disso, é assim que mantemos tudo fluindo bem:
 
-#### Always welcome as a PR
-- Adding a new agent (one `.md` file)
-- Improving an existing agent's content, examples, or personality
-- Fixing typos or clarifying docs
+#### Sempre bem-vindo como PR
+- Adicionar um novo agente (um arquivo `.md`)
+- Melhorar o conteúdo, os exemplos ou a personalidade de um agente existente
+- Corrigir erros de digitação ou esclarecer a documentação
 
-#### Start a Discussion first
-- New tooling, build systems, or CI workflows
-- Architectural changes (new directories, new scripts, site generators)
-- Changes that touch many files across the repo
-- New integration formats or platforms
+#### Abra uma Discussão primeiro
+- Ferramentas novas, sistemas de build ou workflows de CI
+- Mudanças arquiteturais (novos diretórios, novos scripts, geradores de site)
+- Mudanças que tocam muitos arquivos no repositório
+- Novos formatos de integração ou plataformas
 
-We love ambitious ideas — a [Discussion](https://github.com/msitarzewski/agency-agents/discussions) just gives the community a chance to align on approach before code gets written. It saves everyone time, especially yours.
+Amamos ideias ambiciosas — uma [Discussão](https://github.com/msitarzewski/agency-agents/discussions) só dá à comunidade a chance de alinhar a abordagem antes de o código ser escrito. Isso economiza tempo de todos, especialmente o seu.
 
-#### Things we'll always close
-- **Committed build output**: Generated files (`_site/`, compiled assets, converted agent files) should never be checked in. Users run `convert.sh` locally; its output is gitignored. When adding a new tool, adding that `.gitignore` rule is your step — see [Adding a Tool Integration](#adding-a-tool-integration).
-- **PRs that bulk-modify existing agents** without a prior discussion — even well-intentioned reformatting can create merge conflicts for other contributors.
-- **Near-duplicate "re-skins"**: New agents that are find-replace copies of an existing one (e.g. swapping a country or platform name) rather than genuinely new specialists. Run `scripts/check-agent-originality.sh` before submitting — CI runs it automatically.
+#### O que sempre vamos fechar
+- **Saída de build commitada**: arquivos gerados (`_site/`, assets compilados, arquivos de agente convertidos) nunca devem ser versionados. Os usuários rodam o `convert.sh` localmente; a saída dele está no gitignore. Ao adicionar uma nova ferramenta, adicionar essa regra no `.gitignore` é o seu passo — veja [Adicionando uma integração de ferramenta](#adicionando-uma-integração-de-ferramenta).
+- **PRs que modificam em massa agentes existentes** sem uma discussão prévia — até uma reformatação bem-intencionada pode criar conflitos de merge para outros contribuidores.
+- **"Re-skins" quase duplicados**: agentes novos que são cópias de um existente com find-replace (por exemplo, trocando o nome de um país ou de uma plataforma) em vez de especialistas genuinamente novos. Rode `scripts/check-agent-originality.sh` antes de enviar — a CI o executa automaticamente.
 
-### Before Submitting
+### Antes de enviar
 
-1. **Test Your Agent**: Use it in real scenarios, iterate on feedback
-2. **Follow the Template**: Match the structure of existing agents
-3. **Add Examples**: Include at least 2-3 code/template examples
-4. **Define Metrics**: Include specific, measurable success criteria
-5. **Proofread**: Check for typos, formatting issues, clarity
-6. **Check it's original**: Run `./scripts/check-agent-originality.sh path/to/your-agent.md`. It compares your agent against the whole roster and flags near-duplicates (a swapped country/platform name won't fool it). A new agent should be genuinely new — if you're localizing for a market, make the platforms, tactics, and examples actually different, not a find-replace.
-7. **Check it comes through every tool intact**: Run `./scripts/test-convert-outputs.sh`. It regenerates every tool's output and confirms your agent survives each converter — description round-tripped, files parsing, nothing dropped — and that its frontmatter parses the way the desktop app reads it. Adding or editing an agent changes the generated product, so it will report **manifest drift** naming your agent — that's expected, and it is **advisory** on pull requests: CI prints it but does not fail on it. You don't need to touch `scripts/convert-outputs.sha256` at all; the maintainers regenerate it when your PR lands. (If you do run `--update`, that's fine too — the manifest has one line per agent, so it won't conflict with anyone else's PR, and the hashes are identical on Windows, macOS and Linux.)
+1. **Teste seu agente**: use-o em cenários reais, itere com base no feedback
+2. **Siga o template**: siga a estrutura dos agentes existentes
+3. **Adicione exemplos**: inclua pelo menos 2-3 exemplos de código/template
+4. **Defina métricas**: inclua critérios de sucesso específicos e mensuráveis
+5. **Revise o texto**: procure erros de digitação, problemas de formatação, clareza
+6. **Verifique se é original**: rode `./scripts/check-agent-originality.sh caminho/para/seu-agente.md`. Ele compara seu agente com o roster inteiro e aponta quase duplicados (trocar o nome de um país/plataforma não o engana). Um agente novo deve ser genuinamente novo — se você está localizando para um mercado, faça as plataformas, as táticas e os exemplos realmente diferentes, não um find-replace.
+7. **Verifique se ele passa intacto por todas as ferramentas**: rode `./scripts/test-convert-outputs.sh`. Ele regenera a saída de cada ferramenta e confirma que seu agente sobrevive a cada conversor — descrição preservada, arquivos sendo lidos por parser, nada descartado — e que o frontmatter é lido da forma como o app desktop lê. Adicionar ou editar um agente muda o produto gerado, então ele vai reportar **manifest drift** apontando o seu agente — isso é esperado e é **consultivo** em pull requests: a CI imprime, mas não reprova por isso. Você não precisa tocar em `scripts/convert-outputs.sha256` de jeito nenhum; os mantenedores o regeneram quando seu PR entra. (Se você rodar `--update`, também está tudo bem — o manifesto tem uma linha por agente, então não vai conflitar com o PR de ninguém, e os hashes são idênticos no Windows, no macOS e no Linux.)
 
-A word on why these checks exist. People are building genuinely remarkable things on top of these agents, and thousands rely on them every day across a dozen different tools. That's wonderful — and it means a small slip in one converter, or a stray quote in one file, quietly reaches all of them at once. Running the suite locally is how we keep that smooth for everyone downstream. It takes about a minute, and it means your work arrives exactly as you wrote it, in every tool, for everyone. Thank you for taking the extra step — it's a real kindness to people you'll never meet.
+Uma palavra sobre por que essas verificações existem. As pessoas estão construindo coisas realmente notáveis em cima destes agentes, e milhares dependem deles todos os dias em uma dúzia de ferramentas diferentes. Isso é ótimo — e significa que um pequeno escorregão em um conversor, ou uma aspas perdida em um arquivo, alcança todos eles de uma vez, em silêncio. Rodar a suíte localmente é como mantemos isso fluindo para todos a jusante. Leva cerca de um minuto, e garante que seu trabalho chega exatamente como você escreveu, em cada ferramenta, para todos. Obrigado por dar esse passo extra — é uma gentileza real com pessoas que você nunca vai conhecer.
 
-### Submitting Your PR
+### Enviando seu PR
 
-1. **Fork** the repository
-2. **Create a branch**: `git checkout -b add-agent-name`
-3. **Make your changes**: Add your agent file(s)
-4. **Commit**: `git commit -m "Add [Agent Name] specialist"`
-5. **Push**: `git push origin add-agent-name`
-6. **Open a Pull Request** with:
-   - Clear title: "Add [Agent Name] - [Category]"
-   - Description of what the agent does
-   - Why this agent is needed (use case)
-   - Any testing you've done
+1. **Faça um fork** do repositório
+2. **Crie um branch**: `git checkout -b add-agent-name`
+3. **Faça suas mudanças**: adicione seu(s) arquivo(s) de agente
+4. **Faça o commit**: `git commit -m "Add [Agent Name] specialist"`
+5. **Faça o push**: `git push origin add-agent-name`
+6. **Abra um Pull Request** com:
+   - Título claro: "Add [Agent Name] - [Category]"
+   - Descrição do que o agente faz
+   - Por que este agente é necessário (caso de uso)
+   - Qualquer teste que você tenha feito
 
-### PR Review Process
+### Processo de revisão do PR
 
-1. **Community Review**: Other contributors may provide feedback
-2. **Iteration**: Address feedback and make improvements
-3. **Approval**: Maintainers will approve when ready
-4. **Merge**: Your contribution becomes part of The Agency!
+1. **Revisão da comunidade**: outros contribuidores podem dar feedback
+2. **Iteração**: trate o feedback e faça melhorias
+3. **Aprovação**: os mantenedores aprovam quando estiver pronto
+4. **Merge**: sua contribuição passa a fazer parte da The Agency!
 
-### PR Template
+### Template de PR
 
 ```markdown
 ## Agent Information
@@ -371,24 +371,24 @@ A word on why these checks exist. People are building genuinely remarkable thing
 
 ---
 
-## 📐 Style Guide
+## 📐 Guia de Estilo (Style Guide)
 
-### Writing Style
+### Estilo de escrita
 
-- **Be specific**: "Reduce page load by 60%" not "Make it faster"
-- **Be concrete**: "Create React components with TypeScript" not "Build UIs"
-- **Be memorable**: Give agents personality, not generic corporate speak
-- **Be practical**: Include real code, not pseudo-code
+- **Seja específico**: "Reduza o carregamento da página em 60%", não "Deixe mais rápido"
+- **Seja concreto**: "Crie componentes React com TypeScript", não "Construa UIs"
+- **Seja memorável**: dê personalidade aos agentes, não fale corporativo genérico
+- **Seja prático**: inclua código real, não pseudocódigo
 
-### Formatting
+### Formatação
 
-- Use **Markdown formatting** consistently
-- Include **emojis** for section headers (makes scanning easier)
-- Use **code blocks** for all code examples with proper syntax highlighting
-- Use **tables** for comparing options or showing metrics
-- Use **bold** for emphasis, `code` for technical terms
+- Use **formatação Markdown** de forma consistente
+- Inclua **emojis** nos cabeçalhos de seção (facilitam a leitura rápida)
+- Use **blocos de código** em todos os exemplos, com destaque de sintaxe adequado
+- Use **tabelas** para comparar opções ou mostrar métricas
+- Use **negrito** para ênfase e `code` para termos técnicos
 
-### Code Examples
+### Exemplos de código
 
 ```markdown
 ## Example Code Block
@@ -408,73 +408,73 @@ interface AgentExample {
 \`\`\`
 ```
 
-### Tone
+### Tom
 
-- **Professional but approachable**: Not overly formal or casual
-- **Confident but not arrogant**: "Here's the best approach" not "Maybe you could try..."
-- **Helpful but not hand-holding**: Assume competence, provide depth
-- **Personality-driven**: Each agent should have a unique voice
-
----
-
-## 🌟 Recognition
-
-Contributors who make significant contributions will be:
-
-- Listed in the README acknowledgments section
-- Highlighted in release notes
-- Featured in "Agent of the Week" showcases (if applicable)
-- Given credit in the agent file itself
+- **Profissional mas acessível**: nem formal demais, nem informal demais
+- **Confiante mas não arrogante**: "Aqui está a melhor abordagem", não "Talvez você possa tentar..."
+- **Útil sem pegar na mão**: assuma competência, ofereça profundidade
+- **Orientado por personalidade**: cada agente deve ter uma voz única
 
 ---
 
-## 🤔 Questions?
+## 🌟 Reconhecimento (Recognition)
 
-- **General Questions**: [GitHub Discussions](https://github.com/msitarzewski/agency-agents/discussions)
-- **Bug Reports**: [GitHub Issues](https://github.com/msitarzewski/agency-agents/issues)
-- **Feature Requests**: [GitHub Issues](https://github.com/msitarzewski/agency-agents/issues)
-- **Community Chat**: [Join our discussions](https://github.com/msitarzewski/agency-agents/discussions)
+Contribuidores com contribuições significativas serão:
 
----
-
-## 📚 Resources
-
-### For New Contributors
-
-- [README.md](README.md) - Overview and agent catalog
-- [Example: Frontend Developer](engineering/engineering-frontend-developer.md) - Well-structured agent example
-- [Example: Reddit Community Builder](marketing/marketing-reddit-community-builder.md) - Great personality example
-- [Example: Whimsy Injector](design/design-whimsy-injector.md) - Creative specialist example
-
-### For Agent Design
-
-- Read existing agents for inspiration
-- Study the patterns that work well
-- Test your agents in real scenarios
-- Iterate based on feedback
+- Listados na seção de agradecimentos do README
+- Destacados nas notas de versão
+- Apresentados nos showcases "Agente da Semana" (se aplicável)
+- Creditados no próprio arquivo do agente
 
 ---
 
-## 🎉 Thank You!
+## 🤔 Perguntas? (Questions?)
 
-Your contributions make The Agency better for everyone. Whether you're:
+- **Dúvidas gerais**: [Discussões do GitHub](https://github.com/msitarzewski/agency-agents/discussions)
+- **Relatos de bug**: [Issues do GitHub](https://github.com/msitarzewski/agency-agents/issues)
+- **Solicitações de feature**: [Issues do GitHub](https://github.com/msitarzewski/agency-agents/issues)
+- **Chat da comunidade**: [Participe das nossas discussões](https://github.com/msitarzewski/agency-agents/discussions)
 
-- Adding a new agent
-- Improving documentation
-- Fixing bugs
-- Sharing success stories
-- Helping other contributors
+---
 
-**You're making a difference. Thank you!**
+## 📚 Recursos (Resources)
+
+### Para novos contribuidores
+
+- [README.md](README.md) - Visão geral e catálogo de agentes
+- [Exemplo: Frontend Developer](engineering/engineering-frontend-developer.md) - Exemplo de agente bem estruturado
+- [Exemplo: Reddit Community Builder](marketing/marketing-reddit-community-builder.md) - Ótimo exemplo de personalidade
+- [Exemplo: Whimsy Injector](design/design-whimsy-injector.md) - Exemplo de especialista criativo
+
+### Para design de agentes
+
+- Leia os agentes existentes em busca de inspiração
+- Estude os padrões que funcionam bem
+- Teste seus agentes em cenários reais
+- Itere com base no feedback
+
+---
+
+## 🎉 Obrigado! (Thank You!)
+
+Suas contribuições tornam a The Agency melhor para todos. Seja você quem:
+
+- Adiciona um novo agente
+- Melhora a documentação
+- Corrige bugs
+- Compartilha histórias de sucesso
+- Ajuda outros contribuidores
+
+**Você está fazendo a diferença. Obrigado!**
 
 ---
 
 <div align="center">
 
-**Questions? Ideas? Feedback?**
+**Perguntas? Ideias? Feedback?**
 
 [Open an Issue](https://github.com/msitarzewski/agency-agents/issues) • [Start a Discussion](https://github.com/msitarzewski/agency-agents/discussions) • [Submit a PR](https://github.com/msitarzewski/agency-agents/pulls)
 
-Made with ❤️ by the community
+Feito com ❤️ pela comunidade
 
 </div>

@@ -1,28 +1,28 @@
-# 🔌 Integrations
+# 🔌 Integrações (Integrations)
 
-This directory contains The Agency integrations and converted formats for
-supported agentic coding tools.
+Este diretório contém as integrações e os formatos convertidos da The Agency para
+ferramentas de codificação agêntica compatíveis.
 
-## Supported Tools
+## Ferramentas Suportadas (Supported Tools)
 
-- **[Claude Code](#claude-code)** — `.md` agents, use the repo directly
-- **[GitHub Copilot](#github-copilot)** — `.md` agents, use the repo directly
-- **[Antigravity](#antigravity)** — `SKILL.md` per agent in `antigravity/`
-- **[Gemini CLI](#gemini-cli)** — `.md` agent files in `gemini-cli/agents/`
-- **[OpenCode](#opencode)** — `.md` agent files in `opencode/`
-- **[OpenClaw](#openclaw)** — `SOUL.md` + `AGENTS.md` + `IDENTITY.md` workspaces
-- **[Cursor](#cursor)** — `.mdc` rule files in `cursor/`
-- **[Aider](#aider)** — `CONVENTIONS.md` roster index in `aider/`
-- **[Windsurf](#windsurf)** — `.windsurfrules` in `windsurf/`
-- **[Kimi Code](#kimi-code)** — YAML agent specs in `kimi/`
-- **[Qwen Code](#qwen-code)** — project-scoped `.md` SubAgents in `.qwen/agents/`
-- **[Codex](#codex)** — `.toml` custom agents in `codex/`
-- **[Mistral Vibe](vibe/README.md)** — `.toml` agents + prompt files generated in `vibe/`
-- **Osaurus** -- `SKILL.md` skills generated in `osaurus/`
-- **[Hermes](hermes/README.md)** -- lazy-router plugin generated in `hermes/`
-- **[DeepSeek Harness](#deepseek-harness)** — `SKILL.md` skills in `dsh/`, installed to `~/.dsh/skills/`
+- **[Claude Code](#claude-code)** — agentes `.md`, use o repositório diretamente
+- **[GitHub Copilot](#github-copilot)** — agentes `.md`, use o repositório diretamente
+- **[Antigravity](#antigravity)** — `SKILL.md` por agente em `antigravity/`
+- **[Gemini CLI](#gemini-cli)** — arquivos de agente `.md` em `gemini-cli/agents/`
+- **[OpenCode](#opencode)** — arquivos de agente `.md` em `opencode/`
+- **[OpenClaw](#openclaw)** — workspaces `SOUL.md` + `AGENTS.md` + `IDENTITY.md`
+- **[Cursor](#cursor)** — arquivos de regra `.mdc` em `cursor/`
+- **[Aider](#aider)** — índice de roster em `CONVENTIONS.md` em `aider/`
+- **[Windsurf](#windsurf)** — `.windsurfrules` em `windsurf/`
+- **[Kimi Code](#kimi-code)** — especificações de agente em YAML em `kimi/`
+- **[Qwen Code](#qwen-code)** — SubAgents `.md` com escopo de projeto em `.qwen/agents/`
+- **[Codex](#codex)** — agentes personalizados `.toml` em `codex/`
+- **[Mistral Vibe](vibe/README.md)** — agentes `.toml` + arquivos de prompt gerados em `vibe/`
+- **Osaurus** -- skills `SKILL.md` geradas em `osaurus/`
+- **[Hermes](hermes/README.md)** -- plugin lazy-router gerado em `hermes/`
+- **[DeepSeek Harness](#deepseek-harness)** — skills `SKILL.md` em `dsh/`, instaladas em `~/.dsh/skills/`
 
-## Quick Install
+## Instalação Rápida (Quick Install)
 
 ```bash
 # Install for all detected tools automatically
@@ -46,20 +46,20 @@ supported agentic coding tools.
 ./scripts/install.sh --tool qwen
 ```
 
-If you install OpenClaw and the gateway is already running, restart it after installation:
+Se você instalar o OpenClaw e o gateway já estiver em execução, reinicie-o depois da instalação:
 
 ```bash
 openclaw gateway restart
 ```
 
-For project-scoped tools such as OpenCode, Cursor, Aider, Windsurf, and Qwen
-Code, run
-the installer from your target project root as shown in the tool-specific
-sections below.
+Para ferramentas com escopo de projeto, como OpenCode, Cursor, Aider, Windsurf e Qwen
+Code, execute
+o instalador a partir da raiz do projeto de destino, como mostrado nas seções
+específicas de cada ferramenta abaixo.
 
-## Regenerating Integration Files
+## Regerar os Arquivos de Integração (Regenerating Integration Files)
 
-If you add or modify agents, regenerate all integration files:
+Se você adicionar ou modificar agentes, regenere todos os arquivos de integração:
 
 ```bash
 ./scripts/convert.sh
@@ -69,8 +69,8 @@ If you add or modify agents, regenerate all integration files:
 
 ## Claude Code
 
-The Agency was originally designed for Claude Code. Agents work natively
-without conversion.
+A The Agency foi originalmente desenhada para o Claude Code. Os agentes funcionam nativamente
+sem conversão.
 
 ```bash
 cp -r <category>/*.md ~/.claude/agents/
@@ -78,148 +78,148 @@ cp -r <category>/*.md ~/.claude/agents/
 ./scripts/install.sh --tool claude-code
 ```
 
-See [claude-code/README.md](claude-code/README.md) for details.
+Veja [claude-code/README.md](claude-code/README.md) para detalhes.
 
 ---
 
 ## GitHub Copilot
 
-The Agency also works natively with GitHub Copilot. Agents can be copied
-directly into `~/.github/agents/` and `~/.copilot/agents/` without conversion.
+A The Agency também funciona nativamente com o GitHub Copilot. Os agentes podem ser copiados
+diretamente para `~/.github/agents/` e `~/.copilot/agents/` sem conversão.
 
 ```bash
 ./scripts/install.sh --tool copilot
 ```
 
-See [github-copilot/README.md](github-copilot/README.md) for details.
+Veja [github-copilot/README.md](github-copilot/README.md) para detalhes.
 
 ---
 
 ## Antigravity
 
-Skills are installed to `~/.gemini/config/skills/`. Each agent becomes
-a separate skill prefixed with `agency-` to avoid naming conflicts.
+As skills são instaladas em `~/.gemini/config/skills/`. Cada agente se torna
+uma skill separada com o prefixo `agency-`, para evitar conflitos de nome.
 
 ```bash
 ./scripts/install.sh --tool antigravity
 ```
 
-See [antigravity/README.md](antigravity/README.md) for details.
+Veja [antigravity/README.md](antigravity/README.md) para detalhes.
 
 ---
 
 ## Gemini CLI
 
-Agents are packaged as Gemini CLI subagents.
-Subagents are installed to `~/.gemini/agents/`.
-Because the agent files are generated artifacts, run
-`./scripts/convert.sh --tool gemini-cli` before installing from a fresh clone.
+Os agentes são empacotados como subagentes do Gemini CLI.
+Os subagentes são instalados em `~/.gemini/agents/`.
+Como os arquivos de agente são artefatos gerados, execute
+`./scripts/convert.sh --tool gemini-cli` antes de instalar a partir de um clone novo.
 
 ```bash
 ./scripts/convert.sh --tool gemini-cli
 ./scripts/install.sh --tool gemini-cli
 ```
 
-See [gemini-cli/README.md](gemini-cli/README.md) for details.
+Veja [gemini-cli/README.md](gemini-cli/README.md) para detalhes.
 
 ---
 
 ## OpenCode
 
-Each agent becomes a project-scoped `.md` file in `.opencode/agents/`.
+Cada agente se torna um arquivo `.md` com escopo de projeto em `.opencode/agents/`.
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool opencode
 ```
 
-See [opencode/README.md](opencode/README.md) for details.
+Veja [opencode/README.md](opencode/README.md) para detalhes.
 
 ---
 
 ## OpenClaw
 
-Each agent becomes an OpenClaw workspace containing `SOUL.md`, `AGENTS.md`,
-and `IDENTITY.md`.
+Cada agente se torna um workspace do OpenClaw contendo `SOUL.md`, `AGENTS.md`
+e `IDENTITY.md`.
 
-Before installing, generate the OpenClaw workspaces:
+Antes de instalar, gere os workspaces do OpenClaw:
 
 ```bash
 ./scripts/convert.sh --tool openclaw
 ```
 
-Then install them:
+Depois instale-os:
 
 ```bash
 ./scripts/install.sh --tool openclaw
 ```
 
-See [openclaw/README.md](openclaw/README.md) for details.
+Veja [openclaw/README.md](openclaw/README.md) para detalhes.
 
 ---
 
 ## Cursor
 
-Each agent becomes a `.mdc` rule file. Rules are project-scoped — run the
-installer from your project root.
+Cada agente se torna um arquivo de regra `.mdc`. As regras têm escopo de projeto — execute o
+instalador a partir da raiz do seu projeto.
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool cursor
 ```
 
-See [cursor/README.md](cursor/README.md) for details.
+Veja [cursor/README.md](cursor/README.md) para detalhes.
 
 ---
 
 ## Aider
 
-`CONVENTIONS.md` is the roster index — name, description, and the path to each
-agent's full instructions. Aider keeps a conventions file in context for the
-whole session, so the file lists the agents instead of inlining a million
-tokens of them.
+`CONVENTIONS.md` é o índice do roster — nome, descrição e o caminho para as
+instruções completas de cada agente. O Aider mantém um arquivo de convenções no contexto durante
+toda a sessão, então o arquivo lista os agentes em vez de embutir um milhão de
+tokens deles.
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool aider
 ```
 
-See [aider/README.md](aider/README.md) for details.
+Veja [aider/README.md](aider/README.md) para detalhes.
 
 ---
 
 ## Windsurf
 
-All agents are consolidated into a single `.windsurfrules` file for your
-project root.
+Todos os agentes são consolidados em um único arquivo `.windsurfrules` para a raiz
+do seu projeto.
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool windsurf
 ```
 
-See [windsurf/README.md](windsurf/README.md) for details.
+Veja [windsurf/README.md](windsurf/README.md) para detalhes.
 
 ---
 
 ## Kimi Code
 
-Each agent is converted to a Kimi Code CLI agent specification (YAML format with
-separate system prompt files). Agents are installed to `~/.config/kimi/agents/`.
+Cada agente é convertido em uma especificação de agente do Kimi Code CLI (formato YAML com
+arquivos de system prompt separados). Os agentes são instalados em `~/.config/kimi/agents/`.
 
-Because the Kimi agent files are generated from the source Markdown, run
-`./scripts/convert.sh --tool kimi` before installing from a fresh clone.
+Como os arquivos de agente do Kimi são gerados a partir do Markdown-fonte, execute
+`./scripts/convert.sh --tool kimi` antes de instalar a partir de um clone novo.
 
 ```bash
 ./scripts/convert.sh --tool kimi
 ./scripts/install.sh --tool kimi
 ```
 
-### Usage
+### Uso
 
-After installation, use an agent with the `--agent-file` flag:
+Depois da instalação, use um agente com a flag `--agent-file`:
 
 ```bash
 kimi --agent-file ~/.config/kimi/agents/frontend-developer/agent.yaml
 ```
 
-Or in a specific project:
+Ou em um projeto específico:
 
 ```bash
 cd /your/project
@@ -227,52 +227,52 @@ kimi --agent-file ~/.config/kimi/agents/frontend-developer/agent.yaml \
      --work-dir /your/project
 ```
 
-See [kimi/README.md](kimi/README.md) for details.
+Veja [kimi/README.md](kimi/README.md) para detalhes.
 
 ---
 
 ## Qwen Code
 
-Each agent becomes a project-scoped `.md` SubAgent file in `.qwen/agents/`.
+Cada agente se torna um arquivo SubAgent `.md` com escopo de projeto em `.qwen/agents/`.
 
-From a fresh clone, generate the Qwen files first:
+A partir de um clone novo, gere primeiro os arquivos do Qwen:
 
 ```bash
 ./scripts/convert.sh --tool qwen
 ```
 
-Then install them from your project root:
+Depois instale-os a partir da raiz do seu projeto:
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool qwen
 ```
 
-See [qwen/README.md](qwen/README.md) for details.
+Veja [qwen/README.md](qwen/README.md) para detalhes.
 
 ---
 
 ## Codex
 
-Each agent is converted into a standalone Codex custom agent TOML file and
-installed to `~/.codex/agents/`.
+Cada agente é convertido em um arquivo TOML de agente personalizado do Codex e
+instalado em `~/.codex/agents/`.
 
-Because Codex uses generated TOML files rather than the source Markdown
-directly, run the converter before installing from a fresh clone:
+Como o Codex usa arquivos TOML gerados em vez do Markdown-fonte
+diretamente, execute o conversor antes de instalar a partir de um clone novo:
 
 ```bash
 ./scripts/convert.sh --tool codex
 ./scripts/install.sh --tool codex
 ```
 
-See [codex/README.md](codex/README.md) for details.
+Veja [codex/README.md](codex/README.md) para detalhes.
 
 ---
 
 ## DeepSeek Harness
 
-Each agent becomes a DeepSeek Harness (DSH) skill — a `SKILL.md` prefixed with
-`agency-` — installed to `~/.dsh/skills/` (override with `DSH_HOME`). For
-project-scoped skills, run the installer from your project root with
+Cada agente se torna uma skill do DeepSeek Harness (DSH) — um `SKILL.md` com o prefixo
+`agency-` — instalada em `~/.dsh/skills/` (ajuste com `DSH_HOME`). Para
+skills com escopo de projeto, execute o instalador a partir da raiz do seu projeto com
 `DSH_SKILLS_DIR=.dsh/skills`.
 
 ```bash
@@ -280,4 +280,4 @@ project-scoped skills, run the installer from your project root with
 ./scripts/install.sh --tool dsh
 ```
 
-See [dsh/README.md](dsh/README.md) for details.
+Veja [dsh/README.md](dsh/README.md) para detalhes.

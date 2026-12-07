@@ -1,12 +1,12 @@
-# Multi-Agent Workflow: Landing Page Sprint
+# Workflow Multiagente: Sprint de Landing Page
 
-> Ship a conversion-optimized landing page in one day using 4 agents.
+> Publique uma landing page otimizada para conversão em um dia, usando 4 agentes.
 
-## The Scenario
+## O Cenário (The Scenario)
 
-You need a landing page for a new product launch. It needs to look great, convert visitors, and be live by end of day.
+Você precisa de uma landing page para o lançamento de um novo produto. Ela precisa ter ótima aparência, converter visitantes e estar no ar até o fim do dia.
 
-## Agent Team
+## Equipe de Agentes (Agent Team)
 
 | Agent | Role in this workflow |
 |-------|---------------------|
@@ -15,11 +15,11 @@ You need a landing page for a new product launch. It needs to look great, conver
 | Frontend Developer | Build it |
 | Growth Hacker | Optimize for conversion |
 
-## The Workflow
+## O Workflow (The Workflow)
 
-### Morning: Copy + Design (parallel)
+### Manhã: copy + design (em paralelo)
 
-**Step 1a — Activate Content Creator**
+**Passo 1a — Ative o Content Creator**
 
 ```
 Activate Content Creator.
@@ -41,7 +41,7 @@ Sections needed:
 Keep it scannable. No fluff.
 ```
 
-**Step 1b — Activate UI Designer (in parallel)**
+**Passo 1b — Ative o UI Designer (em paralelo)**
 
 ```
 Activate UI Designer.
@@ -57,9 +57,9 @@ Deliver:
 5. Responsive breakpoints (mobile, tablet, desktop)
 ```
 
-### Midday: Build
+### Meio-dia: build
 
-**Step 2 — Activate Frontend Developer**
+**Passo 2 — Ative o Frontend Developer**
 
 ```
 Activate Frontend Developer.
@@ -79,9 +79,9 @@ Requirements:
 Deliver a single index.html file ready to deploy.
 ```
 
-### Afternoon: Optimize
+### Tarde: otimização
 
-**Step 3 — Activate Growth Hacker**
+**Passo 3 — Ative o Growth Hacker**
 
 ```
 Activate Growth Hacker.
@@ -100,7 +100,7 @@ Evaluate:
 Give me specific changes, not general advice.
 ```
 
-## Timeline
+## Cronograma (Timeline)
 
 | Time | Activity | Agent |
 |------|----------|-------|
@@ -111,9 +111,9 @@ Give me specific changes, not general advice.
 | 15:30 | Apply feedback | Frontend Developer |
 | 16:30 | Ship | Deploy to Vercel/Netlify |
 
-## Key Patterns
+## Padrões-Chave (Key Patterns)
 
-1. **Parallel kickoff**: Copy and design happen at the same time since they're independent
-2. **Merge point**: Frontend Developer needs both outputs before starting
-3. **Feedback loop**: Growth Hacker reviews, then Frontend Developer applies changes
-4. **Time-boxed**: Each step has a clear timebox to prevent scope creep
+1. **Início paralelo**: copy e design acontecem ao mesmo tempo, porque são independentes
+2. **Ponto de convergência**: o Frontend Developer precisa das duas saídas antes de começar
+3. **Loop de feedback**: o Growth Hacker revisa e depois o Frontend Developer aplica as mudanças
+4. **Com timebox**: cada passo tem um timebox claro para evitar ampliação de escopo

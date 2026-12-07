@@ -1,14 +1,14 @@
-# ⚡ NEXUS Quick-Start Guide
+# ⚡ Guia de Início Rápido do NEXUS
 
-> **Get from zero to orchestrated multi-agent pipeline in 5 minutes.**
+> **Do zero ao pipeline multiagente orquestrado em 5 minutos.**
 
 ---
 
-## What is NEXUS?
+## O Que É o NEXUS? (What is NEXUS?)
 
-**NEXUS** (Network of EXperts, Unified in Strategy) turns The Agency's AI specialists into a coordinated pipeline. Instead of activating agents one at a time and hoping they work together, NEXUS defines exactly who does what, when, and how quality is verified at every step.
+**NEXUS** (Network of EXperts, Unified in Strategy) transforma os especialistas de IA da Agency em um pipeline coordenado. Em vez de ativar agentes um a um e torcer para que trabalhem juntos, o NEXUS define exatamente quem faz o quê, quando e como a qualidade é verificada em cada etapa.
 
-## Choose Your Mode
+## Escolha Seu Modo (Choose Your Mode)
 
 | I want to... | Use | Agents | Time |
 |-------------|-----|--------|------|
@@ -18,9 +18,9 @@
 
 ---
 
-## 🚀 NEXUS-Full: Start a Complete Project
+## 🚀 NEXUS-Full: Iniciar um Projeto Completo (NEXUS-Full: Start a Complete Project)
 
-**Copy this prompt to activate the full pipeline:**
+**Copie este prompt para ativar o pipeline completo:**
 
 ```
 Activate Agents Orchestrator in NEXUS-Full mode.
@@ -43,9 +43,9 @@ Maximum 3 retries per task before escalation.
 
 ---
 
-## 🏃 NEXUS-Sprint: Build a Feature or MVP
+## 🏃 NEXUS-Sprint: Construir uma Feature ou MVP (NEXUS-Sprint: Build a Feature or MVP)
 
-**Copy this prompt:**
+**Copie este prompt:**
 
 ```
 Activate Agents Orchestrator in NEXUS-Sprint mode.
@@ -68,18 +68,18 @@ Reality Checker approval required before launch.
 
 ---
 
-## 🎯 NEXUS-Micro: Do a Specific Task
+## 🎯 NEXUS-Micro: Executar uma Tarefa Específica (NEXUS-Micro: Do a Specific Task)
 
-**Pick your scenario and copy the prompt:**
+**Escolha seu cenário e copie o prompt:**
 
-### Fix a Bug
+### Corrigir um bug
 ```
 Activate Backend Architect to investigate and fix [BUG DESCRIPTION].
 After fix, activate API Tester to verify the fix.
 Then activate Evidence Collector to confirm no visual regressions.
 ```
 
-### Run a Marketing Campaign
+### Executar uma campanha de marketing
 ```
 Activate Social Media Strategist as campaign lead for [CAMPAIGN DESCRIPTION].
 Team: Content Creator, Twitter Engager, Instagram Curator, Reddit Community Builder.
@@ -88,14 +88,14 @@ Analytics Reporter tracks performance daily.
 Growth Hacker optimizes channels weekly.
 ```
 
-### Conduct a Compliance Audit
+### Conduzir uma auditoria de conformidade
 ```
 Activate Legal Compliance Checker for comprehensive compliance audit.
 Scope: [GDPR / CCPA / HIPAA / ALL]
 After audit, activate Executive Summary Generator to create stakeholder report.
 ```
 
-### Investigate Performance Issues
+### Investigar problemas de desempenho
 ```
 Activate Performance Benchmarker to diagnose performance issues.
 Scope: [API response times / Page load / Database queries / All]
@@ -103,14 +103,14 @@ After diagnosis, activate Infrastructure Maintainer for optimization.
 DevOps Automator deploys any infrastructure changes.
 ```
 
-### Market Research
+### Pesquisa de mercado
 ```
 Activate Trend Researcher for market intelligence on [DOMAIN].
 Deliverables: Competitive landscape, market sizing, trend forecast.
 After research, activate Executive Summary Generator for executive brief.
 ```
 
-### UX Improvement
+### Melhoria de UX
 ```
 Activate UX Researcher to identify usability issues in [FEATURE/PRODUCT].
 After research, activate UX Architect to design improvements.
@@ -120,7 +120,7 @@ Evidence Collector verifies improvements.
 
 ---
 
-## 📁 Strategy Documents
+## 📁 Documentos de Estratégia (Strategy Documents)
 
 | Document | Purpose | Location |
 |----------|---------|----------|
@@ -141,18 +141,18 @@ Evidence Collector verifies improvements.
 
 ---
 
-## 🔑 Key Concepts in 30 Seconds
+## 🔑 Conceitos-Chave em 30 Segundos (Key Concepts in 30 Seconds)
 
-1. **Quality Gates** — No phase advances without evidence-based approval
-2. **Dev↔QA Loop** — Every task is built then tested; PASS to proceed, FAIL to retry (max 3)
-3. **Handoffs** — Structured context transfer between agents (never start cold)
-4. **Reality Checker** — Final quality authority; defaults to "NEEDS WORK"
-5. **Agents Orchestrator** — Pipeline controller managing the entire flow
-6. **Evidence Over Claims** — Screenshots, test results, and data — not assertions
+1. **Gates de Qualidade** — Nenhuma fase avança sem aprovação baseada em evidências
+2. **Loop Dev↔QA** — Cada tarefa é construída e depois testada; PASS para seguir, FAIL para tentar de novo (máximo 3)
+3. **Handoffs** — Transferência estruturada de contexto entre agentes (nunca comece a frio)
+4. **Reality Checker** — Autoridade final de qualidade; o padrão dele é "NEEDS WORK"
+5. **Agents Orchestrator** — Controlador do pipeline que gere todo o fluxo
+6. **Evidência Acima de Alegações** — Screenshots, resultados de testes e dados — não afirmações
 
 ---
 
-## 🎭 The Agents at a Glance
+## 🎭 Os Agentes em Resumo (The Agents at a Glance)
 
 ```
 ENGINEERING         │ DESIGN              │ MARKETING
@@ -187,8 +187,8 @@ Exec Summary Gen.   │ Terminal Integration│ Report Distribution
 
 <div align="center">
 
-**Start with a mode. Follow the playbook. Trust the pipeline.**
+**Escolha um modo. Siga o playbook. Confie no pipeline.**
 
-`strategy/nexus-strategy.md` — The complete doctrine
+`strategy/nexus-strategy.md` — A doutrina completa
 
 </div>

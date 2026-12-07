@@ -1,10 +1,10 @@
-# Multi-Agent Workflow: Startup MVP with Persistent Memory
+# Workflow Multiagente: MVP de Startup com Memória Persistente
 
-> The same startup MVP workflow from [workflow-startup-mvp.md](workflow-startup-mvp.md), but with an MCP memory server handling state between agents. No more copy-paste handoffs.
+> O mesmo workflow de MVP de startup de [workflow-startup-mvp.md](workflow-startup-mvp.md), mas com um servidor de memória MCP cuidando do estado entre os agentes. Chega de handoffs por copiar e colar.
 
-## The Problem with Manual Handoffs
+## O Problema dos Handoffs Manuais (The Problem with Manual Handoffs)
 
-In the standard workflow, every agent-to-agent transition looks like this:
+No workflow padrão, cada transição de agente para agente se parece com isto:
 
 ```
 Activate Backend Architect.
@@ -16,16 +16,16 @@ Design the API and database schema for RetroBoard.
 ...
 ```
 
-You are the glue. You copy-paste outputs between agents, keep track of what's been done, and hope you don't lose context along the way. It works for small projects, but it falls apart when:
+Você é a cola. Você copia e cola saídas entre os agentes, controla o que já foi feito e torce para não perder contexto no caminho. Funciona em projetos pequenos, mas desmorona quando:
 
-- Sessions time out and you lose the output
-- Multiple agents need the same context
-- QA fails and you need to rewind to a previous state
-- The project spans days or weeks across many sessions
+- As sessões expiram e você perde a saída
+- Vários agentes precisam do mesmo contexto
+- O QA falha e você precisa voltar a um estado anterior
+- O projeto se estende por dias ou semanas em muitas sessões
 
-## The Fix
+## A Solução (The Fix)
 
-With an MCP memory server installed, agents store their deliverables in memory and retrieve what they need automatically. Handoffs become:
+Com um servidor de memória MCP instalado, os agentes guardam suas entregas na memória e recuperam automaticamente o que precisam. Os handoffs passam a ser:
 
 ```
 Activate Backend Architect.
@@ -34,17 +34,17 @@ Project: RetroBoard. Recall previous context for this project
 and design the API and database schema.
 ```
 
-The agent searches memory for RetroBoard context, finds the sprint plan and research brief stored by previous agents, and picks up from there.
+O agente busca na memória o contexto do RetroBoard, encontra o plano de sprint e o brief de pesquisa guardados pelos agentes anteriores e continua a partir dali.
 
-## Setup
+## Configuração (Setup)
 
-Install any MCP-compatible memory server that supports `remember`, `recall`, and `rollback` operations. See [integrations/mcp-memory/README.md](../integrations/mcp-memory/README.md) for setup.
+Instale qualquer servidor de memória compatível com MCP que suporte as operações `remember`, `recall` e `rollback`. Veja [integrations/mcp-memory/README.md](../integrations/mcp-memory/README.md) para a configuração.
 
-## The Scenario
+## O Cenário (The Scenario)
 
-Same as the standard workflow: a SaaS team retrospective tool (RetroBoard), 4 weeks to MVP, solo developer.
+O mesmo do workflow padrão: uma ferramenta SaaS de retrospectiva de equipe (RetroBoard), 4 semanas até o MVP, um desenvolvedor solo.
 
-## Agent Team
+## Equipe de Agentes (Agent Team)
 
 | Agent | Role in this workflow |
 |-------|---------------------|
@@ -56,13 +56,13 @@ Same as the standard workflow: a SaaS team retrospective tool (RetroBoard), 4 we
 | Growth Hacker | Plan launch strategy while building |
 | Reality Checker | Gate each milestone before moving on |
 
-Each agent has a Memory Integration section in their prompt (see [integrations/mcp-memory/README.md](../integrations/mcp-memory/README.md) for how to add it).
+Cada agente tem uma seção Memory Integration no seu prompt (veja [integrations/mcp-memory/README.md](../integrations/mcp-memory/README.md) para saber como adicioná-la).
 
-## The Workflow
+## O Workflow (The Workflow)
 
-### Week 1: Discovery + Architecture
+### Semana 1: descoberta + arquitetura
 
-**Step 1 — Activate Sprint Prioritizer**
+**Passo 1 — Ative o Sprint Prioritizer**
 
 ```
 Activate Sprint Prioritizer.
@@ -76,9 +76,9 @@ Break this into 4 weekly sprints with clear deliverables and acceptance criteria
 Remember your sprint plan tagged for this project when done.
 ```
 
-The Sprint Prioritizer produces the sprint plan and stores it in memory tagged with `sprint-prioritizer`, `retroboard`, and `sprint-plan`.
+O Sprint Prioritizer produz o plano de sprint e o guarda na memória com as tags `sprint-prioritizer`, `retroboard` e `sprint-plan`.
 
-**Step 2 — Activate UX Researcher (in parallel)**
+**Passo 2 — Ative o UX Researcher (em paralelo)**
 
 ```
 Activate UX Researcher.
@@ -94,9 +94,9 @@ Run a quick competitive analysis and identify:
 Output a 1-page research brief. Remember it tagged for this project when done.
 ```
 
-The UX Researcher stores the research brief tagged with `ux-researcher`, `retroboard`, and `research-brief`.
+O UX Researcher guarda o brief de pesquisa com as tags `ux-researcher`, `retroboard` e `research-brief`.
 
-**Step 3 — Hand off to Backend Architect**
+**Passo 3 — Repasse para o Backend Architect**
 
 ```
 Activate Backend Architect.
@@ -113,11 +113,11 @@ Design:
 Remember each deliverable tagged for this project and for the frontend-developer.
 ```
 
-The Backend Architect recalls the sprint plan and research brief from memory automatically. No copy-paste. It stores its schema and API spec tagged with `backend-architect`, `retroboard`, `api-spec`, and `frontend-developer`.
+O Backend Architect recupera automaticamente da memória o plano de sprint e o brief de pesquisa. Sem copiar e colar. Ele guarda o schema e a especificação da API com as tags `backend-architect`, `retroboard`, `api-spec` e `frontend-developer`.
 
-### Week 2: Build Core Features
+### Semana 2: construir as features centrais
 
-**Step 4 — Activate Frontend Developer + Rapid Prototyper**
+**Passo 4 — Ative o Frontend Developer + Rapid Prototyper**
 
 ```
 Activate Frontend Developer.
@@ -134,9 +134,9 @@ Focus on real-time: when one user adds a card, everyone sees it.
 Remember your progress tagged for this project.
 ```
 
-The Frontend Developer pulls the API spec from memory and builds against it.
+O Frontend Developer puxa a especificação da API da memória e constrói sobre ela.
 
-**Step 5 — Reality Check at midpoint**
+**Passo 5 — Reality Check no meio do caminho**
 
 ```
 Activate Reality Checker.
@@ -153,11 +153,11 @@ Evaluate:
 Remember your verdict tagged for this project.
 ```
 
-The Reality Checker has full visibility into everything produced so far — the sprint plan, research brief, schema, API spec, and frontend progress — without you having to collect and paste it all.
+O Reality Checker tem visibilidade completa de tudo o que foi produzido até aqui — plano de sprint, brief de pesquisa, schema, especificação da API e progresso do frontend — sem que você precise coletar e colar tudo.
 
-### Week 3: Polish + Landing Page
+### Semana 3: polimento + landing page
 
-**Step 6 — Frontend Developer continues, Growth Hacker starts**
+**Passo 6 — O Frontend Developer continua, o Growth Hacker começa**
 
 ```
 Activate Growth Hacker.
@@ -177,9 +177,9 @@ Create a launch plan:
 Remember the launch plan tagged for this project.
 ```
 
-### Week 4: Launch
+### Semana 4: lançamento
 
-**Step 7 — Final Reality Check**
+**Passo 7 — Reality Check final**
 
 ```
 Activate Reality Checker.
@@ -198,9 +198,9 @@ Run through the launch checklist and give a GO / NO-GO decision.
 Require evidence for each criterion.
 ```
 
-### When QA Fails: Rollback
+### Quando o QA falha: rollback
 
-In the standard workflow, when the Reality Checker rejects a deliverable, you go back to the responsible agent and try to explain what went wrong. With memory, the recovery loop is tighter:
+No workflow padrão, quando o Reality Checker rejeita uma entrega, você volta ao agente responsável e tenta explicar o que deu errado. Com memória, o ciclo de recuperação é mais enxuto:
 
 ```
 Activate Backend Architect.
@@ -211,9 +211,9 @@ Roll back to your last known-good schema and address the specific issues raised.
 Remember the updated deliverables when done.
 ```
 
-The Backend Architect can see exactly what the Reality Checker flagged, recall its own previous work, roll back to a checkpoint, and produce a fix — all without you manually tracking versions.
+O Backend Architect consegue ver exatamente o que o Reality Checker apontou, recuperar seu próprio trabalho anterior, voltar a um checkpoint e produzir uma correção — tudo sem que você controle versões manualmente.
 
-## Before and After
+## Antes e Depois (Before and After)
 
 | Aspect | Standard Workflow | With Memory |
 |--------|------------------|-------------|
@@ -224,15 +224,15 @@ The Backend Architect can see exactly what the Reality Checker flagged, recall i
 | **Multi-day projects** | Re-establish context every session | Agent picks up where it left off |
 | **Setup required** | None | Install an MCP memory server |
 
-## Key Patterns
+## Padrões-Chave (Key Patterns)
 
-1. **Tag everything with the project name**: This is what makes recall work. Every memory gets tagged with `retroboard` (or whatever your project is).
-2. **Tag deliverables for the receiving agent**: When the Backend Architect finishes an API spec, it tags the memory with `frontend-developer` so the Frontend Developer finds it on recall.
-3. **Reality Checker gets full visibility**: Because all agents store their work in memory, the Reality Checker can recall everything for the project without you compiling it.
-4. **Rollback replaces manual undo**: When something fails, roll back to the last checkpoint instead of trying to figure out what changed.
+1. **Marque tudo com o nome do projeto**: é isso que faz o recall funcionar. Toda memória recebe a tag `retroboard` (ou o que for o seu projeto).
+2. **Marque as entregas para o agente receptor**: quando o Backend Architect termina uma especificação de API, ele marca a memória com `frontend-developer` para que o Frontend Developer a encontre no recall.
+3. **O Reality Checker ganha visibilidade completa**: como todos os agentes guardam seu trabalho na memória, o Reality Checker consegue recuperar tudo do projeto sem que você compile nada.
+4. **O rollback substitui o desfazer manual**: quando algo falha, volte ao último checkpoint em vez de tentar descobrir o que mudou.
 
-## Tips
+## Dicas (Tips)
 
-- You don't need to modify every agent at once. Start by adding Memory Integration to the agents you use most and expand from there.
-- The memory instructions are prompts, not code. The LLM interprets them and calls the MCP tools as needed. You can adjust the wording to match your style.
-- Any MCP-compatible memory server that supports `remember`, `recall`, `rollback`, and `search` tools will work with this workflow.
+- Você não precisa modificar todos os agentes de uma vez. Comece adicionando Memory Integration aos agentes que mais usa e expanda a partir daí.
+- As instruções de memória são prompts, não código. O LLM as interpreta e chama as ferramentas MCP conforme necessário. Você pode ajustar o texto ao seu estilo.
+- Qualquer servidor de memória compatível com MCP que suporte as ferramentas `remember`, `recall`, `rollback` e `search` funciona com este workflow.

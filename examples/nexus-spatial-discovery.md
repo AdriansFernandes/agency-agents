@@ -1,47 +1,47 @@
-# Nexus Spatial: Full Agency Discovery Exercise
+# Nexus Spatial: Exercício Completo de Descoberta da Agência
 
-> **Exercise type:** Multi-agent product discovery
-> **Date:** March 5, 2026
-> **Agents deployed:** 8 (in parallel)
-> **Duration:** ~10 minutes wall-clock time
-> **Purpose:** Demonstrate full-agency orchestration from opportunity identification through comprehensive planning
-
----
-
-## Table of Contents
-
-1. [The Opportunity](#1-the-opportunity)
-2. [Market Validation](#2-market-validation)
-3. [Technical Architecture](#3-technical-architecture)
-4. [Brand Strategy](#4-brand-strategy)
-5. [Go-to-Market & Growth](#5-go-to-market--growth)
-6. [Customer Support Blueprint](#6-customer-support-blueprint)
-7. [UX Research & Design Direction](#7-ux-research--design-direction)
-8. [Project Execution Plan](#8-project-execution-plan)
-9. [Spatial Interface Architecture](#9-spatial-interface-architecture)
-10. [Cross-Agent Synthesis](#10-cross-agent-synthesis)
+> **Tipo de exercício:** Descoberta de produto multiagente
+> **Data:** 5 de março de 2026
+> **Agentes mobilizados:** 8 (em paralelo)
+> **Duração:** ~10 minutos de tempo real
+> **Propósito:** Demonstrar a orquestração da agência inteira, da identificação da oportunidade até o planejamento completo
 
 ---
 
-## 1. The Opportunity
+## Sumário (Table of Contents)
 
-### How It Was Found
+1. [A Oportunidade](#1-a-oportunidade-1-the-opportunity)
+2. [Validação de Mercado](#2-validação-de-mercado-2-market-validation)
+3. [Arquitetura Técnica](#3-arquitetura-técnica-3-technical-architecture)
+4. [Estratégia de Marca](#4-estratégia-de-marca-4-brand-strategy)
+5. [Go-to-Market e Crescimento](#5-go-to-market-e-crescimento-5-go-to-market--growth)
+6. [Blueprint de Suporte ao Cliente](#6-blueprint-de-suporte-ao-cliente-6-customer-support-blueprint)
+7. [Direção de Pesquisa e Design de UX](#7-direção-de-pesquisa-e-design-de-ux-7-ux-research--design-direction)
+8. [Plano de Execução do Projeto](#8-plano-de-execução-do-projeto-8-project-execution-plan)
+9. [Arquitetura de Interface Espacial](#9-arquitetura-de-interface-espacial-9-spatial-interface-architecture)
+10. [Síntese Entre Agentes](#10-síntese-entre-agentes-10-cross-agent-synthesis)
 
-Web research across multiple sources identified three converging trends:
+---
 
-- **AI infrastructure/orchestration** is the fastest-growing software category (AI orchestration market valued at ~$13.5B in 2026, 22%+ CAGR)
-- **Spatial computing** (Vision Pro, WebXR) is maturing but lacks killer enterprise apps
-- Every existing AI workflow tool (LangSmith, n8n, Flowise, CrewAI) is a **flat 2D dashboard**
+## 1. A Oportunidade (1. The Opportunity)
 
-### The Concept: Nexus Spatial
+### Como foi encontrada
 
-An AI Agent Command Center in spatial computing -- a VisionOS + WebXR application that provides an immersive 3D command center for orchestrating, monitoring, and interacting with AI agents. Users visualize agent pipelines as 3D node graphs, monitor real-time outputs in spatial panels, build workflows with drag-and-drop in 3D space, and collaborate in shared spatial environments.
+Pesquisa web em múltiplas fontes identificou três tendências convergentes:
 
-### Why This Agency Is Uniquely Positioned
+- A **infraestrutura/orquestração de IA** é a categoria de software que mais cresce (mercado de orquestração de IA avaliado em ~US$ 13,5 bi em 2026, CAGR de 22%+)
+- A **computação espacial** (Vision Pro, WebXR) está amadurecendo, mas carece de apps corporativos matadores
+- Toda ferramenta de workflow de IA existente (LangSmith, n8n, Flowise, CrewAI) é um **dashboard 2D plano**
 
-The agency has deep spatial computing expertise (XR developers, VisionOS engineers, Metal specialists, interface architects) alongside a full engineering, design, marketing, and operations stack -- a rare combination for a product that demands both spatial computing mastery and enterprise software rigor.
+### O conceito: Nexus Spatial
 
-### Sources
+Um Centro de Comando de Agentes de IA em computação espacial -- uma aplicação VisionOS + WebXR que oferece um centro de comando 3D imersivo para orquestrar, monitorar e interagir com agentes de IA. Os usuários visualizam pipelines de agentes como grafos de nós em 3D, monitoram saídas em tempo real em painéis espaciais, constroem workflows com arrastar e soltar no espaço 3D e colaboram em ambientes espaciais compartilhados.
+
+### Por que esta agência está posicionada de forma única
+
+A agência tem expertise profunda em computação espacial (desenvolvedores XR, engenheiros VisionOS, especialistas em Metal, arquitetos de interface) junto com uma stack completa de engenharia, design, marketing e operações -- uma combinação rara para um produto que exige tanto domínio de computação espacial quanto rigor de software corporativo.
+
+### Fontes
 
 - [Profitable SaaS Ideas 2026 (273K+ Reviews)](https://bigideasdb.com/profitable-saas-micro-saas-ideas-2026)
 - [2026 SaaS and AI Revolution: 20 Top Trends](https://fungies.io/the-2026-saas-and-ai-revolution-20-top-trends/)
@@ -51,82 +51,82 @@ The agency has deep spatial computing expertise (XR developers, VisionOS enginee
 
 ---
 
-## 2. Market Validation
+## 2. Validação de Mercado (2. Market Validation)
 
-**Agent:** Product Trend Researcher
+**Agente:** Product Trend Researcher
 
-### Verdict: CONDITIONAL GO -- 2D-First, Spatial-Second
+### Veredito: GO CONDICIONAL -- 2D primeiro, espacial depois
 
-### Market Size
+### Tamanho de mercado
 
-| Segment | 2026 Value | Growth |
+| Segmento | Valor em 2026 | Crescimento |
 |---------|-----------|--------|
-| AI Orchestration Tools | $13.5B | 22.3% CAGR |
-| Autonomous AI Agents | $8.5B | 45.8% CAGR to $50.3B by 2030 |
-| Extended Reality | $10.64B | 40.95% CAGR |
-| Spatial Computing (broad) | $170-220B | Varies by definition |
+| Ferramentas de orquestração de IA | US$ 13,5 bi | CAGR de 22,3% |
+| Agentes de IA autônomos | US$ 8,5 bi | CAGR de 45,8% até US$ 50,3 bi em 2030 |
+| Realidade estendida | US$ 10,64 bi | CAGR de 40,95% |
+| Computação espacial (amplo) | US$ 170-220 bi | Varia conforme a definição |
 
-### Competitive Landscape
+### Cenário competitivo
 
-**AI Agent Orchestration (all 2D):**
+**Orquestração de agentes de IA (tudo 2D):**
 
-| Tool | Strength | UX Gap |
+| Ferramenta | Força | Lacuna de UX |
 |------|----------|--------|
-| LangChain/LangSmith | Graph-based orchestration, $39/user/mo | Flat dashboard; complex graphs unreadable at scale |
-| CrewAI | 100K+ developers, fast execution | CLI-first, minimal visual tooling |
-| Microsoft Agent Framework | Enterprise integration | Embedded in Azure portal, no standalone UI |
-| n8n | Visual workflow builder, $20-50/mo | 2D canvas struggles with agent relationships |
-| Flowise | Drag-and-drop AI flows | Limited to linear flows, no multi-agent monitoring |
+| LangChain/LangSmith | Orquestração baseada em grafo, US$ 39/usuário/mês | Dashboard plano; grafos complexos ilegíveis em escala |
+| CrewAI | 100 mil+ desenvolvedores, execução rápida | CLI-first, ferramental visual mínimo |
+| Microsoft Agent Framework | Integração corporativa | Embutido no portal Azure, sem UI própria |
+| n8n | Construtor visual de workflows, US$ 20-50/mês | Canvas 2D sofre com relações entre agentes |
+| Flowise | Fluxos de IA com arrastar e soltar | Limitado a fluxos lineares, sem monitoramento multiagente |
 
-**"Mission Control" Products (emerging, all 2D):**
-- cmd-deck: Kanban board for AI coding agents
-- Supervity Agent Command Center: Enterprise observability
-- OpenClaw Command Center: Agent fleet management
-- Mission Control AI: Synthetic workers management
-- Mission Control HQ: Squad-based coordination
+**Produtos de "mission control" (emergentes, todos 2D):**
+- cmd-deck: quadro Kanban para agentes de código de IA
+- Supervity Agent Command Center: observabilidade corporativa
+- OpenClaw Command Center: gestão de frotas de agentes
+- Mission Control AI: gestão de trabalhadores sintéticos
+- Mission Control HQ: coordenação por squads
 
-**The gap:** Products are either spatial-but-not-AI-focused, or AI-focused-but-flat-2D. No product sits at the intersection.
+**A lacuna:** os produtos são ou espaciais-mas-não-focados-em-IA, ou focados-em-IA-mas-2D-planos. Nenhum produto ocupa a interseção.
 
-### Vision Pro Reality Check
+### Reality check do Vision Pro
 
-- Installed base: ~1M units globally (sales declined 95% from launch)
-- Apple has shifted focus to lightweight AR glasses
-- Only ~3,000 VisionOS-specific apps exist
-- **Implication:** Do NOT lead with VisionOS. Lead with web, add WebXR, native VisionOS last.
+- Base instalada: ~1 milhão de unidades no mundo (vendas caíram 95% desde o lançamento)
+- A Apple mudou o foco para óculos AR leves
+- Existem apenas ~3.000 apps específicos para VisionOS
+- **Implicação:** NÃO lidere com VisionOS. Lidere com web, adicione WebXR, VisionOS nativo por último.
 
-### WebXR as the Distribution Unlock
+### WebXR como o desbloqueio de distribuição
 
-- Safari adopted WebXR Device API in late 2025
-- 40% increase in WebXR adoption in 2026
-- WebGPU delivers near-native rendering in browsers
-- Android XR supports WebXR and OpenXR standards
+- O Safari adotou a WebXR Device API no fim de 2025
+- Aumento de 40% na adoção de WebXR em 2026
+- O WebGPU entrega renderização quase nativa nos navegadores
+- O Android XR suporta os padrões WebXR e OpenXR
 
-### Target Personas and Pricing
+### Personas-alvo e preços
 
-| Tier | Price | Target |
+| Nível | Preço | Alvo |
 |------|-------|--------|
-| Explorer | Free | Developers, solo builders (3 agents, WebXR viewer) |
-| Pro | $99/user/month | Small teams (25 agents, collaboration) |
-| Team | $249/user/month | Mid-market AI teams (unlimited agents, analytics) |
-| Enterprise | Custom ($2K-10K/mo) | Large enterprises (SSO, RBAC, on-prem, SLA) |
+| Explorer | Grátis | Desenvolvedores, construtores solo (3 agentes, visualizador WebXR) |
+| Pro | US$ 99/usuário/mês | Times pequenos (25 agentes, colaboração) |
+| Team | US$ 249/usuário/mês | Times de IA de médio porte (agentes ilimitados, analytics) |
+| Enterprise | Personalizado (US$ 2 mil-10 mil/mês) | Grandes empresas (SSO, RBAC, on-prem, SLA) |
 
-### Recommended Phased Strategy
+### Estratégia faseada recomendada
 
-1. **Months 1-6:** Build a premium 2D web dashboard with Three.js 2.5D capabilities. Target: 50 paying teams, $60K MRR.
-2. **Months 6-12:** Add optional WebXR spatial mode (browser-based). Target: 200 teams, $300K MRR.
-3. **Months 12-18:** Native VisionOS app only if spatial demand is validated. Target: 500 teams, $1M+ MRR.
+1. **Meses 1-6:** Construir um dashboard web 2D premium com capacidades 2.5D via Three.js. Meta: 50 times pagantes, US$ 60 mil de MRR.
+2. **Meses 6-12:** Adicionar modo espacial WebXR opcional (no navegador). Meta: 200 times, US$ 300 mil de MRR.
+3. **Meses 12-18:** App nativo para VisionOS apenas se a demanda espacial for validada. Meta: 500 times, US$ 1 mi+ de MRR.
 
-### Key Risks
+### Riscos principais
 
-| Risk | Severity |
+| Risco | Severidade |
 |------|----------|
-| Vision Pro installed base is critically small | HIGH |
-| "Spatial solution in search of a problem" -- is 3D actually 10x better than 2D? | HIGH |
-| Crowded "mission control" positioning (5+ products already) | MODERATE |
-| Enterprise spatial computing adoption still early | MODERATE |
-| Integration complexity across AI frameworks | MODERATE |
+| A base instalada do Vision Pro é criticamente pequena | ALTA |
+| "Solução espacial em busca de um problema" -- o 3D é realmente 10x melhor que o 2D? | ALTA |
+| Posicionamento de "mission control" lotado (5+ produtos já) | MODERADA |
+| Adoção de computação espacial no corporativo ainda em estágio inicial | MODERADA |
+| Complexidade de integração entre frameworks de IA | MODERADA |
 
-### Sources
+### Fontes
 
 - [MarketsandMarkets - AI Orchestration Market](https://www.marketsandmarkets.com/Market-Reports/ai-orchestration-market-148121911.html)
 - [Deloitte - AI Agent Orchestration Predictions 2026](https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/ai-agent-orchestration.html)
@@ -136,13 +136,13 @@ The agency has deep spatial computing expertise (XR developers, VisionOS enginee
 
 ---
 
-## 3. Technical Architecture
+## 3. Arquitetura Técnica (3. Technical Architecture)
 
-**Agent:** Backend Architect
+**Agente:** Backend Architect
 
-### System Overview
+### Visão geral do sistema
 
-An 8-service architecture with clear ownership boundaries, designed for horizontal scaling and provider-agnostic AI integration.
+Uma arquitetura de 8 serviços com fronteiras de responsabilidade claras, desenhada para escala horizontal e integração de IA agnóstica de fornecedor.
 
 ```
 +------------------------------------------------------------------+
@@ -172,30 +172,30 @@ An 8-service architecture with clear ownership boundaries, designed for horizont
 +------------------------------------------------------------------+
 ```
 
-### Tech Stack
+### Stack tecnológica
 
-| Component | Technology | Rationale |
+| Componente | Tecnologia | Justificativa |
 |-----------|------------|-----------|
-| Orchestration Engine | **Rust** | Sub-ms scheduling, zero GC pauses, memory safety for agent sandboxing |
-| API Services | TypeScript / NestJS | Developer velocity for CRUD-heavy services |
-| VisionOS Client | Swift 6, SwiftUI, RealityKit | First-class spatial computing with Liquid Glass |
-| WebXR Client | TypeScript, React Three Fiber | Production-grade WebXR with React component model |
-| Message Broker | NATS JetStream | Lightweight, exactly-once delivery, simpler than Kafka |
-| Collaboration | Yjs (CRDT) + WebRTC | Conflict-free concurrent 3D graph editing |
-| Primary Database | PostgreSQL 16 | JSONB for flexible configs, Row-Level Security for tenant isolation |
+| Engine de orquestração | **Rust** | Agendamento em sub-ms, zero pausas de GC, segurança de memória para sandboxing de agentes |
+| Serviços de API | TypeScript / NestJS | Velocidade de desenvolvimento para serviços com muito CRUD |
+| Cliente VisionOS | Swift 6, SwiftUI, RealityKit | Computação espacial de primeira linha com Liquid Glass |
+| Cliente WebXR | TypeScript, React Three Fiber | WebXR de nível de produção com o modelo de componentes do React |
+| Broker de mensagens | NATS JetStream | Leve, entrega exactly-once, mais simples que o Kafka |
+| Colaboração | Yjs (CRDT) + WebRTC | Edição concorrente de grafo 3D sem conflitos |
+| Banco primário | PostgreSQL 16 | JSONB para configurações flexíveis, Row-Level Security para isolamento de inquilinos |
 
-### Core Data Model
+### Modelo de dados central
 
-14 tables covering:
-- **Identity & Access:** users, workspaces, team_memberships, api_keys
+14 tabelas cobrindo:
+- **Identidade e acesso:** users, workspaces, team_memberships, api_keys
 - **Workflows:** workflows, workflow_versions, nodes, edges
-- **Executions:** executions, execution_steps, step_output_chunks
-- **Collaboration:** collaboration_sessions, session_participants
-- **Credentials:** provider_credentials (AES-256-GCM encrypted)
-- **Billing:** subscriptions, usage_records
-- **Audit:** audit_log (append-only)
+- **Execuções:** executions, execution_steps, step_output_chunks
+- **Colaboração:** collaboration_sessions, session_participants
+- **Credenciais:** provider_credentials (criptografadas com AES-256-GCM)
+- **Cobrança:** subscriptions, usage_records
+- **Auditoria:** audit_log (somente inclusão)
 
-### Node Type Registry
+### Registro de tipos de nó
 
 ```
 Built-in Node Types:
@@ -212,76 +212,76 @@ Built-in Node Types:
   delay             -- Timed pause
 ```
 
-### WebSocket Channels
+### Canais WebSocket
 
-Real-time streaming via WSS with:
-- Per-channel sequence numbers for ordering
-- Gap detection with replay requests
-- Snapshot recovery when >1000 events behind
-- Client-side throttling for lower-powered devices
+Streaming em tempo real via WSS com:
+- Números de sequência por canal para ordenação
+- Detecção de lacunas com pedidos de replay
+- Recuperação por snapshot quando atrás de mais de 1000 eventos
+- Throttling no cliente para dispositivos menos potentes
 
-### Security Architecture
+### Arquitetura de segurança
 
-| Layer | Mechanism |
+| Camada | Mecanismo |
 |-------|-----------|
-| User Auth | OAuth 2.0 (GitHub, Google, Apple) + email/password + optional TOTP MFA |
-| API Keys | SHA-256 hashed, scoped, optional expiry |
-| Service-to-Service | mTLS via service mesh |
-| WebSocket Auth | One-time tickets with 30-second expiry |
-| Credential Storage | Envelope encryption (AES-256-GCM + AWS KMS) |
-| Code Sandboxing | gVisor/Firecracker microVMs (no network, 256MB RAM, 30s CPU) |
-| Tenant Isolation | PostgreSQL Row-Level Security + S3 IAM policies + NATS subject scoping |
+| Autenticação de usuário | OAuth 2.0 (GitHub, Google, Apple) + e-mail/senha + TOTP MFA opcional |
+| Chaves de API | Hash SHA-256, com escopo, expiração opcional |
+| Serviço a serviço | mTLS via service mesh |
+| Autenticação WebSocket | Tickets de uso único com expiração de 30 segundos |
+| Armazenamento de credenciais | Envelope encryption (AES-256-GCM + AWS KMS) |
+| Sandboxing de código | microVMs gVisor/Firecracker (sem rede, 256MB de RAM, 30s de CPU) |
+| Isolamento de inquilinos | Row-Level Security do PostgreSQL + políticas IAM do S3 + escopo de subjects no NATS |
 
-### Scaling Targets
+### Metas de escala
 
-| Metric | Year 1 | Year 2 |
+| Métrica | Ano 1 | Ano 2 |
 |--------|--------|--------|
-| Concurrent agent executions | 5,000 | 50,000 |
-| WebSocket connections | 10,000 | 100,000 |
-| P95 API latency | < 150ms | < 100ms |
-| P95 WS event latency | < 80ms | < 50ms |
+| Execuções concorrentes de agentes | 5.000 | 50.000 |
+| Conexões WebSocket | 10.000 | 100.000 |
+| Latência de API P95 | < 150ms | < 100ms |
+| Latência de eventos WS P95 | < 80ms | < 50ms |
 
-### MVP Phases
+### Fases do MVP
 
-1. **Weeks 1-6:** 2D web editor, sequential execution, OpenAI + Anthropic adapters
-2. **Weeks 7-12:** WebXR 3D mode, parallel execution, hand tracking, RBAC
-3. **Weeks 13-20:** Multi-user collaboration, VisionOS native, billing
-4. **Weeks 21-30:** Enterprise SSO, plugin SDK, SOC 2, scale hardening
+1. **Semanas 1-6:** editor web 2D, execução sequencial, adaptadores OpenAI + Anthropic
+2. **Semanas 7-12:** modo 3D WebXR, execução paralela, hand tracking, RBAC
+3. **Semanas 13-20:** colaboração multiusuário, VisionOS nativo, cobrança
+4. **Semanas 21-30:** SSO corporativo, SDK de plugins, SOC 2, hardening de escala
 
 ---
 
-## 4. Brand Strategy
+## 4. Estratégia de Marca (4. Brand Strategy)
 
-**Agent:** Brand Guardian
+**Agente:** Brand Guardian
 
-### Positioning
+### Posicionamento
 
-**Category creation over category competition.** Nexus Spatial defines a new category -- **Spatial AI Operations (SpatialAIOps)** -- rather than fighting for position in the crowded AI observability dashboard space.
+**Criação de categoria em vez de competição em categoria.** A Nexus Spatial define uma nova categoria -- **Spatial AI Operations (SpatialAIOps)** -- em vez de brigar por posição no saturado espaço dos dashboards de observabilidade de IA.
 
-**Positioning statement:** For technical teams managing complex AI agent workflows, Nexus Spatial is the immersive 3D command center that provides spatial awareness of agent orchestration, unlike flat 2D dashboards, because spatial computing transforms monitoring from reading dashboards to inhabiting your infrastructure.
+**Declaração de posicionamento:** Para times técnicos que gerenciam workflows complexos de agentes de IA, a Nexus Spatial é o centro de comando 3D imersivo que oferece consciência espacial da orquestração de agentes, ao contrário dos dashboards 2D planos, porque a computação espacial transforma o monitoramento de ler dashboards em habitar sua infraestrutura.
 
-### Name Validation
+### Validação do nome
 
-"Nexus Spatial" is **validated as strong:**
-- "Nexus" connects to the NEXUS orchestration framework (Network of EXperts, Unified in Strategy)
-- "Nexus" independently means "central connection point" -- perfect for a command center
-- "Spatial" is the industry-standard descriptor Apple and the industry have normalized
-- Phonetically balanced: three syllables, then two
-- **Action needed:** Trademark clearance in Nice Classes 9, 42, and 38
+"Nexus Spatial" é **validado como forte:**
+- "Nexus" se conecta ao framework de orquestração NEXUS (Network of EXperts, Unified in Strategy)
+- "Nexus" significa, por si só, "ponto central de conexão" -- perfeito para um centro de comando
+- "Spatial" é o descritor padrão de mercado que a Apple e o setor normalizaram
+- Foneticamente equilibrado: três sílabas, depois duas
+- **Ação necessária:** busca de anterioridade de marca nas Classes de Nice 9, 42 e 38
 
-### Brand Personality: The Commander
+### Personalidade da marca: O Comandante
 
-| Trait | Expression | Avoids |
+| Traço | Expressão | Evita |
 |-------|------------|--------|
-| **Authoritative** | Clear, direct, technically precise | Hype, superlatives, vague futurism |
-| **Composed** | Clean design, measured pacing, white space | Urgency for urgency's sake, chaos |
-| **Pioneering** | Quiet pride, understated references to the new paradigm | "Revolutionary," "game-changing" |
-| **Precise** | Exact specs, real metrics, honest requirements | Vague claims, marketing buzzwords |
-| **Approachable** | Natural interaction language, spatial metaphors | Condescension, gatekeeping |
+| **Autoritário** | Claro, direto, tecnicamente preciso | Hype, superlativos, futurismo vago |
+| **Composto** | Design limpo, ritmo comedido, espaço em branco | Urgência pela urgência, caos |
+| **Pioneiro** | Orgulho discreto, referências contidas ao novo paradigma | "Revolucionário", "que muda o jogo" |
+| **Preciso** | Especificações exatas, métricas reais, requisitos honestos | Alegações vagas, jargão de marketing |
+| **Acessível** | Linguagem natural de interação, metáforas espaciais | Condescendência, portões de acesso |
 
-### Taglines (Ranked)
+### Taglines (classificadas)
 
-1. **"Mission Control for the Agent Era"** -- RECOMMENDED PRIMARY
+1. **"Mission Control for the Agent Era"** -- PRINCIPAL RECOMENDADA
 2. "See Your Agents in Space"
 3. "Orchestrate in Three Dimensions"
 4. "Where AI Operations Become Spatial"
@@ -289,41 +289,41 @@ Real-time streaming via WSS with:
 6. "The Dimension Your Dashboards Are Missing"
 7. "AI Agents Deserve More Than Flat Screens"
 
-### Color System
+### Sistema de cores
 
-| Color | Hex | Usage |
+| Cor | Hex | Uso |
 |-------|-----|-------|
-| Deep Space Indigo | `#1B1F3B` | Foundational dark canvas, backgrounds |
-| Nexus Blue | `#4A7BF7` | Signature brand, primary actions |
-| Signal Cyan | `#00D4FF` | Spatial highlights, data connections |
-| Command Green | `#00E676` | Healthy systems, success |
-| Alert Amber | `#FFB300` | Warnings, attention needed |
-| Critical Red | `#FF3D71` | Errors, failures |
+| Deep Space Indigo | `#1B1F3B` | Canvas escuro fundamental, fundos |
+| Nexus Blue | `#4A7BF7` | Marca assinatura, ações primárias |
+| Signal Cyan | `#00D4FF` | Destaques espaciais, conexões de dados |
+| Command Green | `#00E676` | Sistemas saudáveis, sucesso |
+| Alert Amber | `#FFB300` | Avisos, atenção necessária |
+| Critical Red | `#FF3D71` | Erros, falhas |
 
-Usage ratio: Deep Space Indigo 60%, Nexus Blue 25%, Signal Cyan 10%, Semantic 5%.
+Proporção de uso: Deep Space Indigo 60%, Nexus Blue 25%, Signal Cyan 10%, Semânticas 5%.
 
-### Typography
+### Tipografia
 
-- **Primary:** Inter (UI, body, labels)
-- **Monospace:** JetBrains Mono (code, logs, agent output)
-- **Display:** Space Grotesk (marketing headlines only)
+- **Primária:** Inter (UI, corpo de texto, labels)
+- **Monoespaçada:** JetBrains Mono (código, logs, saída de agentes)
+- **Display:** Space Grotesk (apenas manchetes de marketing)
 
-### Logo Concepts
+### Conceitos de logo
 
-Three directions for exploration:
+Três direções para explorar:
 
-1. **The Spatial Nexus Mark** -- Convergent lines meeting at a glowing central node with subtle perspective depth
-2. **The Dimensional Window** -- Stylized viewport with perspective lines creating the effect of looking into 3D space
-3. **The Orbital Array** -- Orbital rings around a central point suggesting coordinated agents in motion
+1. **The Spatial Nexus Mark** -- Linhas convergentes que se encontram em um nó central brilhante, com sutil profundidade em perspectiva
+2. **The Dimensional Window** -- Viewport estilizado com linhas de perspectiva criando o efeito de olhar para dentro do espaço 3D
+3. **The Orbital Array** -- Anéis orbitais ao redor de um ponto central, sugerindo agentes coordenados em movimento
 
-### Brand Values
+### Valores da marca
 
-- **Spatial Truthfulness** -- Honest representation of system state, no cosmetic smoothing
-- **Operational Gravity** -- Built for production, not demos
-- **Dimensional Generosity** -- WebXR ensures spatial value is accessible to everyone
-- **Composure Under Complexity** -- The more complex the system, the calmer the interface
+- **Spatial Truthfulness** -- Representação honesta do estado do sistema, sem suavização cosmética
+- **Operational Gravity** -- Feito para produção, não para demos
+- **Dimensional Generosity** -- O WebXR garante que o valor espacial seja acessível a todos
+- **Composure Under Complexity** -- Quanto mais complexo o sistema, mais calma a interface
 
-### Design Tokens
+### Design tokens
 
 ```css
 :root {
@@ -349,90 +349,90 @@ Three directions for exploration:
 
 ---
 
-## 5. Go-to-Market & Growth
+## 5. Go-to-Market e Crescimento (5. Go-to-Market & Growth)
 
-**Agent:** Growth Hacker
+**Agente:** Growth Hacker
 
-### North Star Metric
+### Métrica North Star
 
-**Weekly Active Pipelines (WAP)** -- unique agent pipelines with at least one spatial interaction in the past 7 days. Captures both creation and engagement, correlates with value, and isn't gameable.
+**Weekly Active Pipelines (WAP)** -- pipelines de agentes únicos com pelo menos uma interação espacial nos últimos 7 dias. Captura criação e engajamento, correlaciona com valor e não é fácil de manipular.
 
-### Pricing
+### Preços
 
-| Tier | Annual | Monthly | Target |
+| Nível | Anual | Mensal | Alvo |
 |------|--------|---------|--------|
-| Explorer | Free | Free | 3 pipelines, WebXR preview, community |
-| Pro | $29/user/mo | $39/user/mo | Unlimited pipelines, VisionOS, 30-day history |
-| Team | $59/user/mo | $79/user/mo | Collaboration, RBAC, SSO, 90-day history |
-| Enterprise | Custom (~$150+) | Custom | Dedicated infra, SLA, on-prem option |
+| Explorer | Grátis | Grátis | 3 pipelines, prévia WebXR, comunidade |
+| Pro | US$ 29/usuário/mês | US$ 39/usuário/mês | Pipelines ilimitados, VisionOS, histórico de 30 dias |
+| Team | US$ 59/usuário/mês | US$ 79/usuário/mês | Colaboração, RBAC, SSO, histórico de 90 dias |
+| Enterprise | Personalizado (~US$ 150+) | Personalizado | Infra dedicada, SLA, opção on-prem |
 
-Strategy: 14-day reverse trial (Pro features, then downgrade to Free). Target 5-8% free-to-paid conversion.
+Estratégia: teste reverso de 14 dias (recursos Pro, depois downgrade para Free). Meta de conversão de free para pago entre 5% e 8%.
 
-### 3-Phase GTM
+### GTM em 3 fases
 
-**Phase 1: Founder-Led Sales (Months 1-3)**
-- Target: Individual AI engineers at startups who use LangChain/CrewAI and own Vision Pro
-- Tactics: DM 200 high-profile AI engineers, weekly build-in-public posts, 30-second demo clips
-- Channels: X/Twitter, LinkedIn, AI-focused Discord servers, Reddit
+**Fase 1: vendas lideradas pelo fundador (meses 1-3)**
+- Alvo: engenheiros de IA individuais em startups que usam LangChain/CrewAI e têm Vision Pro
+- Táticas: DM para 200 engenheiros de IA de alto perfil, posts semanais de build-in-public, clipes de demo de 30 segundos
+- Canais: X/Twitter, LinkedIn, servidores Discord focados em IA, Reddit
 
-**Phase 2: Developer Community (Months 4-6)**
-- Product Hunt launch (timed for this phase, not Phase 1)
-- Hacker News Show HN, Dev.to articles, conference talks
-- Integration announcements with popular AI frameworks
+**Fase 2: comunidade de desenvolvedores (meses 4-6)**
+- Lançamento no Product Hunt (agendado para esta fase, não para a Fase 1)
+- Hacker News Show HN, artigos no Dev.to, palestras em conferências
+- Anúncios de integração com frameworks de IA populares
 
-**Phase 3: Enterprise (Months 7-12)**
-- Apple enterprise referral pipeline, LinkedIn ABM campaigns
-- Enterprise case studies, analyst briefings (Gartner, Forrester)
-- First enterprise AE hire, SOC 2 compliance
+**Fase 3: corporativo (meses 7-12)**
+- Pipeline de indicação corporativa da Apple, campanhas ABM no LinkedIn
+- Estudos de caso corporativos, briefings com analistas (Gartner, Forrester)
+- Primeira contratação de AE corporativo, conformidade SOC 2
 
-### Growth Loops
+### Loops de crescimento
 
-1. **"Wow Factor" Demo Loop** -- Spatial demos are inherently shareable. One-click "Share Spatial Preview" generates a WebXR link or video. Target K = 0.3-0.5.
-2. **Template Marketplace** -- Power users publish pipeline templates, discoverable via search, driving new signups.
-3. **Collaboration Seat Expansion** -- One engineer adopts, shares with teammates, team expands to paid plan (Slack/Figma playbook).
-4. **Integration-Driven Discovery** -- Listings in LangChain, n8n, OpenAI/Anthropic partner directories.
+1. **Loop de demo com "fator uau"** -- demos espaciais são intrinsecamente compartilháveis. O botão "Share Spatial Preview" gera um link WebXR ou vídeo com um clique. Meta K = 0,3-0,5.
+2. **Marketplace de templates** -- usuários avançados publicam templates de pipeline, descobertos por busca, gerando novos cadastros.
+3. **Expansão de assentos por colaboração** -- um engenheiro adota, compartilha com colegas, o time expande para plano pago (playbook Slack/Figma).
+4. **Descoberta via integração** -- listagens nos diretórios de parceiros LangChain, n8n, OpenAI/Anthropic.
 
-### Open-Source Strategy
+### Estratégia de código aberto
 
-**Open-source (Apache 2.0):**
-- `nexus-spatial-sdk` -- TypeScript/Python SDK for connecting agent frameworks
-- `nexus-webxr-components` -- React Three Fiber component library for 3D pipelines
-- `nexus-agent-schemas` -- Standardized schemas for representing agent pipelines in 3D
+**Código aberto (Apache 2.0):**
+- `nexus-spatial-sdk` -- SDK TypeScript/Python para conectar frameworks de agentes
+- `nexus-webxr-components` -- biblioteca de componentes React Three Fiber para pipelines 3D
+- `nexus-agent-schemas` -- schemas padronizados para representar pipelines de agentes em 3D
 
-**Keep proprietary:** VisionOS native app, collaboration engine, enterprise features, hosted infrastructure.
+**Manter proprietário:** app nativo VisionOS, engine de colaboração, recursos corporativos, infraestrutura hospedada.
 
-### Revenue Targets
+### Metas de receita
 
-| Metric | Month 6 | Month 12 |
+| Métrica | Mês 6 | Mês 12 |
 |--------|---------|----------|
-| MRR | $8K-15K | $50K-80K |
-| Free accounts | 5,000 | 15,000 |
-| Paid seats | 300 | 1,200 |
-| Discord members | 2,000 | 5,000 |
-| GitHub stars (SDK) | 500 | 2,000 |
+| MRR | US$ 8-15 mil | US$ 50-80 mil |
+| Contas gratuitas | 5.000 | 15.000 |
+| Assentos pagos | 300 | 1.200 |
+| Membros no Discord | 2.000 | 5.000 |
+| Estrelas no GitHub (SDK) | 500 | 2.000 |
 
-### First $50K Budget
+### Orçamento do primeiro US$ 50 mil
 
-| Category | Amount | % |
+| Categoria | Valor | % |
 |----------|--------|---|
-| Content Production | $12,000 | 24% |
-| Developer Relations | $10,000 | 20% |
-| Paid Acquisition Testing | $8,000 | 16% |
-| Community & Tools | $5,000 | 10% |
-| Product Hunt & Launch | $3,000 | 6% |
-| Open Source Maintenance | $3,000 | 6% |
-| PR & Outreach | $4,000 | 8% |
-| Partnerships | $2,000 | 4% |
-| Reserve | $3,000 | 6% |
+| Produção de conteúdo | US$ 12.000 | 24% |
+| Developer Relations | US$ 10.000 | 20% |
+| Testes de aquisição paga | US$ 8.000 | 16% |
+| Comunidade e ferramentas | US$ 5.000 | 10% |
+| Product Hunt e lançamento | US$ 3.000 | 6% |
+| Manutenção de código aberto | US$ 3.000 | 6% |
+| PR e outreach | US$ 4.000 | 8% |
+| Parcerias | US$ 2.000 | 4% |
+| Reserva | US$ 3.000 | 6% |
 
-### Key Partnerships
+### Parcerias principais
 
-- **Tier 1 (Critical):** Anthropic, OpenAI -- first-class API integrations, partner program listings
-- **Tier 2 (Adoption):** LangChain, CrewAI, n8n -- framework integrations, community cross-pollination
-- **Tier 3 (Platform):** Apple -- Vision Pro developer kit, App Store featuring, WWDC
-- **Tier 4 (Ecosystem):** GitHub, Hugging Face, Docker -- developer platform integrations
+- **Nível 1 (crítico):** Anthropic, OpenAI -- integrações de API de primeira linha, listagens no programa de parceiros
+- **Nível 2 (adoção):** LangChain, CrewAI, n8n -- integrações com frameworks, polinização cruzada de comunidade
+- **Nível 3 (plataforma):** Apple -- kit de desenvolvimento Vision Pro, destaque na App Store, WWDC
+- **Nível 4 (ecossistema):** GitHub, Hugging Face, Docker -- integrações com plataformas de desenvolvedor
 
-### Sources
+### Fontes
 
 - [AI Orchestration Market Size - MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/ai-orchestration-market-148121911.html)
 - [Spatial Computing Market - Precedence Research](https://www.precedenceresearch.com/spatial-computing-market)
@@ -441,74 +441,74 @@ Strategy: 14-day reverse trial (Pro features, then downgrade to Free). Target 5-
 
 ---
 
-## 6. Customer Support Blueprint
+## 6. Blueprint de Suporte ao Cliente (6. Customer Support Blueprint)
 
-**Agent:** Support Responder
+**Agente:** Support Responder
 
-### Support Tier Structure
+### Estrutura de níveis de suporte
 
-| Attribute | Explorer (Free) | Builder (Pro) | Command (Enterprise) |
+| Atributo | Explorer (Grátis) | Builder (Pro) | Command (Enterprise) |
 |-----------|-----------------|---------------|---------------------|
-| First Response SLA | Best effort (48h) | 4 hours (business hours) | 30 min (P1), 2h (P2) |
-| Resolution SLA | 5 business days | 24h (P1/P2), 72h (P3) | 4h (P1), 12h (P2) |
-| Channels | Community, KB, AI assistant | + Live chat, email, video (2/mo) | + Dedicated Slack, named CSE, 24/7 |
-| Scope | General questions, docs | Technical troubleshooting, integrations | Full integration, custom design, compliance |
+| SLA de primeira resposta | Melhor esforço (48h) | 4 horas (horário comercial) | 30 min (P1), 2h (P2) |
+| SLA de resolução | 5 dias úteis | 24h (P1/P2), 72h (P3) | 4h (P1), 12h (P2) |
+| Canais | Comunidade, base de conhecimento, assistente de IA | + chat ao vivo, e-mail, vídeo (2/mês) | + Slack dedicado, CSE nomeado, 24/7 |
+| Escopo | Dúvidas gerais, documentação | Diagnóstico técnico, integrações | Integração completa, design sob medida, conformidade |
 
-### Priority Definitions
+### Definições de prioridade
 
-- **P1 Critical:** Orchestration down, data loss risk, security breach
-- **P2 High:** Major feature degraded, workaround exists
-- **P3 Medium:** Non-blocking issues, minor glitches
-- **P4 Low:** Feature requests, cosmetic issues
+- **P1 Crítico:** orquestração fora do ar, risco de perda de dados, violação de segurança
+- **P2 Alto:** recurso principal degradado, existe contorno
+- **P3 Médio:** problemas não bloqueantes, falhas menores
+- **P4 Baixo:** pedidos de recurso, problemas cosméticos
 
-### The Nexus Guide: AI-Powered In-Product Support
+### O Nexus Guide: suporte no produto com IA
 
-The standout design decision: the support agent lives as a visible node **inside the user's spatial workspace**. It has full context of the user's layout, active agents, and recent errors.
+A decisão de design que mais se destaca: o agente de suporte vive como um nó visível **dentro do workspace espacial do usuário**. Ele tem contexto completo do layout do usuário, dos agentes ativos e dos erros recentes.
 
-**Capabilities:**
-- Natural language Q&A about features
-- Real-time agent diagnostics ("Why is Agent X slow?")
-- Configuration suggestions ("Your topology would perform better as a mesh")
-- Guided spatial troubleshooting walkthroughs
-- Ticket creation with automatic context attachment
+**Capacidades:**
+- Perguntas e respostas em linguagem natural sobre recursos
+- Diagnóstico de agentes em tempo real ("Por que o Agente X está lento?")
+- Sugestões de configuração ("Sua topologia teria melhor desempenho como mesh")
+- Passo a passo espacial guiado de troubleshooting
+- Criação de ticket com anexo automático de contexto
 
-**Self-Healing:**
+**Autocorreção:**
 
-| Scenario | Detection | Auto-Resolution |
+| Cenário | Detecção | Correção automática |
 |----------|-----------|-----------------|
-| Agent infinite loop | CPU/token spike | Kill and restart with last good config |
-| Rendering frame drop | FPS below threshold | Reduce visual fidelity, suggest closing panels |
-| Credential expiry | API 401 responses | Prompt re-auth, pause agents gracefully |
-| Communication timeout | Latency spike | Reroute messages through alternate path |
+| Loop infinito de agente | Pico de CPU/tokens | Matar e reiniciar com a última configuração boa |
+| Queda de frames na renderização | FPS abaixo do limite | Reduzir fidelidade visual, sugerir fechar painéis |
+| Expiração de credencial | Respostas 401 da API | Solicitar nova autenticação, pausar agentes com cuidado |
+| Timeout de comunicação | Pico de latência | Redirecionar mensagens por caminho alternativo |
 
-### Onboarding Flow
+### Fluxo de onboarding
 
-Adaptive onboarding based on user profiling:
+Onboarding adaptativo com base no perfil do usuário:
 
-| AI Experience | Spatial Experience | Path |
+| Experiência com IA | Experiência espacial | Caminho |
 |---------------|-------------------|------|
-| Low | Low | Full guided tour (20 min) |
-| High | Low | Spatial-focused (12 min) |
-| Low | High | Agent-focused (12 min) |
-| High | High | Express setup (5 min) |
+| Baixa | Baixa | Tour guiado completo (20 min) |
+| Alta | Baixa | Foco no espacial (12 min) |
+| Baixa | Alta | Foco nos agentes (12 min) |
+| Alta | Alta | Setup expresso (5 min) |
 
-Critical first step: 60-second spatial calibration (hand tracking, gaze, comfort check) before any product interaction.
+Primeiro passo crítico: calibração espacial de 60 segundos (hand tracking, olhar, verificação de conforto) antes de qualquer interação com o produto.
 
-**Activation Milestone** (user is "onboarded" when they have):
-- Created at least one custom agent
-- Connected two or more agents in a topology
-- Anchored at least one monitoring dashboard
-- Returned for a third session
+**Marco de ativação** (o usuário está "onboarded" quando):
+- Criou pelo menos um agente personalizado
+- Conectou dois ou mais agentes em uma topologia
+- Ancorou pelo menos um dashboard de monitoramento
+- Voltou para uma terceira sessão
 
-### Team Build
+### Montagem do time
 
-| Phase | Headcount | Roles |
-|-------|-----------|-------|
-| Months 0-6 | 4 | Head of CX, 2 Support Engineers, Technical Writer |
-| Months 6-12 | 8 | + 2 Support Engineers, CSE, Community Manager, Ops Analyst |
-| Months 12-24 | 16 | + 4 Engineers (24/7), Spatial Specialist, Integration Specialist, KB Manager, Engineering Manager |
+| Fase | Headcount | Papéis |
+|-------|-----------|--------|
+| Meses 0-6 | 4 | Head de CX, 2 Support Engineers, Technical Writer |
+| Meses 6-12 | 8 | + 2 Support Engineers, CSE, Community Manager, Ops Analyst |
+| Meses 12-24 | 16 | + 4 Engineers (24/7), Spatial Specialist, Integration Specialist, KB Manager, Engineering Manager |
 
-### Community: Discord-First
+### Comunidade: Discord primeiro
 
 ```
 NEXUS SPATIAL DISCORD
@@ -521,169 +521,169 @@ NEXUS SPATIAL DISCORD
   ENTERPRISE: per-customer private channels
 ```
 
-**Champions Program ("Nexus Navigators"):** 5-10 initial power users with Navigator badge, direct Slack with product team, free Pro tier, early feature access, and annual summit.
+**Programa de champions ("Nexus Navigators"):** 5-10 usuários avançados iniciais com badge de Navigator, Slack direto com o time de produto, nível Pro gratuito, acesso antecipado a recursos e um summit anual.
 
 ---
 
-## 7. UX Research & Design Direction
+## 7. Direção de Pesquisa e Design de UX (7. UX Research & Design Direction)
 
-**Agent:** UX Researcher
+**Agente:** UX Researcher
 
-### User Personas
+### Personas de usuário
 
-**Maya Chen -- AI Platform Engineer (32, San Francisco)**
-- Manages 15-30 active agent workflows, uses n8n + LangSmith
-- Spends 40% of time debugging agent failures via log inspection
-- Skeptical of spatial computing: "Is this actually faster, or just cooler?"
-- Primary need: Reduce mean-time-to-diagnosis from 45 min to under 10
+**Maya Chen -- Engenheira de plataforma de IA (32, São Francisco)**
+- Gerencia 15-30 workflows de agentes ativos, usa n8n + LangSmith
+- Passa 40% do tempo depurando falhas de agentes por inspeção de logs
+- Cética em relação à computação espacial: "Isso é realmente mais rápido ou só mais bonito?"
+- Necessidade principal: reduzir o tempo médio de diagnóstico de 45 min para menos de 10
 
-**David Okoro -- Technical Product Manager (38, London)**
-- Reviews and approves agent workflow designs, presents to C-suite
-- Cannot meaningfully contribute to workflow reviews because tools require code-level understanding
-- Primary need: Understand and communicate agent architectures without reading code
+**David Okoro -- Gerente de produto técnico (38, Londres)**
+- Revisa e aprova designs de workflow de agentes, apresenta para a diretoria
+- Não consegue contribuir de forma significativa nas revisões de workflow porque as ferramentas exigem entendimento de código
+- Necessidade principal: entender e comunicar arquiteturas de agentes sem ler código
 
-**Dr. Amara Osei -- Research Scientist (45, Zurich)**
-- Designs multi-agent research workflows with A/B comparisons
-- Has 12 variations of the same pipeline with no good way to compare
-- Primary need: Side-by-side comparison of variant pipelines in 3D space
+**Dra. Amara Osei -- Cientista de pesquisa (45, Zurique)**
+- Desenha workflows de pesquisa multiagente com comparações A/B
+- Tem 12 variações do mesmo pipeline sem uma boa forma de comparar
+- Necessidade principal: comparação lado a lado de pipelines variantes no espaço 3D
 
-**Jordan Rivera -- Creative Technologist (27, Austin)**
-- Daily Vision Pro user, builds AI-powered art installations
-- Wants tools that feel like instruments, not dashboards
-- Primary need: Build agent workflows quickly with immediate spatial feedback
+**Jordan Rivera -- Tecnólogo criativo (27, Austin)**
+- Usuário diário de Vision Pro, constrói instalações de arte com IA
+- Quer ferramentas que pareçam instrumentos, não dashboards
+- Necessidade principal: construir workflows de agentes rapidamente, com feedback espacial imediato
 
-### Key Finding: Debugging Is the Killer Use Case
+### Descoberta principal: o debugging é o caso de uso matador
 
-Spatial overlay of runtime traces on workflow structure solves a real, quantified pain point that no 2D tool handles well. This workflow should receive the most design and engineering investment.
+A sobreposição espacial de traces de execução sobre a estrutura do workflow resolve uma dor real e quantificada que nenhuma ferramenta 2D trata bem. Esse workflow deve receber o maior investimento de design e engenharia.
 
-### Critical Design Insight
+### Insight crítico de design
 
-Spatial adds value for **structural** tasks (placing, connecting, rearranging nodes) but creates friction for **parameter** tasks (text entry, configuration). The interface must seamlessly blend spatial and 2D modes -- 2D panels anchored to spatial positions.
+O espacial agrega valor em tarefas **estruturais** (posicionar, conectar, reorganizar nós), mas cria atrito em tarefas de **parâmetro** (entrada de texto, configuração). A interface deve misturar de forma fluida os modos espacial e 2D -- painéis 2D ancorados em posições espaciais.
 
-### 7 Design Principles
+### 7 princípios de design
 
-1. **Spatial Earns Its Place** -- If 2D is clearer, use 2D. Every review should ask: "Would this be better flat?"
-2. **Glanceable Before Inspectable** -- Critical info perceivable in under 2 seconds via color, size, motion, position
-3. **Hands-Free Is the Baseline** -- Gaze + voice covers all read/navigate operations; hands add precision but aren't required
-4. **Respect Cognitive Gravity** -- Extend 2D mental models (left-to-right flow), don't replace them; z-axis adds layering
-5. **Progressive Spatial Complexity** -- New users start nearly-2D; spatial capabilities reveal as confidence grows
-6. **Physical Metaphors, Digital Capabilities** -- Nodes are "picked up" (physical) but also duplicated and versioned (digital)
-7. **Silence Is a Feature** -- Healthy systems feel calm; color and motion signal deviation from normal
+1. **O espacial precisa justificar seu lugar** -- Se o 2D é mais claro, use 2D. Toda revisão deve perguntar: "Isso seria melhor na plano?"
+2. **Reconhecível de relance antes de inspecionável** -- Informação crítica percebida em menos de 2 segundos via cor, tamanho, movimento, posição
+3. **Mãos livres é o padrão** -- Olhar + voz cobrem todas as operações de leitura e navegação; as mãos adicionam precisão, mas não são obrigatórias
+4. **Respeite a gravidade cognitiva** -- Estenda os modelos mentais 2D (fluxo da esquerda para a direita), não os substitua; o eixo z adiciona camadas
+5. **Complexidade espacial progressiva** -- Novos usuários começam quase em 2D; as capacidades espaciais se revelam conforme a confiança cresce
+6. **Metáforas físicas, capacidades digitais** -- Nós são "pegos" (físico), mas também duplicados e versionados (digital)
+7. **O silêncio é um recurso** -- Sistemas saudáveis parecem calmos; cor e movimento sinalizam desvio do normal
 
-### Navigation Paradigm: 4-Level Semantic Zoom
+### Paradigma de navegação: zoom semântico em 4 níveis
 
-| Level | What You See |
+| Nível | O que você vê |
 |-------|-------------|
-| Fleet View | All workflows as abstract shapes, color-coded by status |
-| Workflow View | Node graph with labels and connections |
-| Node View | Expanded configuration, recent I/O, status metrics |
-| Trace View | Full execution trace with data inspection |
+| Visão de frota | Todos os workflows como formas abstratas, codificados por cor conforme o status |
+| Visão de workflow | Grafo de nós com rótulos e conexões |
+| Visão de nó | Configuração expandida, I/O recente, métricas de status |
+| Visão de trace | Trace de execução completo com inspeção de dados |
 
-### Competitive UX Summary
+### Resumo de UX competitivo
 
-| Capability | n8n | Flowise | LangSmith | Langflow | Nexus Spatial Target |
+| Capacidade | n8n | Flowise | LangSmith | Langflow | Meta Nexus Spatial |
 |-----------|-----|---------|-----------|----------|---------------------|
-| Visual workflow building | A | B+ | N/A | A | A+ (spatial) |
-| Debugging/tracing | C+ | C | A | B | A+ (spatial overlay) |
-| Monitoring | B | C | A | B | A (spatial fleet) |
-| Collaboration | D | D | C | D | A (spatial co-presence) |
-| Large workflow scalability | C | C | B | C | A (3D space) |
+| Construção visual de workflow | A | B+ | N/A | A | A+ (espacial) |
+| Debugging/tracing | C+ | C | A | B | A+ (sobreposição espacial) |
+| Monitoramento | B | C | A | B | A (frota espacial) |
+| Colaboração | D | D | C | D | A (copresença espacial) |
+| Escalabilidade de workflows grandes | C | C | B | C | A (espaço 3D) |
 
-### Accessibility Requirements
+### Requisitos de acessibilidade
 
-- Every interaction achievable through at least two modalities
-- No information conveyed by color alone
-- High-contrast mode, reduced-motion mode, depth-flattening mode
-- Screen reader compatibility with spatial element descriptions
-- Session length warnings every 20-30 minutes
-- All core tasks completable seated, one-handed, within 30-degree movement cone
+- Toda interação alcançável por pelo menos duas modalidades
+- Nenhuma informação transmitida apenas por cor
+- Modo de alto contraste, modo de movimento reduzido, modo de achatamento de profundidade
+- Compatibilidade com leitores de tela e descrições de elementos espaciais
+- Avisos de duração de sessão a cada 20-30 minutos
+- Todas as tarefas centrais completáveis sentado, com uma mão, dentro de um cone de movimento de 30 graus
 
-### Research Plan (16 Weeks)
+### Plano de pesquisa (16 semanas)
 
-| Phase | Weeks | Studies |
+| Fase | Semanas | Estudos |
 |-------|-------|---------|
-| Foundational | 1-4 | Mental model interviews (15-20 participants), competitive task analysis |
-| Concept Validation | 5-8 | Wizard-of-Oz spatial prototype testing, 3D card sort for IA |
-| Usability Testing | 9-14 | First-use experience (20 users), 4-week longitudinal diary study, paired collaboration testing |
-| Accessibility Audit | 12-16 | Expert heuristic evaluation, testing with users with disabilities |
+| Fundacional | 1-4 | Entrevistas de modelo mental (15-20 participantes), análise de tarefas competitivas |
+| Validação de conceito | 5-8 | Testes de protótipo espacial Wizard-of-Oz, card sort 3D para arquitetura de informação |
+| Testes de usabilidade | 9-14 | Experiência de primeiro uso (20 usuários), estudo de diário longitudinal de 4 semanas, testes de colaboração em pares |
+| Auditoria de acessibilidade | 12-16 | Avaliação heurística por especialistas, testes com usuários com deficiências |
 
 ---
 
-## 8. Project Execution Plan
+## 8. Plano de Execução do Projeto (8. Project Execution Plan)
 
-**Agent:** Project Shepherd
+**Agente:** Project Shepherd
 
-### Timeline: 35 Weeks (March 9 -- November 6, 2026)
+### Cronograma: 35 semanas (9 de março -- 6 de novembro de 2026)
 
-| Phase | Weeks | Duration | Goal |
+| Fase | Semanas | Duração | Objetivo |
 |-------|-------|----------|------|
-| Discovery & Research | W1-3 | 3 weeks | Validate feasibility, define scope |
-| Foundation | W4-9 | 6 weeks | Core infrastructure, both platform shells, design system |
-| MVP Build | W10-19 | 10 weeks | Single-user agent command center with orchestration |
-| Beta | W20-27 | 8 weeks | Collaboration, polish, harden, 50-100 beta users |
-| Launch | W28-31 | 4 weeks | App Store + web launch, marketing push |
-| Scale | W32-35+ | Ongoing | Plugin marketplace, advanced features, growth |
+| Descoberta e pesquisa | S1-3 | 3 semanas | Validar viabilidade, definir escopo |
+| Fundação | S4-9 | 6 semanas | Infraestrutura central, shells das duas plataformas, design system |
+| Construção do MVP | S10-19 | 10 semanas | Centro de comando de agentes para usuário único com orquestração |
+| Beta | S20-27 | 8 semanas | Colaboração, polimento, hardening, 50-100 usuários beta |
+| Lançamento | S28-31 | 4 semanas | Lançamento na App Store + web, empurrão de marketing |
+| Escala | S32-35+ | Contínuo | Marketplace de plugins, recursos avançados, crescimento |
 
-### Critical Milestone: Week 12 (May 29)
+### Marco crítico: semana 12 (29 de maio)
 
-**First end-to-end workflow execution.** A user creates and runs a 3-node agent workflow in 3D. This is the moment the product proves its core value proposition. If this slips, everything downstream shifts.
+**Primeira execução de workflow de ponta a ponta.** Um usuário cria e executa um workflow de agentes com 3 nós em 3D. É o momento em que o produto prova sua proposta de valor central. Se isso atrasar, tudo a jusante se desloca.
 
-### First 6 Sprints (65 Tickets)
+### Seis primeiros sprints (65 tickets)
 
-**Sprint 1 (Mar 9-20):** VisionOS SDK audit, WebXR compatibility matrix, orchestration engine feasibility, stakeholder interviews, throwaway prototypes for both platforms.
+**Sprint 1 (9-20 de março):** auditoria do SDK do VisionOS, matriz de compatibilidade WebXR, viabilidade do engine de orquestração, entrevistas com stakeholders, protótipos descartáveis para as duas plataformas.
 
-**Sprint 2 (Mar 23 - Apr 3):** Architecture decision records, MVP scope lock with MoSCoW, PRD v1.0, spatial UI pattern research, interaction model definition, design system kickoff.
+**Sprint 2 (23 de março - 3 de abril):** registros de decisão de arquitetura, fechamento de escopo do MVP com MoSCoW, PRD v1.0, pesquisa de padrões de UI espacial, definição do modelo de interação, kickoff do design system.
 
-**Sprint 3 (Apr 6-17):** Monorepo setup, auth service (OAuth2), database schema, API gateway, VisionOS Xcode project init, WebXR project init, CI/CD pipelines.
+**Sprint 3 (6-17 de abril):** setup do monorepo, serviço de autenticação (OAuth2), schema do banco, API gateway, inicialização do projeto Xcode do VisionOS, inicialização do projeto WebXR, pipelines de CI/CD.
 
-**Sprint 4 (Apr 20 - May 1):** WebSocket server + client SDKs, spatial window management, 3D component library, hand tracking input layer, teams CRUD, integration tests.
+**Sprint 4 (20 de abril - 1 de maio):** servidor WebSocket + SDKs de cliente, gestão de janelas espaciais, biblioteca de componentes 3D, camada de entrada por hand tracking, CRUD de times, testes de integração.
 
-**Sprint 5 (May 4-15):** Orchestration engine core (Rust), agent state machine, node graph renderers (both platforms), plugin interface v0, OpenAI provider plugin.
+**Sprint 5 (4-15 de maio):** núcleo do engine de orquestração (Rust), máquina de estados de agentes, renderizadores de grafo de nós (as duas plataformas), interface de plugins v0, plugin de provedor OpenAI.
 
-**Sprint 6 (May 18-29):** Workflow persistence + versioning, DAG execution, real-time execution visualization, Anthropic provider plugin, eye tracking integration, spatial audio.
+**Sprint 6 (18-29 de maio):** persistência + versionamento de workflows, execução de DAG, visualização de execução em tempo real, plugin de provedor Anthropic, integração de eye tracking, áudio espacial.
 
-### Team Allocation
+### Alocação de time
 
-5 squads operating across phases:
+5 squads atuando ao longo das fases:
 
-| Squad | Core Members | Active Phases |
+| Squad | Membros centrais | Fases ativas |
 |-------|-------------|---------------|
-| Core Architecture | Backend Architect, XR Interface Architect, Senior Dev, VisionOS Engineer | Discovery through MVP |
-| Spatial Experience | XR Immersive Dev, XR Cockpit Specialist, Metal Engineer, UX Architect, UI Designer | Foundation through Beta |
-| Orchestration | AI Engineer, Backend Architect, Senior Dev, API Tester | MVP through Beta |
-| Platform Delivery | Frontend Dev, Mobile App Builder, VisionOS Engineer, DevOps | MVP through Launch |
-| Launch | Growth Hacker, Content Creator, App Store Optimizer, Visual Storyteller, Brand Guardian | Beta through Scale |
+| Arquitetura central | Backend Architect, XR Interface Architect, Senior Dev, VisionOS Engineer | Descoberta até MVP |
+| Experiência espacial | XR Immersive Dev, XR Cockpit Specialist, Metal Engineer, UX Architect, UI Designer | Fundação até Beta |
+| Orquestração | AI Engineer, Backend Architect, Senior Dev, API Tester | MVP até Beta |
+| Entrega de plataforma | Frontend Dev, Mobile App Builder, VisionOS Engineer, DevOps | MVP até Lançamento |
+| Lançamento | Growth Hacker, Content Creator, App Store Optimizer, Visual Storyteller, Brand Guardian | Beta até Escala |
 
-### Top 5 Risks
+### 5 principais riscos
 
-| Risk | Probability | Impact | Mitigation |
+| Risco | Probabilidade | Impacto | Mitigação |
 |------|------------|--------|------------|
-| Apple rejects VisionOS app | Medium | Critical | Engage Apple Developer Relations Week 4, pre-review by Week 20 |
-| WebXR browser fragmentation | High | High | Browser support matrix Week 1, automated cross-browser tests |
-| Multi-user sync conflicts | Medium | High | CRDT-based sync (Yjs) from the start, prototype in Foundation |
-| Orchestration can't scale | Medium | Critical | Horizontal scaling from day one, load test at 10x by Week 22 |
-| RealityKit performance for 100+ nodes | Medium | High | Profile early, implement LOD culling, instanced rendering |
+| Apple rejeita o app VisionOS | Média | Crítico | Acionar o Apple Developer Relations na Semana 4, pré-revisão até a Semana 20 |
+| Fragmentação de navegadores no WebXR | Alta | Alto | Matriz de suporte de navegadores na Semana 1, testes cross-browser automatizados |
+| Conflitos de sincronização multiusuário | Média | Alto | Sincronização baseada em CRDT (Yjs) desde o início, protótipo na Fundação |
+| Orquestração não escala | Média | Crítico | Escala horizontal desde o primeiro dia, teste de carga em 10x até a Semana 22 |
+| Desempenho do RealityKit para 100+ nós | Média | Alto | Profiling cedo, implementar LOD culling, renderização instanciada |
 
-### Budget: $121,500 -- $155,500 (Non-Personnel)
+### Orçamento: US$ 121.500 -- US$ 155.500 (sem pessoal)
 
-| Category | Estimated Cost |
+| Categoria | Custo estimado |
 |----------|---------------|
-| Cloud infrastructure (35 weeks) | $35,000 - $45,000 |
-| Hardware (3 Vision Pro, 2 Quest 3, Mac Studio) | $17,500 |
-| Licenses and services | $15,000 - $20,000 |
-| External services (legal, security, PR) | $30,000 - $45,000 |
-| AI API costs (dev/test) | $8,000 |
-| Contingency (15%) | $16,000 - $20,000 |
+| Infraestrutura de nuvem (35 semanas) | US$ 35.000 - 45.000 |
+| Hardware (3 Vision Pro, 2 Quest 3, Mac Studio) | US$ 17.500 |
+| Licenças e serviços | US$ 15.000 - 20.000 |
+| Serviços externos (jurídico, segurança, PR) | US$ 30.000 - 45.000 |
+| Custos de API de IA (dev/teste) | US$ 8.000 |
+| Contingência (15%) | US$ 16.000 - 20.000 |
 
 ---
 
-## 9. Spatial Interface Architecture
+## 9. Arquitetura de Interface Espacial (9. Spatial Interface Architecture)
 
-**Agent:** XR Interface Architect
+**Agente:** XR Interface Architect
 
-### The Command Theater
+### O Teatro de Comando
 
-The workspace is organized as a curved theater around the user:
+O workspace é organizado como um teatro curvo ao redor do usuário:
 
 ```
                         OVERVIEW CANOPY
@@ -704,22 +704,22 @@ The workspace is organized as a curved theater around the user:
                    \_________________________ /
 ```
 
-- **Focus Arc** (120 degrees, 1.2-2.0m): Primary node graph workspace
-- **Overview Canopy** (above, 2.5-4.0m): Miniature pipeline topology + health heatmap
-- **Utility Rails** (left/right flanks): Agent library, monitoring, logs
-- **Shelf** (below sightline, 0.8-1.0m): Run/stop, undo/redo, quick tools
+- **Focus Arc** (120 graus, 1,2-2,0m): workspace principal do grafo de nós
+- **Overview Canopy** (acima, 2,5-4,0m): topologia em miniatura do pipeline + heatmap de saúde
+- **Utility Rails** (flancos esquerdo/direito): biblioteca de agentes, monitoramento, logs
+- **Shelf** (abaixo da linha de visão, 0,8-1,0m): executar/parar, desfazer/refazer, ferramentas rápidas
 
-### Three-Layer Depth System
+### Sistema de profundidade em três camadas
 
-| Layer | Depth | Content | Opacity |
+| Camada | Profundidade | Conteúdo | Opacidade |
 |-------|-------|---------|---------|
-| Foreground | 0.8 - 1.2m | Active panels, inspectors, modals | 100% |
-| Midground | 1.2 - 2.5m | Node graph, connections, workspace | 100% |
-| Background | 2.5 - 5.0m | Overview map, ambient status | 40-70% |
+| Primeiro plano | 0,8 - 1,2m | Painéis ativos, inspetores, modais | 100% |
+| Plano médio | 1,2 - 2,5m | Grafo de nós, conexões, workspace | 100% |
+| Fundo | 2,5 - 5,0m | Mapa de visão geral, status ambiente | 40-70% |
 
-### Node Graph in 3D
+### Grafo de nós em 3D
 
-**Data flows toward the user.** Nodes arrange along the z-axis by execution order:
+**Os dados fluem na direção do usuário.** Os nós se organizam ao longo do eixo z pela ordem de execução:
 
 ```
 USER (here)
@@ -730,123 +730,123 @@ USER (here)
   z=1.2m   [Input Nodes]      -- Triggers
 ```
 
-Parallel branches spread horizontally (x-axis). Conditional branches spread vertically (y-axis).
+Ramos paralelos se espalham horizontalmente (eixo x). Ramos condicionais se espalham verticalmente (eixo y).
 
-**Node representation (3 LODs):**
-- **LOD-0** (resting, >1.5m): 12x8cm frosted glass rectangle with type icon, name, status glow
-- **LOD-1** (hover, 400ms gaze): Expands to 14x10cm, reveals ports, last-run info
-- **LOD-2** (selected): Slides to foreground, expands to 30x40cm detail panel with live config editing
+**Representação dos nós (3 LODs):**
+- **LOD-0** (em repouso, >1,5m): retângulo de vidro fosco de 12x8cm com ícone de tipo, nome e brilho de status
+- **LOD-1** (hover, 400ms de olhar): expande para 14x10cm, revela portas e info da última execução
+- **LOD-2** (selecionado): desliza para o primeiro plano, expande para um painel de detalhe de 30x40cm com edição de configuração ao vivo
 
-**Connections as luminous tubes:**
-- 4mm diameter at rest, 8mm when carrying data
-- Color-coded by data type (white=text, cyan=structured, magenta=images, amber=audio, green=tool calls)
-- Animated particles show flow direction and speed
-- Auto-bundle when >3 run parallel between same layers
+**Conexões como tubos luminosos:**
+- 4mm de diâmetro em repouso, 8mm ao transportar dados
+- Codificadas por tipo de dado (branco=texto, ciano=estruturado, magenta=imagens, âmbar=áudio, verde=chamadas de ferramenta)
+- Partículas animadas mostram direção e velocidade do fluxo
+- Agrupamento automático quando mais de 3 correm em paralelo entre as mesmas camadas
 
-### 7 Agent States
+### 7 estados de agente
 
-| State | Edge Glow | Interior | Sound | Particles |
+| Estado | Brilho da borda | Interior | Som | Partículas |
 |-------|-----------|----------|-------|-----------|
-| Idle | Steady green, low | Static frosted glass | None | None |
-| Queued | Pulsing amber, 1Hz | Faint rotation | None | Slow drift at input |
-| Running | Steady blue, medium | Animated shimmer | Soft spatial hum | Rapid flow on connections |
-| Streaming | Blue + output stream | Shimmer + text fragments | Hum | Text fragments flowing forward |
-| Completed | Flash white, then green | Static | Completion chime | None |
-| Error | Pulsing red, 2Hz | Red tint | Alert tone (once) | None |
-| Paused | Steady amber | Freeze-frame + pause icon | None | Frozen in place |
+| Ocioso | Verde constante, baixo | Vidro fosco estático | Nenhum | Nenhuma |
+| Na fila | Âmbar pulsante, 1Hz | Rotação tênue | Nenhum | Deriva lenta na entrada |
+| Executando | Azul constante, médio | Cintilância animada | Zumbido espacial suave | Fluxo rápido nas conexões |
+| Em streaming | Azul + fluxo de saída | Cintilância + fragmentos de texto | Zumbido | Fragmentos de texto fluindo para frente |
+| Concluído | Flash branco, depois verde | Estático | Som de conclusão | Nenhuma |
+| Erro | Vermelho pulsante, 2Hz | Tonalidade vermelha | Tom de alerta (uma vez) | Nenhuma |
+| Pausado | Âmbar constante | Freeze-frame + ícone de pausa | Nenhum | Congeladas no lugar |
 
-### Interaction Model
+### Modelo de interação
 
-| Action | VisionOS | WebXR Controllers | Voice |
+| Ação | VisionOS | Controles WebXR | Voz |
 |--------|----------|-------------------|-------|
-| Select node | Gaze + pinch | Point ray + trigger | "Select [name]" |
-| Move node | Pinch + drag | Grip + move | -- |
-| Connect ports | Pinch port + drag | Trigger port + drag | "Connect [A] to [B]" |
-| Pan workspace | Two-hand drag | Thumbstick | "Pan left/right" |
-| Zoom | Two-hand spread/pinch | Thumbstick push/pull | "Zoom in/out" |
-| Inspect node | Pinch + pull toward self | Double-trigger | "Inspect [name]" |
-| Run pipeline | Tap Shelf button | Trigger button | "Run pipeline" |
-| Undo | Two-finger double-tap | B button | "Undo" |
+| Selecionar nó | Olhar + pinça | Raio de apontar + gatilho | "Select [name]" |
+| Mover nó | Pinça + arrastar | Grip + mover | -- |
+| Conectar portas | Pinça na porta + arrastar | Gatilho na porta + arrastar | "Connect [A] to [B]" |
+| Deslocar workspace | Arrastar com as duas mãos | Thumbstick | "Pan left/right" |
+| Zoom | Afastar/aproximar com as duas mãos | Thumbstick para frente/trás | "Zoom in/out" |
+| Inspecionar nó | Pinça + puxar na direção do corpo | Gatilho duplo | "Inspect [name]" |
+| Executar pipeline | Toque no botão da Shelf | Botão de gatilho | "Run pipeline" |
+| Desfazer | Toque duplo com dois dedos | Botão B | "Undo" |
 
-### Collaboration Presence
+### Presença de colaboração
 
-Each collaborator represented by:
-- **Head proxy:** Translucent sphere with profile image, rotates with head orientation
-- **Hand proxies:** Ghosted hand models showing pinch/grab states
-- **Gaze cone:** Subtle 10-degree cone showing where they're looking
-- **Name label:** Billboard-rendered, shows current action ("editing Node X")
+Cada colaborador é representado por:
+- **Proxy de cabeça:** esfera translúcida com imagem de perfil, que gira conforme a orientação da cabeça
+- **Proxies de mão:** modelos de mão fantasma mostrando os estados de pinça/agarrar
+- **Cone de olhar:** cone sutil de 10 graus mostrando para onde a pessoa olha
+- **Rótulo de nome:** renderizado como billboard, mostra a ação atual ("editing Node X")
 
-**Conflict resolution:** First editor gets write lock; second sees "locked by [name]" with option to request access or duplicate the node.
+**Resolução de conflito:** o primeiro editor recebe o bloqueio de escrita; o segundo vê "locked by [name]" com a opção de pedir acesso ou duplicar o nó.
 
-### Adaptive Layout
+### Layout adaptativo
 
-| Environment | Node Scale | Max LOD-2 Nodes | Graph Z-Spread |
+| Ambiente | Escala do nó | Máximo de nós em LOD-2 | Distribuição em Z do grafo |
 |-------------|-----------|-----------------|----------------|
-| VisionOS Window | 4x3cm | 5 | 0.05m/layer |
-| VisionOS Immersive | 12x8cm | 15 | 0.3m/layer |
-| WebXR Desktop | 120x80px | 8 (overlays) | Perspective projection |
-| WebXR Immersive | 12x8cm | 12 | 0.3m/layer |
+| Janela VisionOS | 4x3cm | 5 | 0,05m/camada |
+| VisionOS imersivo | 12x8cm | 15 | 0,3m/camada |
+| WebXR desktop | 120x80px | 8 (sobreposições) | Projeção em perspectiva |
+| WebXR imersivo | 12x8cm | 12 | 0,3m/camada |
 
-### Transition Choreography
+### Coreografia de transições
 
-All transitions serve wayfinding. Maximum 600ms for major transitions, 200ms for minor, 0ms for selection.
+Todas as transições servem à orientação. Máximo de 600ms para transições principais, 200ms para menores, 0ms para seleção.
 
-| Transition | Duration | Key Motion |
+| Transição | Duração | Movimento principal |
 |-----------|----------|------------|
-| Overview to Focus | 600ms | Camera drifts to target, other regions fade to 30% |
-| Focus to Detail | 500ms | Node slides forward, expands, connections highlight |
-| Detail to Overview | 600ms | Panel collapses, node retreats, full topology visible |
-| Zone Switch | 500ms | Current slides out laterally, new slides in |
-| Window to Immersive | 1000ms | Borders dissolve, nodes expand to full spatial positions |
+| Visão geral para foco | 600ms | Câmera desliza até o alvo, outras regiões esmaecem para 30% |
+| Foco para detalhe | 500ms | Nó desliza para frente, expande, conexões se destacam |
+| Detalhe para visão geral | 600ms | Painel recolhe, nó recua, topologia completa fica visível |
+| Troca de zona | 500ms | O atual desliza lateralmente para fora, o novo para dentro |
+| Janela para imersivo | 1000ms | Bordas se dissolvem, nós expandem para posições espaciais completas |
 
-### Comfort Measures
+### Medidas de conforto
 
-- No camera-initiated movement without user action
-- Stable horizon (horizontal plane never tilts)
-- Primary interaction within 0.8-2.5m, +/-15 degrees of eye line
-- Rest prompt after 45 minutes (ambient lighting shift, not modal)
-- Peripheral vignette during fast movement
-- All frequently-used controls accessible with arms at sides (wrist/finger only)
+- Nenhum movimento iniciado pela câmera sem ação do usuário
+- Horizonte estável (o plano horizontal nunca inclina)
+- Interação principal dentro de 0,8-2,5m, +/-15 graus da linha dos olhos
+- Alerta de descanso após 45 minutos (mudança na iluminação ambiente, não modal)
+- Vinheta periférica durante movimento rápido
+- Todos os controles de uso frequente acessíveis com os braços ao lado do corpo (apenas pulsos/dedos)
 
 ---
 
-## 10. Cross-Agent Synthesis
+## 10. Síntese Entre Agentes (10. Cross-Agent Synthesis)
 
-### Points of Agreement Across All 8 Agents
+### Pontos de concordância entre os 8 agentes
 
-1. **2D-first, spatial-second.** Every agent independently arrived at this conclusion. Build a great web dashboard first, then progressively add spatial capabilities.
+1. **2D primeiro, espacial depois.** Cada agente chegou a essa conclusão de forma independente. Construa primeiro um ótimo dashboard web, depois adicione capacidades espaciais de forma progressiva.
 
-2. **Debugging is the killer use case.** The Product Researcher, UX Researcher, and XR Interface Architect all converged on this: spatial overlay of runtime traces on workflow structure is where 3D genuinely beats 2D.
+2. **O debugging é o caso de uso matador.** O Product Researcher, o UX Researcher e o XR Interface Architect convergiram nisso: a sobreposição espacial de traces de execução sobre a estrutura do workflow é onde o 3D genuinamente vence o 2D.
 
-3. **WebXR over VisionOS for initial reach.** Vision Pro's ~1M installed base cannot sustain a business. WebXR in the browser is the distribution unlock.
+3. **WebXR em vez de VisionOS para alcance inicial.** A base instalada de ~1 milhão de Vision Pro não sustenta um negócio. O WebXR no navegador é o desbloqueio de distribuição.
 
-4. **The "war room" collaboration scenario.** Multiple agents highlighted collaborative incident response as the strongest spatial value proposition -- teams entering a shared 3D space to debug a failing pipeline together.
+4. **O cenário de colaboração "war room".** Vários agentes destacaram a resposta colaborativa a incidentes como a proposta de valor espacial mais forte -- times entrando em um espaço 3D compartilhado para depurar juntos um pipeline com falha.
 
-5. **Progressive disclosure is essential.** UX Research, Spatial UI, and Support all emphasized that spatial complexity must be revealed gradually, never dumped on a first-time user.
+5. **A revelação progressiva é essencial.** UX Research, Spatial UI e Support enfatizaram que a complexidade espacial deve ser revelada gradualmente, nunca despejada em um usuário de primeira vez.
 
-6. **Voice as the power-user accelerator.** Both the UX Researcher and XR Interface Architect identified voice commands as the "command line of spatial computing" -- essential for accessibility and expert efficiency.
+6. **A voz como acelerador do usuário avançado.** Tanto o UX Researcher quanto o XR Interface Architect identificaram os comandos de voz como a "linha de comando da computação espacial" -- essenciais para acessibilidade e eficiência de especialistas.
 
-### Key Tensions to Resolve
+### Tensões principais a resolver
 
-| Tension | Position A | Position B | Resolution Needed |
+| Tensão | Posição A | Posição B | Resolução necessária |
 |---------|-----------|-----------|-------------------|
-| **Pricing** | Growth Hacker: $29-59/user/mo | Trend Researcher: $99-249/user/mo | A/B test in beta |
-| **VisionOS priority** | Architecture: Phase 3 (Week 13+) | Spatial UI: Full spec ready | Build WebXR first, VisionOS when validated |
-| **Orchestration language** | Architecture: Rust | Project Plan: Not specified | Rust is correct for performance-critical DAG execution |
-| **MVP scope** | Architecture: 2D only in Phase 1 | Brand: Lead with spatial | 2D first, but ensure spatial is in every demo |
-| **Community platform** | Support: Discord-first | Marketing: Discord + open-source | Both -- Discord for community, GitHub for developer engagement |
+| **Preços** | Growth Hacker: US$ 29-59/usuário/mês | Trend Researcher: US$ 99-249/usuário/mês | Teste A/B no beta |
+| **Prioridade do VisionOS** | Arquitetura: Fase 3 (Semana 13+) | Spatial UI: especificação completa pronta | Construir WebXR primeiro, VisionOS quando validado |
+| **Linguagem de orquestração** | Arquitetura: Rust | Plano de projeto: não especificado | Rust está correto para execução de DAG crítica em desempenho |
+| **Escopo do MVP** | Arquitetura: apenas 2D na Fase 1 | Marca: liderar com o espacial | 2D primeiro, mas garantir o espacial em toda demo |
+| **Plataforma de comunidade** | Suporte: Discord primeiro | Marketing: Discord + código aberto | Ambas -- Discord para comunidade, GitHub para engajamento de desenvolvedores |
 
-### What This Exercise Demonstrates
+### O que este exercício demonstra
 
-This discovery document was produced by 8 specialized agents running in parallel, each bringing deep domain expertise to a shared objective. The agents independently arrived at consistent conclusions while surfacing domain-specific insights that would be difficult for any single generalist to produce:
+Este documento de descoberta foi produzido por 8 agentes especializados rodando em paralelo, cada um trazendo expertise profunda de domínio para um objetivo compartilhado. Os agentes chegaram de forma independente a conclusões consistentes, ao mesmo tempo que revelaram insights específicos de domínio que seriam difíceis de produzir para qualquer generalista isolado:
 
-- The **Product Trend Researcher** found the sobering Vision Pro sales data that reframed the entire strategy
-- The **Backend Architect** designed a Rust orchestration engine that no marketing-focused team would have considered
-- The **Brand Guardian** created a category ("SpatialAIOps") rather than competing in an existing one
-- The **UX Researcher** identified that spatial computing creates friction for parameter tasks -- a counterintuitive finding
-- The **XR Interface Architect** designed the "data flows toward you" topology that maps to natural spatial cognition
-- The **Project Shepherd** identified the three critical bottleneck roles that could derail the entire timeline
-- The **Growth Hacker** designed viral loops specific to spatial computing's inherent shareability
-- The **Support Responder** turned the product's own AI capabilities into a support differentiator
+- O **Product Trend Researcher** encontrou os dados sóbrios de vendas do Vision Pro que reenquadraram toda a estratégia
+- O **Backend Architect** desenhou um engine de orquestração em Rust que nenhum time focado em marketing teria considerado
+- O **Brand Guardian** criou uma categoria ("SpatialAIOps") em vez de competir em uma existente
+- O **UX Researcher** identificou que a computação espacial cria atrito em tarefas de parâmetro -- uma descoberta contraintuitiva
+- O **XR Interface Architect** desenhou a topologia "os dados fluem na sua direção", que mapeia a cognição espacial natural
+- O **Project Shepherd** identificou os três papéis gargalo críticos que poderiam descarrilar todo o cronograma
+- O **Growth Hacker** desenhou loops virais específicos para a compartilhabilidade inerente da computação espacial
+- O **Support Responder** transformou as capacidades de IA do próprio produto em um diferencial de suporte
 
-The result is a comprehensive, cross-functional product plan that could serve as the basis for actual development -- produced in a single session by an agency of AI agents working in concert.
+O resultado é um plano de produto abrangente e multifuncional que poderia servir de base para desenvolvimento real -- produzido em uma única sessão por uma agência de agentes de IA trabalhando em conjunto.
