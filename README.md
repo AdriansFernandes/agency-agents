@@ -1,5 +1,7 @@
 # 🎭 The Agency: Especialistas de IA Prontos para Transformar Seu Fluxo de Trabalho
 
+> **Aviso:** Este repositório é um fork do projeto original [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) e todo o seu conteúdo foi traduzido para português do Brasil (pt-BR). A tradução cobre somente este fork.
+
 > **Uma agência de IA completa na palma da sua mão** - de magos de frontend a ninjas de comunidade no Reddit, de injetores de diversão a verificadores de realidade. Cada agente é um especialista dedicado, com personalidade, processos e entregáveis comprovados.
 
 [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents)
